@@ -26083,6 +26083,10 @@ function totalProfits(records) {
 /**
  * Attributes meat, item value, turns and wall time to whatever tag is passed to record().
  * Sessions don't survive ascending, so a record spanning one is reset instead of saved.
+ *
+ * libram's Session adds mafia's per-login inventory tally to the absolute contents of Hagnk's, so
+ * pulling reads as losing everything pulled, and mafia relearning storage when the king is freed
+ * reads as gaining it all. Records spanning either keep their turns and time but not their value.
  */
 var ProfitTracker = /*#__PURE__*/function () {
   // Building the value table walks every item, so only pay for it once something is recorded
@@ -26100,22 +26104,26 @@ var ProfitTracker = /*#__PURE__*/function () {
       this.turns = require$$0.myTurncount();
       this.time = require$$0.gametimeToInt();
       this.ascensions = require$$0.myAscensions();
+      this.liberated = kingLiberated();
     }
   }, {
     key: "record",
     value: function record(tag) {
       var _this$records;
+      var valued = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : true;
       if (this.ascensions !== require$$0.myAscensions()) {
         this.reset();
         return;
       }
-      var value = this.value ?? (this.value = distExports.makeValue().value);
       var now = Session.current();
-      // Historical prices up to a week old are fine here and spare a mall search per new item
-      var diff = now.diff(this.session).value(item => value(item, true));
       var record = (_this$records = this.records)[tag] ?? (_this$records[tag] = emptyRecord());
-      record.meat += diff.meat;
-      record.items += diff.items;
+      if (valued && this.liberated === kingLiberated()) {
+        var value = this.value ?? (this.value = distExports.makeValue().value);
+        // Historical prices up to a week old are fine here and spare a mall search per new item
+        var diff = now.diff(this.session).value(item => value(item, true));
+        record.meat += diff.meat;
+        record.items += diff.items;
+      }
       record.turns += require$$0.myTurncount() - this.turns;
       record.minutes += (require$$0.gametimeToInt() - this.time) / 60_000;
       _set(PROFIT_PREF, JSON.stringify(this.records));
@@ -26192,7 +26200,7 @@ var LoopsieEngine = /*#__PURE__*/function (_Engine) {
         var _this$profits;
         // Anything can swap familiars, so put Stooper back rather than trusting every task to
         if (stooperHoldingLiver() && require$$0.myFamiliar() !== stooper) require$$0.useFamiliar(stooper);
-        (_this$profits = this.profits) === null || _this$profits === void 0 || _this$profits.record(task.tracking ?? "Other");
+        (_this$profits = this.profits) === null || _this$profits === void 0 || _this$profits.record(task.tracking ?? "Other", !task.pullsStorage);
       }
     }
   }, {
@@ -26600,7 +26608,9 @@ function errands() {
   var leaves = () => require$$0.itemAmount($item(_templateObject16 || (_templateObject16 = _taggedTemplateLiteral(["inflammable leaf"]))));
   return [
   // Some rewards go straight to Hagnk's (Bastille, for one)
-  once("Empty Hagnk's", () => require$$0.visitUrl("inventory.php?action=pullall&pwd"), "ascension"), {
+  once("Empty Hagnk's", () => require$$0.visitUrl("inventory.php?action=pullall&pwd"), "ascension", {
+    pullsStorage: true
+  }), {
     name: "Experience Safari",
     completed: () => safarisLeft() <= 0,
     do: () => require$$0.useSkill(safari, safarisLeft(), "sweaty bill")
@@ -26777,7 +26787,9 @@ function scepter() {
     do: () => require$$0.useSkill(aug13)
   };
 }
-var pullAll = () => once("Pull All", "pull all", "ascension");
+var pullAll = () => once("Pull All", "pull all", "ascension", {
+  pullsStorage: true
+});
 var nightwear = () => once("Nightwear", "nightwear", "ascension");
 
 var _templateObject$3, _templateObject2$2, _templateObject3$2, _templateObject4$2, _templateObject5$1, _templateObject6, _templateObject7, _templateObject8;
@@ -27103,7 +27115,7 @@ function nightcapQuest() {
   return {
     name: "Nightcap",
     ready: () => kingLiberated() && legSpent(),
-    tasks: [pvp(), stooperDistillate(), when(preAscension, vampOut()), when(preAscension, daycare()), when(preAscension, dayShortener()), coolerYeti(), when(preAscension, spendAgain()), nightcap(), when(preAscension, mayday())]
+    tasks: [pvp(), stooperDistillate(), when(preAscension, vampOut()), when(preAscension, daycare()), when(preAscension, dayShortener()), coolerYeti(), spendAgain(), nightcap(), when(preAscension, mayday())]
   };
 }
 
