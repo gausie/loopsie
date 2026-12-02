@@ -41,7 +41,7 @@ export const args = Args.create(
       default: 5,
     }),
     quest: Args.string({
-      help: "Only run this quest: Aftercore, Ascend, Run, Post-run or Nightcap.",
+      help: "Only run this quest: Crimbo, Aftercore, Run, Nightcap or Ascend.",
       setting: "",
     }),
     actions: Args.number({
@@ -59,7 +59,7 @@ export const args = Args.create(
       help: "Abort just before executing the named task.",
       setting: "",
     }),
-    completed: Args.string({
+    completed: Args.strings({
       help: "Comma-separated task names to treat as done for this run, to step around a bug.",
       setting: "",
     }),

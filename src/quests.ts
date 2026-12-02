@@ -1,9 +1,7 @@
-import { get } from "libram";
-
 import { ascending } from "./args";
 import { LoopsieQuest, LoopsieTask } from "./engine";
-import { ascendedToday, stooperDrunk } from "./lib";
-import { firstPassDone, turnsSpent } from "./strategy";
+import { ascendedToday, kingLiberated } from "./lib";
+import { lastLeg, legSpent, preAscension } from "./strategy";
 import {
   adventCalendar,
   clearKmails,
@@ -14,7 +12,7 @@ import {
   pvp,
   scepter,
 } from "./tasks/day";
-import { garbo, spendAgain, spendTurns } from "./tasks/garbo";
+import { garbo, spend, spendAgain } from "./tasks/garbo";
 import {
   coolerYeti,
   daycare,
@@ -26,20 +24,6 @@ import {
   vampOut,
 } from "./tasks/nightcap";
 import { ascend, kingFreed, phccs, shatter } from "./tasks/run";
-
-const kingLiberated = (): boolean => get("kingLiberated");
-
-/** In aftercore with an ascension still to come today */
-const preAscension = (): boolean => ascending() && kingLiberated() && !ascendedToday();
-
-/** In aftercore with nothing after this but rollover */
-const lastLeg = (): boolean => kingLiberated() && !preAscension();
-
-/** This leg's turns have been spent, so it's safe to start winding down */
-function legSpent(): boolean {
-  if (preAscension()) return firstPassDone();
-  return turnsSpent() || stooperDrunk();
-}
 
 function when(condition: () => boolean, task: LoopsieTask): LoopsieTask {
   const ready = task.ready;
@@ -78,14 +62,14 @@ export function quests(): LoopsieQuest[] {
     { name: "Crimbo", tasks: [adventCalendar()] },
     {
       name: "Aftercore",
-      ready: () => kingLiberated() && !ascendedToday(),
-      completed: ascendedToday,
+      ready: kingLiberated,
       tasks: [
+        when(ascendedToday, kingFreed()),
         clearKmails(),
         displayToast(),
-        ...(ascending()
-          ? [garbo(true), spendTurns(true), spendAgain()]
-          : [garbo(false), spendTurns(false)]),
+        garbo(),
+        spend(),
+        spendAgain(),
       ],
     },
     {
@@ -94,11 +78,6 @@ export function quests(): LoopsieQuest[] {
       ready: () => !kingLiberated(),
       completed: kingLiberated,
       tasks: [shatter(), phccs()],
-    },
-    {
-      name: "Post-run",
-      ready: () => ascendedToday() && kingLiberated(),
-      tasks: [kingFreed(), garbo(false), spendTurns(false)],
     },
     nightcapQuest(),
     ...(ascending()

@@ -3,16 +3,18 @@ import { $path, get } from "libram";
 
 import { args } from "../args";
 import { LoopsieTask } from "../engine";
-import { ascendedToday, cliExecuteThrow, isDone, markDone, overdrunk } from "../lib";
+import { ascendedToday, cliExecuteThrow, isDone, kingLiberated } from "../lib";
 import { turnsSpent } from "../strategy";
+
+import { nightcapped } from "./nightcap";
+import { once } from "./util";
 
 export function ascend(): LoopsieTask {
   return {
     name: "Jump the Gash",
-    ready: () => turnsSpent() && (isDone("Nightcap") || overdrunk()),
+    ready: () => turnsSpent() && nightcapped(),
     completed: ascendedToday,
     do: () => cliExecuteThrow(`phccs_gash ${args.gash}`),
-    limit: { tries: 1 },
     blocking: true,
   };
 }
@@ -24,7 +26,6 @@ export function shatter(): LoopsieTask {
     ready: () => args.pvp,
     completed: hippyStoneBroken,
     do: () => cliExecuteThrow("shatter"),
-    limit: { tries: 1 },
   };
 }
 
@@ -32,9 +33,8 @@ export function phccs(): LoopsieTask {
   return {
     name: "phccs",
     ready: () => myPath() === $path`Community Service`,
-    completed: () => get("kingLiberated"),
+    completed: kingLiberated,
     do: () => cliExecuteThrow("phccs"),
-    limit: { tries: 1 },
     blocking: true,
     tracking: "Run",
   };
@@ -44,15 +44,13 @@ export function phccs(): LoopsieTask {
  * kingLiberatedScript normally runs as phccs frees the king. Mafia resets breakfastCompleted at
  * that moment and the script ends with breakfast, so a false value means it didn't finish.
  */
-export function kingFreed(): LoopsieTask {
-  return {
-    name: "King Freed",
-    completed: () => get("breakfastCompleted") || isDone("King Freed"),
-    do: () => {
+export const kingFreed = (): LoopsieTask =>
+  once(
+    "King Freed",
+    () => {
       const script = get("kingLiberatedScript");
       cliExecuteThrow(script ? `call ${script}` : "breakfast");
     },
-    post: () => markDone("King Freed"),
-    limit: { tries: 1 },
-  };
-}
+    "ascension",
+    { completed: () => get("breakfastCompleted") || isDone("King Freed") },
+  );

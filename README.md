@@ -26,14 +26,13 @@ loopsie help
 
 ## Quests
 
-| Quest     | When                          | Tasks                                                                                                                     |
-| --------- | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| Crimbo    | Dec 1st to 25th               | open any unopened advent calendar sections                                                                                |
-| Aftercore | king free, not ascended today | clearkmails, toast to display, `garbo ascend` (or `garbo` with `path=none`), `garbo ascend` again after the nightcap fill |
-| Run       | king not yet freed            | shatter, `phccs`                                                                                                          |
-| Post-run  | ascended today, king free     | rerun kingLiberatedScript if it didn't finish, `garbo`                                                                    |
-| Nightcap  | garbo finished for this leg   | see below                                                                                                                 |
-| Ascend    | out of turns and nightcapped  | `phccs_gash softcore class="Seal Clubber"`                                                                                |
+| Quest     | When                         | Tasks                                                                                                                                                                                                           |
+| --------- | ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Crimbo    | Dec 1st to 25th              | open any unopened advent calendar sections                                                                                                                                                                      |
+| Aftercore | king free                    | rerun kingLiberatedScript if it didn't finish (post-run only), clearkmails, toast to display, garbo (`garbo ascend` before ascending), the spender if the mode has one, the second pass after the nightcap fill |
+| Run       | king not yet freed           | shatter, `phccs`                                                                                                                                                                                                |
+| Nightcap  | garbo finished for this leg  | see below                                                                                                                                                                                                       |
+| Ascend    | out of turns and nightcapped | `phccs_gash softcore class="Seal Clubber"`                                                                                                                                                                      |
 
 Nightcap serves both aftercore legs, picking its tasks by leg:
 
@@ -42,7 +41,9 @@ Nightcap serves both aftercore legs, picking its tasks by leg:
 
 The engine always takes the first available task, so the second garbo pass slots in after the fill and Ascend waits for the end of Nightcap. The final CONSUME NIGHTCAP waits until you're out of adventures, so `loopsie quest=nightcap` won't overdrink with turns left. It stops and says what it's waiting on.
 
-Things that can't be read from game state (did GausieLogout finish? did CONSUME run?) set a flag in `_loopsieDone` only once the command succeeds. Most flags are keyed to the ascension number so the pre- and post-ascension legs each get their own PvP and nightcap.
+Things that can't be read from game state (did GausieLogout finish? did CONSUME run?) set a flag in `_loopsieDone` only once the command succeeds. Most flags are keyed to the ascension number so the pre- and post-ascension legs each get their own garbo, PvP and nightcap.
+
+After every task, if Stooper is holding the last point of liver and something swapped it out, it goes back in so the day never ends accidentally overdrunk.
 
 ## Modes
 

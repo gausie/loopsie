@@ -1,69 +1,44 @@
 import { myAdventures } from "kolmafia";
 
-import { args } from "../args";
 import { LoopsieTask } from "../engine";
-import { cliExecuteThrow, isDone, markDone, overdrunk, stooperDrunk } from "../lib";
-import { firstPassDone, strategy, turnsSpent } from "../strategy";
+import { cliExecuteThrow, isDone } from "../lib";
+import { garboCommand, legSpent, spendingTask, strategy, turnsSpent } from "../strategy";
 
-function garboCommand(ascend: boolean): string {
-  return ["garbo", strategy().spender ? "nobarf" : "", ascend ? "ascend" : "", args.garbo]
-    .filter((s) => s.length > 0)
-    .join(" ");
-}
-
-/** Run the spender, and only call it done if it actually used the turns */
-function spend(name: string): void {
-  const { spender } = strategy();
-  if (!spender) throw `No spender in ${strategy().name} mode`;
-  cliExecuteThrow(spender);
-  if (!turnsSpent()) throw `${spender} stopped with ${myAdventures()} turns left`;
-  markDone(name);
-}
+import { once } from "./util";
 
 /**
- * Garbo's first pass of the leg. Nobarf garbo finishes with turns left, so that's tracked with a
- * flag. Farm garbo is done once the turns are gone, or once Stooper's distillate has been drunk:
- * those turns roll over rather than going back to garbo.
+ * Runs a turn-spending command. If it's meant to use up the turns it only counts as done once
+ * they're gone. Garbo sometimes exits cleanly with turns left (e.g. after a mid-run relog), so
+ * everything here gets a second go.
  */
-export function garbo(ascend: boolean): LoopsieTask {
-  return {
-    name: "Garbo",
-    completed: () => {
-      if (isDone("Garbo") || overdrunk()) return true;
-      if (strategy().spender) return false;
-      return ascend ? firstPassDone() : turnsSpent() || stooperDrunk();
+function spendTask(name: string, command: () => string, spends: () => boolean): LoopsieTask {
+  return once(
+    name,
+    () => {
+      const cmd = command();
+      cliExecuteThrow(cmd);
+      if (spends() && !turnsSpent()) throw `${cmd} stopped with ${myAdventures()} turns left`;
     },
-    do: () => cliExecuteThrow(garboCommand(ascend)),
-    post: () => {
-      if (strategy().spender) markDone("Garbo");
-    },
-    // Garbo sometimes exits cleanly with turns left (e.g. after a mid-run relog), so give it a
-    // second go before giving up
-    limit: { tries: 2 },
-    tracking: "Garbo",
-  };
+    "ascension",
+    { completed: () => isDone(name) || legSpent(), limit: { tries: 2 }, tracking: name },
+  );
 }
 
-export function spendTurns(ascend: boolean): LoopsieTask {
-  return {
-    name: "Spend",
-    ready: () => !!strategy().spender && isDone("Garbo"),
-    completed: () =>
-      isDone("Spend") || overdrunk() || (!ascend && (turnsSpent() || stooperDrunk())),
-    do: () => spend("Spend"),
-    limit: { tries: 1 },
-    tracking: "Spend",
-  };
-}
+const spenderCommand = (): string => strategy().spender ?? garboCommand();
+
+/** Garbo for the free fights and dailies, and the turns too unless there's a spender */
+export const garbo = (): LoopsieTask =>
+  spendTask("Garbo", garboCommand, () => spendingTask() === "Garbo");
+
+export const spend = (): LoopsieTask => ({
+  ...spendTask("Spend", spenderCommand, () => true),
+  ready: () => !!strategy().spender && isDone("Garbo"),
+});
 
 /** Spend the turns from distillate, extra time and the pre-ascension fill-up */
-export function spendAgain(): LoopsieTask {
-  return {
-    name: "Spend (again)",
-    ready: () => isDone("Nightcap (fill)"),
-    completed: turnsSpent,
-    do: () => (strategy().spender ? spend("Spend (again)") : cliExecuteThrow(garboCommand(true))),
-    limit: { tries: 2 },
-    tracking: "Spend",
-  };
-}
+export const spendAgain = (): LoopsieTask => ({
+  ...spendTask("Spend (again)", spenderCommand, () => true),
+  ready: () => isDone("Nightcap (fill)"),
+  completed: turnsSpent,
+  tracking: "Spend",
+});

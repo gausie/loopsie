@@ -1,5 +1,5 @@
 import { useSkill, visitUrl } from "kolmafia";
-import { $skill, gameDay, get, have } from "libram";
+import { $skill, AugustScepter, gameDay } from "libram";
 
 import { args } from "../args";
 import { LoopsieTask } from "../engine";
@@ -39,10 +39,9 @@ const aug13 = $skill`Aug. 13th: Left/Off Hander's Day!`;
 export function scepter(): LoopsieTask {
   return {
     name: "Scepter",
-    ready: () => have(aug13) && get("_augSkillsCast") < 5,
-    completed: () => get("_aug13Cast"),
+    ready: () => AugustScepter.canCast(13),
+    completed: () => AugustScepter.getAugustCast(13),
     do: () => useSkill(aug13),
-    limit: { tries: 1 },
   };
 }
 

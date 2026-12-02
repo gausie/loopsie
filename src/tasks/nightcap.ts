@@ -2,8 +2,6 @@ import {
   hippyStoneBroken,
   itemAmount,
   myAdventures,
-  myFamiliar,
-  myHash,
   myInebriety,
   retrieveItem,
   runChoice,
@@ -11,20 +9,14 @@ import {
   useFamiliar,
   visitUrl,
 } from "kolmafia";
-import { $familiar, $item, get, have, set } from "libram";
+import { $familiar, $item, get, have, set, StillSuit } from "libram";
 
 import { LoopsieTask } from "../engine";
-import {
-  cliExecuteThrow,
-  isDone,
-  markDone,
-  overdrunk,
-  stooperDrunk,
-  stooperInebrietyLimit,
-} from "../lib";
+import { isDone, overdrunk, stooper, stooperDrunk, stooperInebrietyLimit } from "../lib";
 import { turnsSpent } from "../strategy";
 
-const stooper = $familiar`Stooper`;
+import { once } from "./util";
+
 const yeti = $familiar`Cooler Yeti`;
 
 export function stooperDistillate(): LoopsieTask {
@@ -38,10 +30,8 @@ export function stooperDistillate(): LoopsieTask {
     completed: stooperDrunk,
     do: () => {
       useFamiliar(stooper);
-      visitUrl(`inventory.php?action=distill&pwd=${myHash()}`, false, true);
-      visitUrl("choice.php?pwd&whichchoice=1476&option=1", true, true);
+      if (!StillSuit.drinkDistillate()) throw "Failed to drink stillsuit distillate";
     },
-    limit: { tries: 1 },
     tracking: "Organs",
   };
 }
@@ -55,7 +45,6 @@ export function vampOut(): LoopsieTask {
       visitUrl("town.php?action=vampout");
       runChoice(-1);
     },
-    limit: { tries: 1 },
   };
 }
 
@@ -78,21 +67,17 @@ export function daycare(): LoopsieTask {
       for (let i = 0; i < 2 && !scavenged() && myAdventures() > 0; i++) runChoice(2);
       if (hippyStoneBroken() && !get("_daycareFights")) runChoice(4);
     },
-    limit: { tries: 1 },
   };
 }
 
-export function dayShortener(): LoopsieTask {
-  return {
-    name: "Day Shortener",
-    completed: () => isDone("Day Shortener", "day"),
-    do: () => {
+export const dayShortener = (): LoopsieTask =>
+  once(
+    "Day Shortener",
+    () => {
       if (retrieveItem($item`day shortener`)) use($item`day shortener`);
     },
-    post: () => markDone("Day Shortener", "day"),
-    limit: { tries: 1 },
-  };
-}
+    "day",
+  );
 
 export function coolerYeti(): LoopsieTask {
   return {
@@ -100,41 +85,32 @@ export function coolerYeti(): LoopsieTask {
     ready: () => have(yeti) && yeti.experience >= 400,
     completed: () => get("_coolerYetiAdventures"),
     do: () => {
-      // Swapping off a stooper-drunk Stooper makes us overdrunk, so always swap back
-      const familiar = myFamiliar();
       useFamiliar(yeti);
-      try {
-        visitUrl("main.php?talktoyeti=1", false);
-        runChoice(2);
-      } finally {
-        useFamiliar(familiar);
-      }
+      visitUrl("main.php?talktoyeti=1", false);
+      runChoice(2);
     },
-    limit: { tries: 1 },
     tracking: "Organs",
   };
 }
 
 function consumeNightcap(name: string, extra: Partial<LoopsieTask> = {}): LoopsieTask {
-  return {
-    name,
+  return once(name, "CONSUME NIGHTCAP", "ascension", {
     completed: () => isDone(name) || overdrunk(),
     // If garbo didn't melange, CONSUME certainly shouldn't for overdrunk turns
     prepare: () => set("spiceMelangeUsed", true),
-    do: () => cliExecuteThrow("CONSUME NIGHTCAP"),
-    post: () => markDone(name),
-    limit: { tries: 1 },
     tracking: "Organs",
     ...extra,
-  };
+  });
 }
 
 /** Before the second garbo pass when ascending; usually just fills the liver */
 export const nightcapFill = (): LoopsieTask => consumeNightcap("Nightcap (fill)");
 
+export const nightcapped = (): boolean => isDone("Nightcap") || overdrunk();
+
 /** CONSUME will happily overdrink with turns left over, so this waits for garbo */
 export const nightcap = (): LoopsieTask =>
-  consumeNightcap("Nightcap", { ready: turnsSpent, blocking: true });
+  consumeNightcap("Nightcap", { ready: turnsSpent, completed: nightcapped, blocking: true });
 
 const maydayPackage = $item`MayDay™ supply package`;
 
@@ -143,6 +119,5 @@ export function mayday(): LoopsieTask {
     name: "MayDay",
     completed: () => !have(maydayPackage),
     do: () => use(maydayPackage, itemAmount(maydayPackage)),
-    limit: { tries: 1 },
   };
 }

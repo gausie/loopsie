@@ -1,9 +1,9 @@
 import { Engine, Quest, Task } from "grimoire-kolmafia";
-import { userConfirm } from "kolmafia";
+import { myFamiliar, print, userConfirm, useFamiliar } from "kolmafia";
 import { $effect, have, uneffect } from "libram";
 
 import { args } from "./args";
-import { debug } from "./lib";
+import { stooper, stooperHoldingLiver } from "./lib";
 import { ProfitTracker } from "./profits";
 
 export type LoopsieTask = Task & {
@@ -15,14 +15,17 @@ export type LoopsieTask = Task & {
 export type LoopsieQuest = Quest<LoopsieTask>;
 
 export class LoopsieEngine extends Engine<never, LoopsieTask> {
-  profits = new ProfitTracker();
+  profits = args.list ? undefined : new ProfitTracker();
   confirmed = new Set<string>();
 
   constructor(tasks: LoopsieTask[], completed: string[]) {
     const skip = new Set(completed);
-    super(tasks.map((t) => (skip.has(t.name) ? { ...t, completed: () => true } : t)));
+    super(
+      tasks.map((t) => (skip.has(t.name) ? { ...t, completed: () => true } : t)),
+      { default_task_options: { limit: { tries: 1 } } },
+    );
     for (const name of skip) {
-      if (!this.tasks_by_name.has(name)) debug(`Unknown task in completed=: ${name}`, "red");
+      if (!this.tasks_by_name.has(name)) print(`Unknown task in completed=: ${name}`, "red");
     }
   }
 
@@ -36,7 +39,9 @@ export class LoopsieEngine extends Engine<never, LoopsieTask> {
     try {
       super.execute(task);
     } finally {
-      this.profits.record(task.tracking ?? "Other");
+      // Anything can swap familiars, so put Stooper back rather than trusting every task to
+      if (stooperHoldingLiver() && myFamiliar() !== stooper) useFamiliar(stooper);
+      this.profits?.record(task.tracking ?? "Other");
     }
   }
 
@@ -48,6 +53,6 @@ export class LoopsieEngine extends Engine<never, LoopsieTask> {
 
   destruct(): void {
     super.destruct();
-    this.profits.print();
+    this.profits?.print();
   }
 }

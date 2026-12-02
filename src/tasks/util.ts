@@ -1,5 +1,5 @@
 import { LoopsieTask } from "../engine";
-import { cliExecuteThrow, isDone, markDone } from "../lib";
+import { cliExecuteThrow, isDone, markDone, Scope } from "../lib";
 
 /**
  * A task for a CLI command whose effects we can't cheaply observe from game state. The command
@@ -8,7 +8,7 @@ import { cliExecuteThrow, isDone, markDone } from "../lib";
 export function once(
   name: string,
   command: string | (() => void),
-  scope: "day" | "ascension",
+  scope: Scope,
   extra: Partial<LoopsieTask> = {},
 ): LoopsieTask {
   return {
@@ -16,7 +16,6 @@ export function once(
     completed: () => isDone(name, scope),
     do: typeof command === "string" ? () => cliExecuteThrow(command) : command,
     post: () => markDone(name, scope),
-    limit: { tries: 1 },
     ...extra,
   };
 }

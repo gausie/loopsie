@@ -6,9 +6,7 @@ import { numberWithCommas } from "./lib";
 
 const PROFIT_PREF = "_loopsieProfits";
 
-const { value } = makeValue();
-
-type ProfitRecord = { order: number; meat: number; items: number; turns: number; minutes: number };
+type ProfitRecord = { meat: number; items: number; turns: number; minutes: number };
 type Records = Record<string, ProfitRecord>;
 
 function load(): Records {
@@ -25,13 +23,19 @@ function load(): Records {
  */
 export class ProfitTracker {
   records = load();
-  session = Session.current();
-  turns = myTurncount();
-  time = gametimeToInt();
-  ascensions = myAscensions();
+  // Building the value table walks every item, so only pay for it once something is recorded
+  value?: ReturnType<typeof makeValue>["value"];
+  session!: Session;
+  turns!: number;
+  time!: number;
+  ascensions!: number;
 
-  reset(): void {
-    this.session = Session.current();
+  constructor() {
+    this.reset();
+  }
+
+  reset(session = Session.current()): void {
+    this.session = session;
     this.turns = myTurncount();
     this.time = gametimeToInt();
     this.ascensions = myAscensions();
@@ -43,39 +47,40 @@ export class ProfitTracker {
       return;
     }
 
-    const diff = Session.current().diff(this.session).value(value);
-    const record = (this.records[tag] ??= {
-      order: Object.keys(this.records).length,
-      meat: 0,
-      items: 0,
-      turns: 0,
-      minutes: 0,
-    });
+    const value = (this.value ??= makeValue().value);
+    const now = Session.current();
+    // Historical prices up to a week old are fine here and spare a mall search per new item
+    const diff = now.diff(this.session).value((item) => value(item, true));
+    const record = (this.records[tag] ??= { meat: 0, items: 0, turns: 0, minutes: 0 });
     record.meat += diff.meat;
     record.items += diff.items;
     record.turns += myTurncount() - this.turns;
     record.minutes += (gametimeToInt() - this.time) / 60_000;
 
     set(PROFIT_PREF, JSON.stringify(this.records));
-    this.reset();
+    this.reset(now);
   }
 
   print(): void {
-    const entries = Object.entries(this.records).sort(([, a], [, b]) => a.order - b.order);
+    const entries = Object.entries(this.records);
     if (entries.length === 0) return;
 
     print("");
     print("== loopsie today ==", "blue");
-    const total = { meat: 0, items: 0, turns: 0, minutes: 0 };
     for (const [tag, r] of entries) {
       print(
         `${tag}: ${numberWithCommas(r.meat)} meat + ${numberWithCommas(r.items)} items, ${r.turns} turns, ${Math.round(r.minutes)} min`,
       );
-      total.meat += r.meat;
-      total.items += r.items;
-      total.turns += r.turns;
-      total.minutes += r.minutes;
     }
+    const total = entries.reduce<ProfitRecord>(
+      (sum, [, r]) => ({
+        meat: sum.meat + r.meat,
+        items: sum.items + r.items,
+        turns: sum.turns + r.turns,
+        minutes: sum.minutes + r.minutes,
+      }),
+      { meat: 0, items: 0, turns: 0, minutes: 0 },
+    );
     print(
       `Total: ${numberWithCommas(total.meat + total.items)} (${numberWithCommas(total.meat)} meat + ${numberWithCommas(total.items)} items), ${total.turns} turns, ${Math.round(total.minutes)} min`,
       "blue",

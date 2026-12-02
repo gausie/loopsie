@@ -4,15 +4,15 @@ import { sinceKolmafiaRevision } from "libram";
 
 import { args } from "./args";
 import { LoopsieEngine } from "./engine";
-import { debug, rolloverForecast, secondsUntilRollover } from "./lib";
+import { rolloverForecast, secondsUntilRollover } from "./lib";
 import { quests } from "./quests";
 import { strategy } from "./strategy";
 
 function listTasks(engine: LoopsieEngine): void {
   for (const task of engine.tasks) {
-    if (task.completed()) debug(`${task.name}: done`, "gray");
-    else if (engine.available(task)) debug(`${task.name}: available`);
-    else debug(`${task.name}: not ready`, "red");
+    if (task.completed()) print(`${task.name}: done`, "gray");
+    else if (engine.available(task)) print(`${task.name}: available`);
+    else print(`${task.name}: not ready`, "red");
   }
 }
 
@@ -43,13 +43,8 @@ export function main(command = ""): void {
     Args.showHelp(args);
     return;
   }
-  if (!["cs", "none"].includes(args.path)) abort(`Unknown path ${args.path}`);
-  if (!["farm", "crimbo"].includes(args.mode)) abort(`Unknown mode ${args.mode}`);
 
-  const completed = (args.completed ?? "")
-    .split(",")
-    .map((s) => s.trim())
-    .filter((s) => s.length > 0);
+  const completed = (args.completed ?? []).filter((s) => s.length > 0);
   const minutes = Math.floor(secondsUntilRollover() / 60);
   if (!args.list && minutes < args.rolloverbuffer) {
     abort(`Only ${minutes} minutes until rollover; not starting.`);

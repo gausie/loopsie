@@ -7,17 +7,12 @@ import {
   myFamiliar,
   myInebriety,
   numericModifier,
-  print,
   rollover,
 } from "kolmafia";
 import { $familiar, $item, clamp, get, have, set } from "libram";
 
 export function cliExecuteThrow(command: string): void {
   if (!cliExecute(command)) throw `Failed to execute: ${command}`;
-}
-
-export function debug(message: string, color = "black"): void {
-  print(message, color);
 }
 
 export function numberWithCommas(x: number): string {
@@ -28,7 +23,7 @@ export function numberWithCommas(x: number): string {
 // number, because the pre-ascension and post-run legs each want to do things like PvP once.
 const DONE_PREF = "_loopsieDone";
 
-type Scope = "day" | "ascension";
+export type Scope = "day" | "ascension";
 
 function doneKey(name: string, scope: Scope): string {
   return scope === "day" ? name : `${myAscensions()}:${name}`;
@@ -49,11 +44,13 @@ export function markDone(name: string, scope: Scope = "ascension"): void {
   set(DONE_PREF, [...doneList(), doneKey(name, scope)].join(","));
 }
 
+export const kingLiberated = (): boolean => get("kingLiberated");
+
 export function ascendedToday(): boolean {
   return myDaycount() === 1;
 }
 
-const stooper = $familiar`Stooper`;
+export const stooper = $familiar`Stooper`;
 
 /** Liver limit, counting the extra point Stooper gives even if it is not currently out */
 export function stooperInebrietyLimit(): number {
@@ -62,6 +59,11 @@ export function stooperInebrietyLimit(): number {
 
 export function stooperDrunk(): boolean {
   return myInebriety() >= stooperInebrietyLimit();
+}
+
+/** Stooper is holding the last point of liver, so swapping it out would leave us overdrunk */
+export function stooperHoldingLiver(): boolean {
+  return have(stooper) && myInebriety() === stooperInebrietyLimit();
 }
 
 export function overdrunk(): boolean {
