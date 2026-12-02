@@ -2361,7 +2361,7 @@ var $thrall = createSingleConstant(require$$0.Thrall, require$$0.toThrall);
  */
 var $thralls = createPluralConstant(require$$0.Thrall);
 
-var _templateObject$1I, _templateObject2$1j, _templateObject3$1c, _templateObject4$11, _templateObject5$X, _templateObject6$S, _templateObject7$Q, _templateObject8$J, _templateObject9$F, _templateObject0$B, _templateObject1$z, _templateObject10$w, _templateObject11$v, _templateObject12$u, _templateObject13$s, _templateObject14$s, _templateObject15$r, _templateObject16$r, _templateObject17$q, _templateObject18$p, _templateObject19$p, _templateObject20$n, _templateObject21$n, _templateObject22$n, _templateObject23$m, _templateObject24$m, _templateObject25$m, _templateObject26$k, _templateObject27$j, _templateObject28$i, _templateObject29$i, _templateObject30$g, _templateObject31$g, _templateObject32$f, _templateObject33$f, _templateObject34$e, _templateObject35$e, _templateObject36$d, _templateObject37$d, _templateObject38$d, _templateObject39$d, _templateObject40$d, _templateObject41$c, _templateObject42$c, _templateObject43$a, _templateObject44$9, _templateObject45$9, _templateObject46$8, _templateObject47$8, _templateObject48$8, _templateObject49$6, _templateObject50$6, _templateObject51$6, _templateObject52$5, _templateObject53$5, _templateObject54$5, _templateObject55$5, _templateObject56$5, _templateObject57$5, _templateObject58$5, _templateObject59$5, _templateObject60$5, _templateObject61$5, _templateObject62$5, _templateObject63$5, _templateObject64$5;
+var _templateObject$1J, _templateObject2$1l, _templateObject3$1d, _templateObject4$12, _templateObject5$Y, _templateObject6$T, _templateObject7$R, _templateObject8$K, _templateObject9$F, _templateObject0$B, _templateObject1$z, _templateObject10$w, _templateObject11$v, _templateObject12$u, _templateObject13$s, _templateObject14$s, _templateObject15$r, _templateObject16$r, _templateObject17$q, _templateObject18$p, _templateObject19$p, _templateObject20$n, _templateObject21$n, _templateObject22$n, _templateObject23$m, _templateObject24$m, _templateObject25$m, _templateObject26$k, _templateObject27$j, _templateObject28$i, _templateObject29$i, _templateObject30$g, _templateObject31$g, _templateObject32$f, _templateObject33$f, _templateObject34$e, _templateObject35$e, _templateObject36$d, _templateObject37$d, _templateObject38$d, _templateObject39$d, _templateObject40$d, _templateObject41$c, _templateObject42$c, _templateObject43$a, _templateObject44$9, _templateObject45$9, _templateObject46$8, _templateObject47$8, _templateObject48$8, _templateObject49$6, _templateObject50$6, _templateObject51$6, _templateObject52$5, _templateObject53$5, _templateObject54$5, _templateObject55$5, _templateObject56$5, _templateObject57$5, _templateObject58$5, _templateObject59$5, _templateObject60$5, _templateObject61$5, _templateObject62$5, _templateObject63$5, _templateObject64$5;
 /**
  * Determines the current maximum Accordion Thief songs the player can have in their head
  *
@@ -2383,7 +2383,7 @@ function isSong(skillOrEffect) {
     return true;
   } else {
     var skill = skillOrEffect instanceof require$$0.Effect ? require$$0.toSkill(skillOrEffect) : skillOrEffect;
-    return skill.class === $class(_templateObject$1I || (_templateObject$1I = _taggedTemplateLiteral(["Accordion Thief"]))) && skill.buff;
+    return skill.class === $class(_templateObject$1J || (_templateObject$1J = _taggedTemplateLiteral(["Accordion Thief"]))) && skill.buff;
   }
 }
 /**
@@ -2515,13 +2515,13 @@ var Wanderer;
   Wanderer["Vote"] = "Vote Monster";
 })(Wanderer || (Wanderer = {}));
 var GARDEN_ITEMS = {
-  pumpkin: $item(_templateObject2$1j || (_templateObject2$1j = _taggedTemplateLiteral(["packet of pumpkin seeds"]))),
-  peppermint: $item(_templateObject3$1c || (_templateObject3$1c = _taggedTemplateLiteral(["Peppermint Pip Packet"]))),
-  skeleton: $item(_templateObject4$11 || (_templateObject4$11 = _taggedTemplateLiteral(["packet of dragon's teeth"]))),
-  beer: $item(_templateObject5$X || (_templateObject5$X = _taggedTemplateLiteral(["packet of beer seeds"]))),
-  winter: $item(_templateObject6$S || (_templateObject6$S = _taggedTemplateLiteral(["packet of winter seeds"]))),
-  thanksgarden: $item(_templateObject7$Q || (_templateObject7$Q = _taggedTemplateLiteral(["packet of thanksgarden seeds"]))),
-  grass: $item(_templateObject8$J || (_templateObject8$J = _taggedTemplateLiteral(["packet of tall grass seeds"]))),
+  pumpkin: $item(_templateObject2$1l || (_templateObject2$1l = _taggedTemplateLiteral(["packet of pumpkin seeds"]))),
+  peppermint: $item(_templateObject3$1d || (_templateObject3$1d = _taggedTemplateLiteral(["Peppermint Pip Packet"]))),
+  skeleton: $item(_templateObject4$12 || (_templateObject4$12 = _taggedTemplateLiteral(["packet of dragon's teeth"]))),
+  beer: $item(_templateObject5$Y || (_templateObject5$Y = _taggedTemplateLiteral(["packet of beer seeds"]))),
+  winter: $item(_templateObject6$T || (_templateObject6$T = _taggedTemplateLiteral(["packet of winter seeds"]))),
+  thanksgarden: $item(_templateObject7$R || (_templateObject7$R = _taggedTemplateLiteral(["packet of thanksgarden seeds"]))),
+  grass: $item(_templateObject8$K || (_templateObject8$K = _taggedTemplateLiteral(["packet of tall grass seeds"]))),
   mushroom: $item(_templateObject9$F || (_templateObject9$F = _taggedTemplateLiteral(["packet of mushroom spores"]))),
   rock: $item(_templateObject0$B || (_templateObject0$B = _taggedTemplateLiteral(["packet of rock seeds"]))),
   black_rose: $item(_templateObject1$z || (_templateObject1$z = _taggedTemplateLiteral(["black garden rose"])))
@@ -4868,7 +4868,7 @@ var MacroIfBlock = /*#__PURE__*/function () {
   }]);
 }();
 
-var _templateObject$1H, _templateObject2$1i, _templateObject3$1b, _templateObject4$10, _templateObject5$W, _templateObject6$R, _templateObject7$P, _templateObject8$I, _templateObject9$E, _templateObject0$A, _templateObject1$y, _templateObject10$v, _templateObject11$u, _templateObject12$t, _templateObject13$r, _templateObject14$r, _templateObject15$q, _templateObject16$q, _templateObject17$p, _templateObject18$o, _templateObject19$o, _templateObject20$m, _templateObject21$m, _templateObject22$m, _templateObject23$l, _templateObject24$l, _templateObject25$l, _templateObject26$j, _templateObject27$i, _templateObject28$h, _templateObject29$h, _templateObject30$f, _templateObject31$f, _templateObject32$e, _templateObject33$e, _templateObject34$d, _templateObject35$d, _templateObject36$c, _templateObject37$c, _templateObject38$c, _templateObject39$c, _templateObject40$c, _templateObject41$b, _templateObject42$b, _templateObject43$9, _templateObject44$8, _templateObject45$8, _templateObject46$7, _templateObject47$7, _templateObject48$7;
+var _templateObject$1I, _templateObject2$1k, _templateObject3$1c, _templateObject4$11, _templateObject5$X, _templateObject6$S, _templateObject7$Q, _templateObject8$J, _templateObject9$E, _templateObject0$A, _templateObject1$y, _templateObject10$v, _templateObject11$u, _templateObject12$t, _templateObject13$r, _templateObject14$r, _templateObject15$q, _templateObject16$q, _templateObject17$p, _templateObject18$o, _templateObject19$o, _templateObject20$m, _templateObject21$m, _templateObject22$m, _templateObject23$l, _templateObject24$l, _templateObject25$l, _templateObject26$j, _templateObject27$i, _templateObject28$h, _templateObject29$h, _templateObject30$f, _templateObject31$f, _templateObject32$e, _templateObject33$e, _templateObject34$d, _templateObject35$d, _templateObject36$c, _templateObject37$c, _templateObject38$c, _templateObject39$c, _templateObject40$c, _templateObject41$b, _templateObject42$b, _templateObject43$9, _templateObject44$8, _templateObject45$8, _templateObject46$7, _templateObject47$7, _templateObject48$7;
 function toMaximizerName(_ref) {
   var name = _ref.name,
     id = _ref.id;
@@ -4926,13 +4926,13 @@ function setDefaultMaximizeOptions(options) {
 }
 var modeableCommands$1 = ["backupcamera", "umbrella", "snowsuit", "edpiece", "retrocape", "parka", "jillcandle"];
 var modeableItems = {
-  backupcamera: $item(_templateObject$1H || (_templateObject$1H = _taggedTemplateLiteral(["backup camera"]))),
-  umbrella: $item(_templateObject2$1i || (_templateObject2$1i = _taggedTemplateLiteral(["unbreakable umbrella"]))),
-  snowsuit: $item(_templateObject3$1b || (_templateObject3$1b = _taggedTemplateLiteral(["Snow Suit"]))),
-  edpiece: $item(_templateObject4$10 || (_templateObject4$10 = _taggedTemplateLiteral(["The Crown of Ed the Undying"]))),
-  retrocape: $item(_templateObject5$W || (_templateObject5$W = _taggedTemplateLiteral(["unwrapped knock-off retro superhero cape"]))),
-  parka: $item(_templateObject6$R || (_templateObject6$R = _taggedTemplateLiteral(["Jurassic Parka"]))),
-  jillcandle: $item(_templateObject7$P || (_templateObject7$P = _taggedTemplateLiteral(["LED candle"])))
+  backupcamera: $item(_templateObject$1I || (_templateObject$1I = _taggedTemplateLiteral(["backup camera"]))),
+  umbrella: $item(_templateObject2$1k || (_templateObject2$1k = _taggedTemplateLiteral(["unbreakable umbrella"]))),
+  snowsuit: $item(_templateObject3$1c || (_templateObject3$1c = _taggedTemplateLiteral(["Snow Suit"]))),
+  edpiece: $item(_templateObject4$11 || (_templateObject4$11 = _taggedTemplateLiteral(["The Crown of Ed the Undying"]))),
+  retrocape: $item(_templateObject5$X || (_templateObject5$X = _taggedTemplateLiteral(["unwrapped knock-off retro superhero cape"]))),
+  parka: $item(_templateObject6$S || (_templateObject6$S = _taggedTemplateLiteral(["Jurassic Parka"]))),
+  jillcandle: $item(_templateObject7$Q || (_templateObject7$Q = _taggedTemplateLiteral(["LED candle"])))
 };
 var modeableState = {
   backupcamera: () => require$$0.getProperty("backupCameraMode"),
@@ -4990,7 +4990,7 @@ function applyModes(modes) {
   }
 }
 // Subset of slots that are valid for caching.
-var cachedSlots = $slots(_templateObject8$I || (_templateObject8$I = _taggedTemplateLiteral(["hat, weapon, off-hand, back, shirt, pants, acc1, acc2, acc3, familiar"])));
+var cachedSlots = $slots(_templateObject8$J || (_templateObject8$J = _taggedTemplateLiteral(["hat, weapon, off-hand, back, shirt, pants, acc1, acc2, acc3, familiar"])));
 var CacheEntry = /*#__PURE__*/_createClass(function CacheEntry(equipment, rider, familiar, canEquipItemCount, modes) {
   _classCallCheck(this, CacheEntry);
   _defineProperty(this, "equipment", void 0);
@@ -5656,20 +5656,20 @@ function actionSourcesAvailable(actions) {
   return sum(actions.filter(action => filterAction(action, constraints ?? {})), action => action.potential());
 }
 
-var _templateObject$1G, _templateObject2$1h, _templateObject3$1a, _templateObject4$$, _templateObject5$V, _templateObject6$Q, _templateObject7$O, _templateObject8$H, _templateObject9$D, _templateObject0$z, _templateObject1$x, _templateObject10$u, _templateObject11$t, _templateObject12$s, _templateObject13$q, _templateObject14$q, _templateObject15$p, _templateObject16$p, _templateObject17$o, _templateObject18$n, _templateObject19$n;
+var _templateObject$1H, _templateObject2$1j, _templateObject3$1b, _templateObject4$10, _templateObject5$W, _templateObject6$R, _templateObject7$P, _templateObject8$I, _templateObject9$D, _templateObject0$z, _templateObject1$x, _templateObject10$u, _templateObject11$t, _templateObject12$s, _templateObject13$q, _templateObject14$q, _templateObject15$p, _templateObject16$p, _templateObject17$o, _templateObject18$n, _templateObject19$n;
 /**
  * @returns Whether the Asdon is our current active workshed
  */
 function installed$5() {
-  return require$$0.getWorkshed() === $item(_templateObject$1G || (_templateObject$1G = _taggedTemplateLiteral(["Asdon Martin keyfob (on ring)"])));
+  return require$$0.getWorkshed() === $item(_templateObject$1H || (_templateObject$1H = _taggedTemplateLiteral(["Asdon Martin keyfob (on ring)"])));
 }
 /**
  * @returns `true` if we `have` the Asdon or if it's installed
  */
 function have$1f() {
-  return installed$5() || have$1g($item(_templateObject2$1h || (_templateObject2$1h = _taggedTemplateLiteral(["Asdon Martin keyfob (on ring)"]))));
+  return installed$5() || have$1g($item(_templateObject2$1j || (_templateObject2$1j = _taggedTemplateLiteral(["Asdon Martin keyfob (on ring)"]))));
 }
-var fuelSkiplist = $items(_templateObject3$1a || (_templateObject3$1a = _taggedTemplateLiteral(["cup of \"tea\", thermos of \"whiskey\", Lucky Lindy, Bee's Knees, Sockdollager, Ish Kabibble, Hot Socks, Phonus Balonus, Flivver, Sloppy Jalopy, glass of \"milk\""])));
+var fuelSkiplist = $items(_templateObject3$1b || (_templateObject3$1b = _taggedTemplateLiteral(["cup of \"tea\", thermos of \"whiskey\", Lucky Lindy, Bee's Knees, Sockdollager, Ish Kabibble, Hot Socks, Phonus Balonus, Flivver, Sloppy Jalopy, glass of \"milk\""])));
 function inventoryItems() {
   return require$$0.Item.all().filter(isFuelItem).filter(item => have$1g(item) && [100, require$$0.autosellPrice(item)].includes(getAcquirePrice(item)));
 }
@@ -5678,7 +5678,7 @@ function fuelEfficiency(_ref) {
     price = _ref.price;
   return getAverageAdventures(item) / price;
 }
-var ILLEGAL_FUELS = new Set($items(_templateObject4$$ || (_templateObject4$$ = _taggedTemplateLiteral(["large tankard of ale"]))));
+var ILLEGAL_FUELS = new Set($items(_templateObject4$10 || (_templateObject4$10 = _taggedTemplateLiteral(["large tankard of ale"]))));
 /**
  * @param it the item in question
  * @returns Can `it` be used as Asdon fuel?
@@ -5743,11 +5743,11 @@ function fillWith(item, targetUnits, obtain) {
   }
 }
 var obtainBread = amount => {
-  var breadToMake = amount - require$$0.itemAmount($item(_templateObject5$V || (_templateObject5$V = _taggedTemplateLiteral(["loaf of soda bread"]))));
+  var breadToMake = amount - require$$0.itemAmount($item(_templateObject5$W || (_templateObject5$W = _taggedTemplateLiteral(["loaf of soda bread"]))));
   if (breadToMake <= 0) return;
-  if (require$$0.npcPrice($item(_templateObject6$Q || (_templateObject6$Q = _taggedTemplateLiteral(["wad of dough"])))) === 0 && require$$0.npcPrice($item(_templateObject7$O || (_templateObject7$O = _taggedTemplateLiteral(["all-purpose flower"])))) > 0) {
+  if (require$$0.npcPrice($item(_templateObject6$R || (_templateObject6$R = _taggedTemplateLiteral(["wad of dough"])))) === 0 && require$$0.npcPrice($item(_templateObject7$P || (_templateObject7$P = _taggedTemplateLiteral(["all-purpose flower"])))) > 0) {
     var maxTries = Math.ceil(breadToMake / 35); // minimum amount of wad of dough created from all-purpose flower is 35
-    for (var i = 0; i < maxTries && require$$0.availableAmount($item(_templateObject8$H || (_templateObject8$H = _taggedTemplateLiteral(["wad of dough"])))) < breadToMake; i++) {
+    for (var i = 0; i < maxTries && require$$0.availableAmount($item(_templateObject8$I || (_templateObject8$I = _taggedTemplateLiteral(["wad of dough"])))) < breadToMake; i++) {
       require$$0.buy($item(_templateObject9$D || (_templateObject9$D = _taggedTemplateLiteral(["all-purpose flower"]))));
       require$$0.use($item(_templateObject0$z || (_templateObject0$z = _taggedTemplateLiteral(["all-purpose flower"]))));
     }
@@ -5870,26 +5870,26 @@ var AsdonMartin = /*#__PURE__*/Object.freeze({
   isFuelItem: isFuelItem
 });
 
-var _templateObject$1F, _templateObject2$1g, _templateObject3$19, _templateObject4$_, _templateObject5$U, _templateObject6$P, _templateObject7$N, _templateObject8$G, _templateObject9$C, _templateObject0$y, _templateObject1$w, _templateObject10$t, _templateObject11$s, _templateObject12$r, _templateObject13$p, _templateObject14$p, _templateObject15$o, _templateObject16$o, _templateObject17$n, _templateObject18$m, _templateObject19$m, _templateObject20$l, _templateObject21$l, _templateObject22$l, _templateObject23$k, _templateObject24$k, _templateObject25$k, _templateObject26$i, _templateObject27$h, _templateObject28$g, _templateObject29$g, _templateObject30$e, _templateObject31$e, _templateObject32$d, _templateObject33$d, _templateObject34$c, _templateObject35$c, _templateObject36$b, _templateObject37$b, _templateObject38$b, _templateObject39$b, _templateObject40$b, _templateObject41$a, _templateObject42$a;
+var _templateObject$1G, _templateObject2$1i, _templateObject3$1a, _templateObject4$$, _templateObject5$V, _templateObject6$Q, _templateObject7$O, _templateObject8$H, _templateObject9$C, _templateObject0$y, _templateObject1$w, _templateObject10$t, _templateObject11$s, _templateObject12$r, _templateObject13$p, _templateObject14$p, _templateObject15$o, _templateObject16$o, _templateObject17$n, _templateObject18$m, _templateObject19$m, _templateObject20$l, _templateObject21$l, _templateObject22$l, _templateObject23$k, _templateObject24$k, _templateObject25$k, _templateObject26$i, _templateObject27$h, _templateObject28$g, _templateObject29$g, _templateObject30$e, _templateObject31$e, _templateObject32$d, _templateObject33$d, _templateObject34$c, _templateObject35$c, _templateObject36$b, _templateObject37$b, _templateObject38$b, _templateObject39$b, _templateObject40$b, _templateObject41$a, _templateObject42$a;
 // Value of _lastCombatStarted the last time we updated scrapbook charges.
 var scrapbookChargesLastUpdated = get$2("_lastCombatStarted");
 // Free unlimited source every 30 turns.
 // Does not work on special monsters so needs a backup, see tryFindFreeRun.
 // banishedMonsters isn't updated if the banish succeeds on an unbanishable monster
-var asdonMartinSource = new ActionSource($skill(_templateObject$1F || (_templateObject$1F = _taggedTemplateLiteral(["Asdon Martin: Spring-Loaded Front Bumper"]))), () => {
+var asdonMartinSource = new ActionSource($skill(_templateObject$1G || (_templateObject$1G = _taggedTemplateLiteral(["Asdon Martin: Spring-Loaded Front Bumper"]))), () => {
   if (!installed$5()) return 0;
   var banishes = get$2("banishedMonsters").split(":");
   var bumperIndex = banishes.map(string => string.toLowerCase()).indexOf("spring-loaded front bumper");
   if (bumperIndex === -1) return 1;
   return require$$0.myTurncount() - parseInt(banishes[bumperIndex + 1]) > 30 ? 1 : 0;
-}, Macro.trySkill($skill(_templateObject2$1g || (_templateObject2$1g = _taggedTemplateLiteral(["Asdon Martin: Spring-Loaded Front Bumper"])))), {
+}, Macro.trySkill($skill(_templateObject2$1i || (_templateObject2$1i = _taggedTemplateLiteral(["Asdon Martin: Spring-Loaded Front Bumper"])))), {
   preparation: () => fillTo(50)
 });
 var banishSources = [
 // Free limited sources
-new ActionSource($skill(_templateObject3$19 || (_templateObject3$19 = _taggedTemplateLiteral(["Snokebomb"]))), () => have$1g($skill(_templateObject4$_ || (_templateObject4$_ = _taggedTemplateLiteral(["Snokebomb"])))) ? 3 - get$2("_snokebombUsed") : 0, Macro.skill($skill(_templateObject5$U || (_templateObject5$U = _taggedTemplateLiteral(["Snokebomb"])))), {
+new ActionSource($skill(_templateObject3$1a || (_templateObject3$1a = _taggedTemplateLiteral(["Snokebomb"]))), () => have$1g($skill(_templateObject4$$ || (_templateObject4$$ = _taggedTemplateLiteral(["Snokebomb"])))) ? 3 - get$2("_snokebombUsed") : 0, Macro.skill($skill(_templateObject5$V || (_templateObject5$V = _taggedTemplateLiteral(["Snokebomb"])))), {
   preparation: () => require$$0.restoreMp(50)
-}), new ActionSource($skill(_templateObject6$P || (_templateObject6$P = _taggedTemplateLiteral(["Emotionally Chipped"]))), () => have$1g($skill(_templateObject7$N || (_templateObject7$N = _taggedTemplateLiteral(["Emotionally Chipped"])))) ? 3 - get$2("_feelHatredUsed") : 0, Macro.skill($skill(_templateObject8$G || (_templateObject8$G = _taggedTemplateLiteral(["Feel Hatred"]))))), new ActionSource($item(_templateObject9$C || (_templateObject9$C = _taggedTemplateLiteral(["Kremlin's Greatest Briefcase"]))), () => have$1g($item(_templateObject0$y || (_templateObject0$y = _taggedTemplateLiteral(["Kremlin's Greatest Briefcase"])))) ? 3 - get$2("_kgbTranquilizerDartUses") : 0, Macro.skill($skill(_templateObject1$w || (_templateObject1$w = _taggedTemplateLiteral(["KGB tranquilizer dart"])))), {
+}), new ActionSource($skill(_templateObject6$Q || (_templateObject6$Q = _taggedTemplateLiteral(["Emotionally Chipped"]))), () => have$1g($skill(_templateObject7$O || (_templateObject7$O = _taggedTemplateLiteral(["Emotionally Chipped"])))) ? 3 - get$2("_feelHatredUsed") : 0, Macro.skill($skill(_templateObject8$H || (_templateObject8$H = _taggedTemplateLiteral(["Feel Hatred"]))))), new ActionSource($item(_templateObject9$C || (_templateObject9$C = _taggedTemplateLiteral(["Kremlin's Greatest Briefcase"]))), () => have$1g($item(_templateObject0$y || (_templateObject0$y = _taggedTemplateLiteral(["Kremlin's Greatest Briefcase"])))) ? 3 - get$2("_kgbTranquilizerDartUses") : 0, Macro.skill($skill(_templateObject1$w || (_templateObject1$w = _taggedTemplateLiteral(["KGB tranquilizer dart"])))), {
   equipmentRequirements: () => new Requirement([], {
     forceEquip: $items(_templateObject10$t || (_templateObject10$t = _taggedTemplateLiteral(["Kremlin's Greatest Briefcase"])))
   })
@@ -5970,14 +5970,14 @@ function ensureBanish(constraints) {
   return source;
 }
 
-var _templateObject$1E, _templateObject2$1f, _templateObject3$18, _templateObject4$Z, _templateObject5$T, _templateObject6$O, _templateObject7$M, _templateObject8$F, _templateObject9$B, _templateObject0$x, _templateObject1$v, _templateObject10$s, _templateObject11$r, _templateObject12$q, _templateObject13$o, _templateObject14$o, _templateObject15$n, _templateObject16$n, _templateObject17$m, _templateObject18$l, _templateObject19$l, _templateObject20$k, _templateObject21$k, _templateObject22$k, _templateObject23$j, _templateObject24$j, _templateObject25$j, _templateObject26$h, _templateObject27$g, _templateObject28$f, _templateObject29$f, _templateObject30$d, _templateObject31$d, _templateObject32$c, _templateObject33$c, _templateObject34$b, _templateObject35$b, _templateObject36$a, _templateObject37$a, _templateObject38$a, _templateObject39$a, _templateObject40$a, _templateObject41$9, _templateObject42$9, _templateObject43$8;
+var _templateObject$1F, _templateObject2$1h, _templateObject3$19, _templateObject4$_, _templateObject5$U, _templateObject6$P, _templateObject7$N, _templateObject8$G, _templateObject9$B, _templateObject0$x, _templateObject1$v, _templateObject10$s, _templateObject11$r, _templateObject12$q, _templateObject13$o, _templateObject14$o, _templateObject15$n, _templateObject16$n, _templateObject17$m, _templateObject18$l, _templateObject19$l, _templateObject20$k, _templateObject21$k, _templateObject22$k, _templateObject23$j, _templateObject24$j, _templateObject25$j, _templateObject26$h, _templateObject27$g, _templateObject28$f, _templateObject29$f, _templateObject30$d, _templateObject31$d, _templateObject32$c, _templateObject33$c, _templateObject34$b, _templateObject35$b, _templateObject36$a, _templateObject37$a, _templateObject38$a, _templateObject39$a, _templateObject40$a, _templateObject41$9, _templateObject42$9, _templateObject43$8;
 var freeKillSources = [
 // Free limited sources
-new ActionSource($skill(_templateObject$1E || (_templateObject$1E = _taggedTemplateLiteral(["Gingerbread Mob Hit"]))), () => !get$2("_gingerbreadMobHitUsed") && have$1g($skill(_templateObject2$1f || (_templateObject2$1f = _taggedTemplateLiteral(["Gingerbread Mob Hit"])))) ? 1 : 0, Macro.skill($skill(_templateObject3$18 || (_templateObject3$18 = _taggedTemplateLiteral(["Gingerbread Mob Hit"])))), {
+new ActionSource($skill(_templateObject$1F || (_templateObject$1F = _taggedTemplateLiteral(["Gingerbread Mob Hit"]))), () => !get$2("_gingerbreadMobHitUsed") && have$1g($skill(_templateObject2$1h || (_templateObject2$1h = _taggedTemplateLiteral(["Gingerbread Mob Hit"])))) ? 1 : 0, Macro.skill($skill(_templateObject3$19 || (_templateObject3$19 = _taggedTemplateLiteral(["Gingerbread Mob Hit"])))), {
   preparation: () => require$$0.restoreMp(30)
-}), new ActionSource($skill(_templateObject4$Z || (_templateObject4$Z = _taggedTemplateLiteral(["Shattering Punch"]))), () => have$1g($skill(_templateObject5$T || (_templateObject5$T = _taggedTemplateLiteral(["Shattering Punch"])))) ? 3 - get$2("_shatteringPunchUsed") : 0, Macro.skill($skill(_templateObject6$O || (_templateObject6$O = _taggedTemplateLiteral(["Shattering Punch"])))), {
+}), new ActionSource($skill(_templateObject4$_ || (_templateObject4$_ = _taggedTemplateLiteral(["Shattering Punch"]))), () => have$1g($skill(_templateObject5$U || (_templateObject5$U = _taggedTemplateLiteral(["Shattering Punch"])))) ? 3 - get$2("_shatteringPunchUsed") : 0, Macro.skill($skill(_templateObject6$P || (_templateObject6$P = _taggedTemplateLiteral(["Shattering Punch"])))), {
   preparation: () => require$$0.restoreMp(30)
-}), new ActionSource($item(_templateObject7$M || (_templateObject7$M = _taggedTemplateLiteral(["replica bat-oomerang"]))), () => have$1g($item(_templateObject8$F || (_templateObject8$F = _taggedTemplateLiteral(["replica bat-oomerang"])))) ? 3 - get$2("_usedReplicaBatoomerang") : 0, Macro.item($item(_templateObject9$B || (_templateObject9$B = _taggedTemplateLiteral(["replica bat-oomerang"]))))), new ActionSource($item(_templateObject0$x || (_templateObject0$x = _taggedTemplateLiteral(["The Jokester's gun"]))), () => !get$2("_firedJokestersGun") && have$1g($item(_templateObject1$v || (_templateObject1$v = _taggedTemplateLiteral(["The Jokester's gun"])))) && require$$0.canEquip($item(_templateObject10$s || (_templateObject10$s = _taggedTemplateLiteral(["The Jokester's gun"])))) ? 1 : 0, Macro.skill($skill(_templateObject11$r || (_templateObject11$r = _taggedTemplateLiteral(["Fire the Jokester's Gun"])))), {
+}), new ActionSource($item(_templateObject7$N || (_templateObject7$N = _taggedTemplateLiteral(["replica bat-oomerang"]))), () => have$1g($item(_templateObject8$G || (_templateObject8$G = _taggedTemplateLiteral(["replica bat-oomerang"])))) ? 3 - get$2("_usedReplicaBatoomerang") : 0, Macro.item($item(_templateObject9$B || (_templateObject9$B = _taggedTemplateLiteral(["replica bat-oomerang"]))))), new ActionSource($item(_templateObject0$x || (_templateObject0$x = _taggedTemplateLiteral(["The Jokester's gun"]))), () => !get$2("_firedJokestersGun") && have$1g($item(_templateObject1$v || (_templateObject1$v = _taggedTemplateLiteral(["The Jokester's gun"])))) && require$$0.canEquip($item(_templateObject10$s || (_templateObject10$s = _taggedTemplateLiteral(["The Jokester's gun"])))) ? 1 : 0, Macro.skill($skill(_templateObject11$r || (_templateObject11$r = _taggedTemplateLiteral(["Fire the Jokester's Gun"])))), {
   equipmentRequirements: () => new Requirement([], {
     forceEquip: $items(_templateObject12$q || (_templateObject12$q = _taggedTemplateLiteral(["The Jokester's gun"])))
   })
@@ -6040,8 +6040,8 @@ function ensureFreeKill(constraints) {
   return source;
 }
 
-var _templateObject$1D, _templateObject2$1e, _templateObject3$17;
-var familiar$8 = $familiar(_templateObject$1D || (_templateObject$1D = _taggedTemplateLiteral(["Frumious Bandersnatch"])));
+var _templateObject$1E, _templateObject2$1g, _templateObject3$18;
+var familiar$8 = $familiar(_templateObject$1E || (_templateObject$1E = _taggedTemplateLiteral(["Frumious Bandersnatch"])));
 /**
  * Determines whether the player has the Frumious Bandersnatch in their
  * terrarium
@@ -6093,8 +6093,8 @@ function couldRunaway$1() {
   var considerWeightAdjustment = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : true;
   return have$1e() && getRemainingRunaways$1(considerWeightAdjustment) > 0;
 }
-var odeSkill = $skill(_templateObject2$1e || (_templateObject2$1e = _taggedTemplateLiteral(["The Ode to Booze"])));
-var odeEffect = $effect(_templateObject3$17 || (_templateObject3$17 = _taggedTemplateLiteral(["Ode to Booze"])));
+var odeSkill = $skill(_templateObject2$1g || (_templateObject2$1g = _taggedTemplateLiteral(["The Ode to Booze"])));
+var odeEffect = $effect(_templateObject3$18 || (_templateObject3$18 = _taggedTemplateLiteral(["Ode to Booze"])));
 /**
  * Determine whether the player can use their Bandersnatch to get a
  * free run right now
@@ -6153,8 +6153,8 @@ var Bandersnatch = /*#__PURE__*/Object.freeze({
   prepareRunaway: prepareRunaway$1
 });
 
-var _templateObject$1C;
-var familiar$7 = $familiar(_templateObject$1C || (_templateObject$1C = _taggedTemplateLiteral(["Pair of Stomping Boots"])));
+var _templateObject$1D;
+var familiar$7 = $familiar(_templateObject$1D || (_templateObject$1D = _taggedTemplateLiteral(["Pair of Stomping Boots"])));
 /**
  * @returns whether the player has the Pair of Stomping Boots in their terrarium
  */
@@ -6221,23 +6221,23 @@ var StompingBoots = /*#__PURE__*/Object.freeze({
   prepareRunaway: prepareRunaway
 });
 
-var _templateObject$1B, _templateObject2$1d, _templateObject3$16, _templateObject4$Y, _templateObject5$S, _templateObject6$N, _templateObject7$L, _templateObject8$E, _templateObject9$A, _templateObject0$w, _templateObject1$u, _templateObject10$r, _templateObject11$q, _templateObject12$p, _templateObject13$n, _templateObject14$n, _templateObject15$m, _templateObject16$m, _templateObject17$l, _templateObject18$k, _templateObject19$k, _templateObject20$j, _templateObject21$j, _templateObject22$j;
+var _templateObject$1C, _templateObject2$1f, _templateObject3$17, _templateObject4$Z, _templateObject5$T, _templateObject6$O, _templateObject7$M, _templateObject8$F, _templateObject9$A, _templateObject0$w, _templateObject1$u, _templateObject10$r, _templateObject11$q, _templateObject12$p, _templateObject13$n, _templateObject14$n, _templateObject15$m, _templateObject16$m, _templateObject17$l, _templateObject18$k, _templateObject19$k, _templateObject20$j, _templateObject21$j, _templateObject22$j;
 var everythingLooksGreen = function everythingLooksGreen() {
   var otherClause = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : () => true;
-  return () => otherClause() && !have$1g($effect(_templateObject$1B || (_templateObject$1B = _taggedTemplateLiteral(["Everything Looks Green"])))) ? 1 : 0;
+  return () => otherClause() && !have$1g($effect(_templateObject$1C || (_templateObject$1C = _taggedTemplateLiteral(["Everything Looks Green"])))) ? 1 : 0;
 };
 var freeRunSources = [
 // Free unlimited source
-new ActionSource($item(_templateObject2$1d || (_templateObject2$1d = _taggedTemplateLiteral(["spring shoes"]))), everythingLooksGreen(() => have$1g($item(_templateObject3$16 || (_templateObject3$16 = _taggedTemplateLiteral(["spring shoes"]))))), Macro.skill($skill(_templateObject4$Y || (_templateObject4$Y = _taggedTemplateLiteral(["Spring Away"])))), {
+new ActionSource($item(_templateObject2$1f || (_templateObject2$1f = _taggedTemplateLiteral(["spring shoes"]))), everythingLooksGreen(() => have$1g($item(_templateObject3$17 || (_templateObject3$17 = _taggedTemplateLiteral(["spring shoes"]))))), Macro.skill($skill(_templateObject4$Z || (_templateObject4$Z = _taggedTemplateLiteral(["Spring Away"])))), {
   equipmentRequirements: () => new Requirement([], {
-    forceEquip: $items(_templateObject5$S || (_templateObject5$S = _taggedTemplateLiteral(["spring shoes"])))
+    forceEquip: $items(_templateObject5$T || (_templateObject5$T = _taggedTemplateLiteral(["spring shoes"])))
   })
 }),
 // Free limited sources
-new ActionSource($familiar(_templateObject6$N || (_templateObject6$N = _taggedTemplateLiteral(["Frumious Bandersnatch"]))), () => (have$1g($effect(_templateObject7$L || (_templateObject7$L = _taggedTemplateLiteral(["Ode to Booze"])))) || getSongCount() < getSongLimit()) && couldRunaway$1() ? getRemainingRunaways$1() : 0, Macro.step("runaway"), {
+new ActionSource($familiar(_templateObject6$O || (_templateObject6$O = _taggedTemplateLiteral(["Frumious Bandersnatch"]))), () => (have$1g($effect(_templateObject7$M || (_templateObject7$M = _taggedTemplateLiteral(["Ode to Booze"])))) || getSongCount() < getSongLimit()) && couldRunaway$1() ? getRemainingRunaways$1() : 0, Macro.step("runaway"), {
   equipmentRequirements: () => new Requirement(["Familiar Weight"], {}),
   preparation: () => {
-    ensureEffect($effect(_templateObject8$E || (_templateObject8$E = _taggedTemplateLiteral(["Ode to Booze"]))));
+    ensureEffect($effect(_templateObject8$F || (_templateObject8$F = _taggedTemplateLiteral(["Ode to Booze"]))));
     return have$1g($effect(_templateObject9$A || (_templateObject9$A = _taggedTemplateLiteral(["Ode to Booze"]))));
   },
   familiar: () => $familiar(_templateObject0$w || (_templateObject0$w = _taggedTemplateLiteral(["Frumious Bandersnatch"])))
@@ -6303,12 +6303,12 @@ function signIdToName(id) {
   return MoonSigns[id - 1] || "None";
 }
 
-var _templateObject$1A, _templateObject2$1c;
+var _templateObject$1B, _templateObject2$1e;
 /**
  * @returns Whether the player has a Temporal Riftlet in their terrarium
  */
 function have$1c() {
-  return have$1g($familiar(_templateObject$1A || (_templateObject$1A = _taggedTemplateLiteral(["Temporal Riftlet"]))));
+  return have$1g($familiar(_templateObject$1B || (_templateObject$1B = _taggedTemplateLiteral(["Temporal Riftlet"]))));
 }
 /**
  * Calculate expected adventures per combat victory for a Temporal Riftlet.
@@ -6317,7 +6317,7 @@ function have$1c() {
  * @returns Expected adventures
  */
 function expectedAdvsPerCombat$1() {
-  var weight = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : totalFamiliarWeight($familiar(_templateObject2$1c || (_templateObject2$1c = _taggedTemplateLiteral(["Temporal Riftlet"]))));
+  var weight = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : totalFamiliarWeight($familiar(_templateObject2$1e || (_templateObject2$1e = _taggedTemplateLiteral(["Temporal Riftlet"]))));
   return Math.min(weight, 222) / 1000;
 }
 
@@ -6327,8 +6327,8 @@ var TemporalRiftlet = /*#__PURE__*/Object.freeze({
   have: have$1c
 });
 
-var _templateObject$1z;
-var familiar$6 = $familiar(_templateObject$1z || (_templateObject$1z = _taggedTemplateLiteral(["Comma Chameleon"])));
+var _templateObject$1A;
+var familiar$6 = $familiar(_templateObject$1A || (_templateObject$1A = _taggedTemplateLiteral(["Comma Chameleon"])));
 /**
  * Determines whether the player has the Comma Chameleon in their
  * terrarium
@@ -6372,26 +6372,26 @@ var CommaChameleon = /*#__PURE__*/Object.freeze({
   transform: transform
 });
 
-var _templateObject$1y, _templateObject2$1b, _templateObject3$15, _templateObject4$X, _templateObject5$R, _templateObject6$M, _templateObject7$K, _templateObject8$D, _templateObject9$z, _templateObject0$v, _templateObject1$t;
+var _templateObject$1z, _templateObject2$1d, _templateObject3$16, _templateObject4$Y, _templateObject5$S, _templateObject6$N, _templateObject7$L, _templateObject8$E, _templateObject9$z, _templateObject0$v, _templateObject1$t;
 var stickers = {
-  unicorn: $item(_templateObject$1y || (_templateObject$1y = _taggedTemplateLiteral(["scratch 'n' sniff unicorn sticker"]))),
-  apple: $item(_templateObject2$1b || (_templateObject2$1b = _taggedTemplateLiteral(["scratch 'n' sniff apple sticker"]))),
-  UPC: $item(_templateObject3$15 || (_templateObject3$15 = _taggedTemplateLiteral(["scratch 'n' sniff UPC sticker"]))),
-  wrestler: $item(_templateObject4$X || (_templateObject4$X = _taggedTemplateLiteral(["scratch 'n' sniff wrestler sticker"]))),
-  dragon: $item(_templateObject5$R || (_templateObject5$R = _taggedTemplateLiteral(["scratch 'n' sniff dragon sticker"]))),
-  rockband: $item(_templateObject6$M || (_templateObject6$M = _taggedTemplateLiteral(["scratch 'n' sniff rock band sticker"])))
+  unicorn: $item(_templateObject$1z || (_templateObject$1z = _taggedTemplateLiteral(["scratch 'n' sniff unicorn sticker"]))),
+  apple: $item(_templateObject2$1d || (_templateObject2$1d = _taggedTemplateLiteral(["scratch 'n' sniff apple sticker"]))),
+  UPC: $item(_templateObject3$16 || (_templateObject3$16 = _taggedTemplateLiteral(["scratch 'n' sniff UPC sticker"]))),
+  wrestler: $item(_templateObject4$Y || (_templateObject4$Y = _taggedTemplateLiteral(["scratch 'n' sniff wrestler sticker"]))),
+  dragon: $item(_templateObject5$S || (_templateObject5$S = _taggedTemplateLiteral(["scratch 'n' sniff dragon sticker"]))),
+  rockband: $item(_templateObject6$N || (_templateObject6$N = _taggedTemplateLiteral(["scratch 'n' sniff rock band sticker"])))
 };
 /**
  * @returns Whether the player has the Summon Stickers skill
  */
 function have$1a() {
-  return require$$0.haveSkill($skill(_templateObject7$K || (_templateObject7$K = _taggedTemplateLiteral(["Summon Stickers"]))));
+  return require$$0.haveSkill($skill(_templateObject7$L || (_templateObject7$L = _taggedTemplateLiteral(["Summon Stickers"]))));
 }
 /**
  * @returns The player's current sticker weapon
  */
 function weapon() {
-  return $items(_templateObject8$D || (_templateObject8$D = _taggedTemplateLiteral(["scratch 'n' sniff sword, scratch 'n' sniff crossbow"]))).find(i => require$$0.availableAmount(i)) ?? null;
+  return $items(_templateObject8$E || (_templateObject8$E = _taggedTemplateLiteral(["scratch 'n' sniff sword, scratch 'n' sniff crossbow"]))).find(i => require$$0.availableAmount(i)) ?? null;
 }
 var weapons = {
   sword: $item(_templateObject9$z || (_templateObject9$z = _taggedTemplateLiteral(["scratch 'n' sniff sword"]))),
@@ -6468,8 +6468,8 @@ var Stickers = /*#__PURE__*/Object.freeze({
   weapon: weapon
 });
 
-var _templateObject$1x;
-var sheet = $item(_templateObject$1x || (_templateObject$1x = _taggedTemplateLiteral(["Spooky Putty sheet"])));
+var _templateObject$1y;
+var sheet = $item(_templateObject$1y || (_templateObject$1y = _taggedTemplateLiteral(["Spooky Putty sheet"])));
 /**
  * See whether the player has a Spooky Putty item in some form
  *
@@ -6522,28 +6522,28 @@ var SpookyPutty = /*#__PURE__*/Object.freeze({
   useSpookyPuttySheet: useSpookyPuttySheet
 });
 
-var _templateObject$1w, _templateObject2$1a, _templateObject3$14, _templateObject4$W, _templateObject5$Q, _templateObject6$L, _templateObject7$J, _templateObject8$C, _templateObject9$y, _templateObject0$u, _templateObject1$s, _templateObject10$q, _templateObject11$p, _templateObject12$o, _templateObject13$m, _templateObject14$m, _templateObject15$l, _templateObject16$l, _templateObject17$k, _templateObject18$j, _templateObject19$j, _templateObject20$i, _templateObject21$i, _templateObject22$i, _templateObject23$i, _templateObject24$i, _templateObject25$i, _templateObject26$g, _templateObject27$f, _templateObject28$e, _templateObject29$e, _templateObject30$c, _templateObject31$c, _templateObject32$b, _templateObject33$b, _templateObject34$a, _templateObject35$a, _templateObject36$9, _templateObject37$9, _templateObject38$9, _templateObject39$9, _templateObject40$9, _templateObject41$8, _templateObject42$8, _templateObject43$7, _templateObject44$7, _templateObject45$7, _templateObject46$6, _templateObject47$6, _templateObject48$6, _templateObject49$5, _templateObject50$5, _templateObject51$5, _templateObject52$4, _templateObject53$4, _templateObject54$4, _templateObject55$4, _templateObject56$4, _templateObject57$4, _templateObject58$4, _templateObject59$4, _templateObject60$4, _templateObject61$4, _templateObject62$4, _templateObject63$4, _templateObject64$4, _templateObject65$4, _templateObject66$4, _templateObject67$4, _templateObject68$4, _templateObject69$4, _templateObject70$4, _templateObject71$3, _templateObject72$3, _templateObject73$3, _templateObject74$2, _templateObject75$2, _templateObject76$2, _templateObject77$2, _templateObject78$2, _templateObject79$2, _templateObject80$2, _templateObject81$2, _templateObject82$2, _templateObject83$1, _templateObject84, _templateObject85, _templateObject86, _templateObject87, _templateObject88, _templateObject89, _templateObject90, _templateObject91, _templateObject92, _templateObject93, _templateObject94, _templateObject95, _templateObject96, _templateObject97, _templateObject98, _templateObject99, _templateObject100, _templateObject101, _templateObject102, _templateObject103, _templateObject104, _templateObject105, _templateObject106, _templateObject107, _templateObject108, _templateObject109;
+var _templateObject$1x, _templateObject2$1c, _templateObject3$15, _templateObject4$X, _templateObject5$R, _templateObject6$M, _templateObject7$K, _templateObject8$D, _templateObject9$y, _templateObject0$u, _templateObject1$s, _templateObject10$q, _templateObject11$p, _templateObject12$o, _templateObject13$m, _templateObject14$m, _templateObject15$l, _templateObject16$l, _templateObject17$k, _templateObject18$j, _templateObject19$j, _templateObject20$i, _templateObject21$i, _templateObject22$i, _templateObject23$i, _templateObject24$i, _templateObject25$i, _templateObject26$g, _templateObject27$f, _templateObject28$e, _templateObject29$e, _templateObject30$c, _templateObject31$c, _templateObject32$b, _templateObject33$b, _templateObject34$a, _templateObject35$a, _templateObject36$9, _templateObject37$9, _templateObject38$9, _templateObject39$9, _templateObject40$9, _templateObject41$8, _templateObject42$8, _templateObject43$7, _templateObject44$7, _templateObject45$7, _templateObject46$6, _templateObject47$6, _templateObject48$6, _templateObject49$5, _templateObject50$5, _templateObject51$5, _templateObject52$4, _templateObject53$4, _templateObject54$4, _templateObject55$4, _templateObject56$4, _templateObject57$4, _templateObject58$4, _templateObject59$4, _templateObject60$4, _templateObject61$4, _templateObject62$4, _templateObject63$4, _templateObject64$4, _templateObject65$4, _templateObject66$4, _templateObject67$4, _templateObject68$4, _templateObject69$4, _templateObject70$4, _templateObject71$3, _templateObject72$3, _templateObject73$3, _templateObject74$2, _templateObject75$2, _templateObject76$2, _templateObject77$2, _templateObject78$2, _templateObject79$2, _templateObject80$2, _templateObject81$2, _templateObject82$2, _templateObject83$1, _templateObject84, _templateObject85, _templateObject86, _templateObject87, _templateObject88, _templateObject89, _templateObject90, _templateObject91, _templateObject92, _templateObject93, _templateObject94, _templateObject95, _templateObject96, _templateObject97, _templateObject98, _templateObject99, _templateObject100, _templateObject101, _templateObject102, _templateObject103, _templateObject104, _templateObject105, _templateObject106, _templateObject107, _templateObject108, _templateObject109;
 var ridingFamiliars = [{
-  familiar: $familiar(_templateObject$1w || (_templateObject$1w = _taggedTemplateLiteral(["Puck Man"]))),
-  drops: $items(_templateObject2$1a || (_templateObject2$1a = _taggedTemplateLiteral(["yellow pixel"]))),
+  familiar: $familiar(_templateObject$1x || (_templateObject$1x = _taggedTemplateLiteral(["Puck Man"]))),
+  drops: $items(_templateObject2$1c || (_templateObject2$1c = _taggedTemplateLiteral(["yellow pixel"]))),
   probability: 0.25,
   dropPredicate: () => get$2("_yellowPixelDropsCrown") < 25
 }, {
-  familiar: $familiar(_templateObject3$14 || (_templateObject3$14 = _taggedTemplateLiteral(["Ms. Puck Man"]))),
-  drops: $items(_templateObject4$W || (_templateObject4$W = _taggedTemplateLiteral(["yellow pixel"]))),
+  familiar: $familiar(_templateObject3$15 || (_templateObject3$15 = _taggedTemplateLiteral(["Ms. Puck Man"]))),
+  drops: $items(_templateObject4$X || (_templateObject4$X = _taggedTemplateLiteral(["yellow pixel"]))),
   probability: 0.25,
   dropPredicate: () => get$2("_yellowPixelDropsCrown") < 25
 }, {
-  familiar: $familiar(_templateObject5$Q || (_templateObject5$Q = _taggedTemplateLiteral(["Grimstone Golem"]))),
-  drops: $items(_templateObject6$L || (_templateObject6$L = _taggedTemplateLiteral(["grimstone mask"]))),
+  familiar: $familiar(_templateObject5$R || (_templateObject5$R = _taggedTemplateLiteral(["Grimstone Golem"]))),
+  drops: $items(_templateObject6$M || (_templateObject6$M = _taggedTemplateLiteral(["grimstone mask"]))),
   probability: 0.5,
   dropPredicate: () => get$2("_grimstoneMaskDropsCrown") < 1
 }, {
-  familiar: $familiar(_templateObject7$J || (_templateObject7$J = _taggedTemplateLiteral(["Knob Goblin Organ Grinder"]))),
+  familiar: $familiar(_templateObject7$K || (_templateObject7$K = _taggedTemplateLiteral(["Knob Goblin Organ Grinder"]))),
   drops: 30,
   probability: 1
 }, {
-  familiar: $familiar(_templateObject8$C || (_templateObject8$C = _taggedTemplateLiteral(["Happy Medium"]))),
+  familiar: $familiar(_templateObject8$D || (_templateObject8$D = _taggedTemplateLiteral(["Happy Medium"]))),
   drops: 30,
   probability: 1
 }, {
@@ -6949,9 +6949,9 @@ var CrownOfThrones = /*#__PURE__*/Object.freeze({
   valueRider: valueRider
 });
 
-var _templateObject$1v, _templateObject2$19, _templateObject3$13, _templateObject4$V, _templateObject5$P;
-var firstTeaPartyEffect = $effect(_templateObject$1v || (_templateObject$1v = _taggedTemplateLiteral(["Assaulted with Pepper"])));
-var lastTeaPartyEffect = $effect(_templateObject2$19 || (_templateObject2$19 = _taggedTemplateLiteral(["Oleaginous Soles"])));
+var _templateObject$1w, _templateObject2$1b, _templateObject3$14, _templateObject4$W, _templateObject5$Q;
+var firstTeaPartyEffect = $effect(_templateObject$1w || (_templateObject$1w = _taggedTemplateLiteral(["Assaulted with Pepper"])));
+var lastTeaPartyEffect = $effect(_templateObject2$1b || (_templateObject2$1b = _taggedTemplateLiteral(["Oleaginous Soles"])));
 /**
  * Checks if an item is a valid hat for The Mad Tea Party
  *
@@ -6960,7 +6960,7 @@ var lastTeaPartyEffect = $effect(_templateObject2$19 || (_templateObject2$19 = _
  * @returns If this item is a valid hat for The Mad Tea Party
  */
 function validTeaPartyHat(item, characters) {
-  if (require$$0.toSlot(item) !== $slot(_templateObject3$13 || (_templateObject3$13 = _taggedTemplateLiteral(["hat"]))) || !require$$0.canEquip(item)) {
+  if (require$$0.toSlot(item) !== $slot(_templateObject3$14 || (_templateObject3$14 = _taggedTemplateLiteral(["hat"]))) || !require$$0.canEquip(item)) {
     return false;
   } else if (characters <= 5) {
     return item.nameLength <= 5;
@@ -7025,8 +7025,8 @@ function tryTeaPartyBuff(effect) {
   if (!haveTeaPartyHat(effect)) {
     return false;
   }
-  ensureEffect($effect(_templateObject4$V || (_templateObject4$V = _taggedTemplateLiteral(["Down the Rabbit Hole"]))));
-  if (!have$1g($effect(_templateObject5$P || (_templateObject5$P = _taggedTemplateLiteral(["Down the Rabbit Hole"]))))) {
+  ensureEffect($effect(_templateObject4$W || (_templateObject4$W = _taggedTemplateLiteral(["Down the Rabbit Hole"]))));
+  if (!have$1g($effect(_templateObject5$Q || (_templateObject5$Q = _taggedTemplateLiteral(["Down the Rabbit Hole"]))))) {
     return false;
   }
   var turns = require$$0.haveEffect(effect);
@@ -7056,8 +7056,8 @@ var Copier = /*#__PURE__*/_createClass(function Copier(couldCopy, prepare, canCo
   if (fightCopy) this.fightCopy = fightCopy;
 });
 
-var _templateObject$1u;
-var familiar$5 = $familiar(_templateObject$1u || (_templateObject$1u = _taggedTemplateLiteral(["Obtuse Angel"])));
+var _templateObject$1v;
+var familiar$5 = $familiar(_templateObject$1v || (_templateObject$1v = _taggedTemplateLiteral(["Obtuse Angel"])));
 /**
  * @returns whether the player has an Obtuse Angel
  */
@@ -7116,8 +7116,8 @@ var ObtuseAngel = /*#__PURE__*/Object.freeze({
   prepareBadlyRomanticArrow: prepareBadlyRomanticArrow
 });
 
-var _templateObject$1t;
-var box = $item(_templateObject$1t || (_templateObject$1t = _taggedTemplateLiteral(["Rain-Doh black box"])));
+var _templateObject$1u;
+var box = $item(_templateObject$1u || (_templateObject$1u = _taggedTemplateLiteral(["Rain-Doh black box"])));
 /**
  * See whether the player has a Rain-Doh item in some form
  *
@@ -7159,19 +7159,19 @@ var RainDoh = /*#__PURE__*/Object.freeze({
   useRainDohBlackBox: useRainDohBlackBox
 });
 
-var _templateObject$1s, _templateObject2$18, _templateObject3$12, _templateObject4$U, _templateObject5$O, _templateObject6$K, _templateObject7$I;
+var _templateObject$1t, _templateObject2$1a, _templateObject3$13, _templateObject4$V, _templateObject5$P, _templateObject6$L, _templateObject7$J;
 /**
  * @returns Whether the player has a Reagnimated Gnome in their terrarium
  */
 function have$16() {
-  return have$1g($familiar(_templateObject$1s || (_templateObject$1s = _taggedTemplateLiteral(["Reagnimated Gnome"]))));
+  return have$1g($familiar(_templateObject$1t || (_templateObject$1t = _taggedTemplateLiteral(["Reagnimated Gnome"]))));
 }
 var bodyParts = {
-  ears: $item(_templateObject2$18 || (_templateObject2$18 = _taggedTemplateLiteral(["gnomish swimmer's ears"]))),
-  lung: $item(_templateObject3$12 || (_templateObject3$12 = _taggedTemplateLiteral(["gnomish coal miner's lung"]))),
-  elbow: $item(_templateObject4$U || (_templateObject4$U = _taggedTemplateLiteral(["gnomish tennis elbow"]))),
-  kgnee: $item(_templateObject5$O || (_templateObject5$O = _taggedTemplateLiteral(["gnomish housemaid's kgnee"]))),
-  foot: $item(_templateObject6$K || (_templateObject6$K = _taggedTemplateLiteral(["gnomish athlete's foot"])))
+  ears: $item(_templateObject2$1a || (_templateObject2$1a = _taggedTemplateLiteral(["gnomish swimmer's ears"]))),
+  lung: $item(_templateObject3$13 || (_templateObject3$13 = _taggedTemplateLiteral(["gnomish coal miner's lung"]))),
+  elbow: $item(_templateObject4$V || (_templateObject4$V = _taggedTemplateLiteral(["gnomish tennis elbow"]))),
+  kgnee: $item(_templateObject5$P || (_templateObject5$P = _taggedTemplateLiteral(["gnomish housemaid's kgnee"]))),
+  foot: $item(_templateObject6$L || (_templateObject6$L = _taggedTemplateLiteral(["gnomish athlete's foot"])))
 };
 /**
  * @returns Reagnimated Gnome parts that have already been retrieved from the arena
@@ -7201,7 +7201,7 @@ function choosePart(part) {
  * @returns Expected adventures
  */
 function expectedAdvsPerCombat() {
-  var weight = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : totalFamiliarWeight($familiar(_templateObject7$I || (_templateObject7$I = _taggedTemplateLiteral(["Reagnimated Gnome"]))));
+  var weight = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : totalFamiliarWeight($familiar(_templateObject7$J || (_templateObject7$J = _taggedTemplateLiteral(["Reagnimated Gnome"]))));
   return 0.01 + Math.min(weight, 222) / 1000 * 0.99;
 }
 
@@ -7653,8 +7653,8 @@ var Florist = /*#__PURE__*/Object.freeze({
   isFull: isFull
 });
 
-var _templateObject$1r, _templateObject2$17, _templateObject3$11, _templateObject4$T, _templateObject5$N, _templateObject6$J, _templateObject7$H, _templateObject8$B;
-var familiar$4 = $familiar(_templateObject$1r || (_templateObject$1r = _taggedTemplateLiteral(["Angry Jung Man"])));
+var _templateObject$1s, _templateObject2$19, _templateObject3$12, _templateObject4$U, _templateObject5$O, _templateObject6$K, _templateObject7$I, _templateObject8$C;
+var familiar$4 = $familiar(_templateObject$1s || (_templateObject$1s = _taggedTemplateLiteral(["Angry Jung Man"])));
 /**
  * @returns Whether we `have` the Jung Man
  */
@@ -7681,13 +7681,13 @@ var PLACES = {
   [Jar.SUSPICIOUS_GUY]: ["tavern"]
 };
 var JAR_ITEMS = {
-  [Jar.SUSPICIOUS_GUY]: $item(_templateObject2$17 || (_templateObject2$17 = _taggedTemplateLiteral(["jar of psychoses (The Suspicious-Looking Guy)"]))),
-  [Jar.GOURD_CAPTAIN]: $item(_templateObject3$11 || (_templateObject3$11 = _taggedTemplateLiteral(["jar of psychoses (The Captain of the Gourd)"]))),
-  [Jar.CRACKPOT_MYSTIC]: $item(_templateObject4$T || (_templateObject4$T = _taggedTemplateLiteral(["jar of psychoses (The Crackpot Mystic)"]))),
-  [Jar.OLD_MAN]: $item(_templateObject5$N || (_templateObject5$N = _taggedTemplateLiteral(["jar of psychoses (The Old Man)"]))),
-  [Jar.PRETENTIOUS_ARTIST]: $item(_templateObject6$J || (_templateObject6$J = _taggedTemplateLiteral(["jar of psychoses (The Pretentious Artist)"]))),
-  [Jar.MEATSMITH]: $item(_templateObject7$H || (_templateObject7$H = _taggedTemplateLiteral(["jar of psychoses (The Meatsmith)"]))),
-  [Jar.JICK]: $item(_templateObject8$B || (_templateObject8$B = _taggedTemplateLiteral(["jar of psychoses (Jick)"])))
+  [Jar.SUSPICIOUS_GUY]: $item(_templateObject2$19 || (_templateObject2$19 = _taggedTemplateLiteral(["jar of psychoses (The Suspicious-Looking Guy)"]))),
+  [Jar.GOURD_CAPTAIN]: $item(_templateObject3$12 || (_templateObject3$12 = _taggedTemplateLiteral(["jar of psychoses (The Captain of the Gourd)"]))),
+  [Jar.CRACKPOT_MYSTIC]: $item(_templateObject4$U || (_templateObject4$U = _taggedTemplateLiteral(["jar of psychoses (The Crackpot Mystic)"]))),
+  [Jar.OLD_MAN]: $item(_templateObject5$O || (_templateObject5$O = _taggedTemplateLiteral(["jar of psychoses (The Old Man)"]))),
+  [Jar.PRETENTIOUS_ARTIST]: $item(_templateObject6$K || (_templateObject6$K = _taggedTemplateLiteral(["jar of psychoses (The Pretentious Artist)"]))),
+  [Jar.MEATSMITH]: $item(_templateObject7$I || (_templateObject7$I = _taggedTemplateLiteral(["jar of psychoses (The Meatsmith)"]))),
+  [Jar.JICK]: $item(_templateObject8$C || (_templateObject8$C = _taggedTemplateLiteral(["jar of psychoses (Jick)"])))
 };
 function getJungUrl(jar) {
   var _PLACES$jar = _slicedToArray(PLACES[jar], 2),
@@ -7726,7 +7726,7 @@ var JungMan = /*#__PURE__*/Object.freeze({
   makeJar: makeJar
 });
 
-var _templateObject$1q, _templateObject2$16, _templateObject3$10, _templateObject4$S, _templateObject5$M, _templateObject6$I, _templateObject7$G, _templateObject8$A, _templateObject9$x, _templateObject0$t, _templateObject1$r;
+var _templateObject$1r, _templateObject2$18, _templateObject3$11, _templateObject4$T, _templateObject5$N, _templateObject6$J, _templateObject7$H, _templateObject8$B, _templateObject9$x, _templateObject0$t, _templateObject1$r;
 var ConspiracyQuest = /*#__PURE__*/function () {
   function ConspiracyQuest(prop, reward, complete, location, requirements) {
     _classCallCheck(this, ConspiracyQuest);
@@ -7770,11 +7770,11 @@ var ConspiracyQuest = /*#__PURE__*/function () {
     }
   }]);
 }();
-var QUESTS = [new ConspiracyQuest("questESpClipper", 20, 1, $location(_templateObject$1q || (_templateObject$1q = _taggedTemplateLiteral(["The Mansion of Dr. Weirdeaux"])))), new ConspiracyQuest("questESpEVE", 30, 1, $location(_templateObject2$16 || (_templateObject2$16 = _taggedTemplateLiteral(["The Secret Government Laboratory"])))), new ConspiracyQuest("questESpFakeMedium", 30, 1, $location(_templateObject3$10 || (_templateObject3$10 = _taggedTemplateLiteral(["The Secret Government Laboratory"])))), new ConspiracyQuest("questESpGore", 20, 2, $location(_templateObject4$S || (_templateObject4$S = _taggedTemplateLiteral(["The Secret Government Laboratory"]))), new Requirement(["Meat Drop"], {
-  forceEquip: [$item(_templateObject5$M || (_templateObject5$M = _taggedTemplateLiteral(["gore bucket"])))]
-})), new ConspiracyQuest("questESpJunglePun", 20, 2, $location(_templateObject6$I || (_templateObject6$I = _taggedTemplateLiteral(["The Deep Dark Jungle"]))), new Requirement(["Mysticality"], {
-  forceEquip: [$item(_templateObject7$G || (_templateObject7$G = _taggedTemplateLiteral(["encrypted micro-cassette recorder"])))]
-})), new ConspiracyQuest("questESpOutOfOrder", 30, 2, $location(_templateObject8$A || (_templateObject8$A = _taggedTemplateLiteral(["The Deep Dark Jungle"]))), new Requirement(["Initiative"], {
+var QUESTS = [new ConspiracyQuest("questESpClipper", 20, 1, $location(_templateObject$1r || (_templateObject$1r = _taggedTemplateLiteral(["The Mansion of Dr. Weirdeaux"])))), new ConspiracyQuest("questESpEVE", 30, 1, $location(_templateObject2$18 || (_templateObject2$18 = _taggedTemplateLiteral(["The Secret Government Laboratory"])))), new ConspiracyQuest("questESpFakeMedium", 30, 1, $location(_templateObject3$11 || (_templateObject3$11 = _taggedTemplateLiteral(["The Secret Government Laboratory"])))), new ConspiracyQuest("questESpGore", 20, 2, $location(_templateObject4$T || (_templateObject4$T = _taggedTemplateLiteral(["The Secret Government Laboratory"]))), new Requirement(["Meat Drop"], {
+  forceEquip: [$item(_templateObject5$N || (_templateObject5$N = _taggedTemplateLiteral(["gore bucket"])))]
+})), new ConspiracyQuest("questESpJunglePun", 20, 2, $location(_templateObject6$J || (_templateObject6$J = _taggedTemplateLiteral(["The Deep Dark Jungle"]))), new Requirement(["Mysticality"], {
+  forceEquip: [$item(_templateObject7$H || (_templateObject7$H = _taggedTemplateLiteral(["encrypted micro-cassette recorder"])))]
+})), new ConspiracyQuest("questESpOutOfOrder", 30, 2, $location(_templateObject8$B || (_templateObject8$B = _taggedTemplateLiteral(["The Deep Dark Jungle"]))), new Requirement(["Initiative"], {
   forceEquip: [$item(_templateObject9$x || (_templateObject9$x = _taggedTemplateLiteral(["GPS-tracking wristwatch"])))]
 })), new ConspiracyQuest("questESpSerum", 30, 1, $location(_templateObject0$t || (_templateObject0$t = _taggedTemplateLiteral(["The Mansion of Dr. Weirdeaux"])))), new ConspiracyQuest("questESpSmokes", 30, 1, $location(_templateObject1$r || (_templateObject1$r = _taggedTemplateLiteral(["The Deep Dark Jungle"]))))];
 /**
@@ -7873,12 +7873,12 @@ var ConspiracyIsland = /*#__PURE__*/Object.freeze({
   turnInQuest: turnInQuest$1
 });
 
-var _templateObject$1p, _templateObject2$15, _templateObject3$$, _templateObject4$R;
+var _templateObject$1q, _templateObject2$17, _templateObject3$10, _templateObject4$S;
 /**
  * @returns Whether we `have` the Crimbo Shrub in our terrarium
  */
 function have$13() {
-  return have$1g($familiar(_templateObject$1p || (_templateObject$1p = _taggedTemplateLiteral(["Crimbo Shrub"]))));
+  return have$1g($familiar(_templateObject$1q || (_templateObject$1q = _taggedTemplateLiteral(["Crimbo Shrub"]))));
 }
 var Toppers = {
   Muscle: 1,
@@ -7945,10 +7945,10 @@ function isDecoratedWith(topper, lights, garland, gifts) {
 function decorate(topper, lights, garland, gifts) {
   if (!have$13()) return false;
   if (get$2("_shrubDecorated")) return isDecoratedWith(topper, lights, garland, gifts);
-  if (!have$1g($item(_templateObject2$15 || (_templateObject2$15 = _taggedTemplateLiteral(["box of old Crimbo decorations"]))))) {
-    require$$0.useFamiliar($familiar(_templateObject3$$ || (_templateObject3$$ = _taggedTemplateLiteral(["Crimbo Shrub"]))));
+  if (!have$1g($item(_templateObject2$17 || (_templateObject2$17 = _taggedTemplateLiteral(["box of old Crimbo decorations"]))))) {
+    require$$0.useFamiliar($familiar(_templateObject3$10 || (_templateObject3$10 = _taggedTemplateLiteral(["Crimbo Shrub"]))));
   }
-  directlyUse($item(_templateObject4$R || (_templateObject4$R = _taggedTemplateLiteral(["box of old Crimbo decorations"]))));
+  directlyUse($item(_templateObject4$S || (_templateObject4$S = _taggedTemplateLiteral(["box of old Crimbo decorations"]))));
   require$$0.visitUrl("choice.php?whichchoice=999&pwd=&option=1&topper=".concat(Toppers[topper], "&lights=").concat(Lights[lights], "&garland=").concat(Garland[garland], "&gift=").concat(Gifts[gifts]));
   return isDecoratedWith(topper, lights, garland, gifts);
 }
@@ -7959,8 +7959,8 @@ var CrimboShrub = /*#__PURE__*/Object.freeze({
   have: have$13
 });
 
-var _templateObject$1o, _templateObject2$14, _templateObject3$_, _templateObject4$Q, _templateObject5$L, _templateObject6$H, _templateObject7$F, _templateObject8$z, _templateObject9$w, _templateObject0$s, _templateObject1$q, _templateObject10$p, _templateObject11$o, _templateObject12$n, _templateObject13$l, _templateObject14$l, _templateObject15$k, _templateObject16$k, _templateObject17$j, _templateObject18$i, _templateObject19$i, _templateObject20$h, _templateObject21$h, _templateObject22$h, _templateObject23$h, _templateObject24$h, _templateObject25$h, _templateObject26$f, _templateObject27$e, _templateObject28$d, _templateObject29$d, _templateObject30$b, _templateObject31$b, _templateObject32$a, _templateObject33$a, _templateObject34$9, _templateObject35$9, _templateObject36$8, _templateObject37$8, _templateObject38$8, _templateObject39$8, _templateObject40$8, _templateObject41$7, _templateObject42$7, _templateObject43$6, _templateObject44$6, _templateObject45$6, _templateObject46$5, _templateObject47$5, _templateObject48$5, _templateObject49$4, _templateObject50$4, _templateObject51$4, _templateObject52$3, _templateObject53$3, _templateObject54$3, _templateObject55$3, _templateObject56$3, _templateObject57$3, _templateObject58$3, _templateObject59$3, _templateObject60$3, _templateObject61$3, _templateObject62$3, _templateObject63$3, _templateObject64$3, _templateObject65$3, _templateObject66$3, _templateObject67$3, _templateObject68$3, _templateObject69$3, _templateObject70$3, _templateObject71$2, _templateObject72$2, _templateObject73$2, _templateObject74$1, _templateObject75$1, _templateObject76$1, _templateObject77$1, _templateObject78$1, _templateObject79$1, _templateObject80$1, _templateObject81$1, _templateObject82$1, _templateObject83;
-var lab = $item(_templateObject$1o || (_templateObject$1o = _taggedTemplateLiteral(["Little Geneticist DNA-Splicing Lab"])));
+var _templateObject$1p, _templateObject2$16, _templateObject3$$, _templateObject4$R, _templateObject5$M, _templateObject6$I, _templateObject7$G, _templateObject8$A, _templateObject9$w, _templateObject0$s, _templateObject1$q, _templateObject10$p, _templateObject11$o, _templateObject12$n, _templateObject13$l, _templateObject14$l, _templateObject15$k, _templateObject16$k, _templateObject17$j, _templateObject18$i, _templateObject19$i, _templateObject20$h, _templateObject21$h, _templateObject22$h, _templateObject23$h, _templateObject24$h, _templateObject25$h, _templateObject26$f, _templateObject27$e, _templateObject28$d, _templateObject29$d, _templateObject30$b, _templateObject31$b, _templateObject32$a, _templateObject33$a, _templateObject34$9, _templateObject35$9, _templateObject36$8, _templateObject37$8, _templateObject38$8, _templateObject39$8, _templateObject40$8, _templateObject41$7, _templateObject42$7, _templateObject43$6, _templateObject44$6, _templateObject45$6, _templateObject46$5, _templateObject47$5, _templateObject48$5, _templateObject49$4, _templateObject50$4, _templateObject51$4, _templateObject52$3, _templateObject53$3, _templateObject54$3, _templateObject55$3, _templateObject56$3, _templateObject57$3, _templateObject58$3, _templateObject59$3, _templateObject60$3, _templateObject61$3, _templateObject62$3, _templateObject63$3, _templateObject64$3, _templateObject65$3, _templateObject66$3, _templateObject67$3, _templateObject68$3, _templateObject69$3, _templateObject70$3, _templateObject71$2, _templateObject72$2, _templateObject73$2, _templateObject74$1, _templateObject75$1, _templateObject76$1, _templateObject77$1, _templateObject78$1, _templateObject79$1, _templateObject80$1, _templateObject81$1, _templateObject82$1, _templateObject83;
+var lab = $item(_templateObject$1p || (_templateObject$1p = _taggedTemplateLiteral(["Little Geneticist DNA-Splicing Lab"])));
 /**
  * @returns Whether or not you `have` DNA lab or it's installed
  */
@@ -7973,7 +7973,7 @@ function have$12() {
 function installed$4() {
   return require$$0.getWorkshed() === lab;
 }
-var phylaEffects = new Map([[$phylum(_templateObject2$14 || (_templateObject2$14 = _taggedTemplateLiteral(["beast"]))), $effect(_templateObject3$_ || (_templateObject3$_ = _taggedTemplateLiteral(["Human-Beast Hybrid"])))], [$phylum(_templateObject4$Q || (_templateObject4$Q = _taggedTemplateLiteral(["bug"]))), $effect(_templateObject5$L || (_templateObject5$L = _taggedTemplateLiteral(["Human-Insect Hybrid"])))], [$phylum(_templateObject6$H || (_templateObject6$H = _taggedTemplateLiteral(["constellation"]))), $effect(_templateObject7$F || (_templateObject7$F = _taggedTemplateLiteral(["Human-Constellation Hybrid"])))], [$phylum(_templateObject8$z || (_templateObject8$z = _taggedTemplateLiteral(["construct"]))), $effect(_templateObject9$w || (_templateObject9$w = _taggedTemplateLiteral(["Human-Machine Hybrid"])))], [$phylum(_templateObject0$s || (_templateObject0$s = _taggedTemplateLiteral(["demon"]))), $effect(_templateObject1$q || (_templateObject1$q = _taggedTemplateLiteral(["Human-Demon Hybrid"])))], [$phylum(_templateObject10$p || (_templateObject10$p = _taggedTemplateLiteral(["dude"]))), $effect(_templateObject11$o || (_templateObject11$o = _taggedTemplateLiteral(["Human-Human Hybrid"])))], [$phylum(_templateObject12$n || (_templateObject12$n = _taggedTemplateLiteral(["elemental"]))), $effect(_templateObject13$l || (_templateObject13$l = _taggedTemplateLiteral(["Human-Elemental Hybrid"])))], [$phylum(_templateObject14$l || (_templateObject14$l = _taggedTemplateLiteral(["elf"]))), $effect(_templateObject15$k || (_templateObject15$k = _taggedTemplateLiteral(["Human-Elf Hybrid"])))], [$phylum(_templateObject16$k || (_templateObject16$k = _taggedTemplateLiteral(["fish"]))), $effect(_templateObject17$j || (_templateObject17$j = _taggedTemplateLiteral(["Human-Fish Hybrid"])))], [$phylum(_templateObject18$i || (_templateObject18$i = _taggedTemplateLiteral(["goblin"]))), $effect(_templateObject19$i || (_templateObject19$i = _taggedTemplateLiteral(["Human-Goblin Hybrid"])))], [$phylum(_templateObject20$h || (_templateObject20$h = _taggedTemplateLiteral(["hippy"]))), $effect(_templateObject21$h || (_templateObject21$h = _taggedTemplateLiteral(["Human-Hobo Hybrid"])))], [$phylum(_templateObject22$h || (_templateObject22$h = _taggedTemplateLiteral(["horror"]))), $effect(_templateObject23$h || (_templateObject23$h = _taggedTemplateLiteral(["Human-Horror Hybrid"])))], [$phylum(_templateObject24$h || (_templateObject24$h = _taggedTemplateLiteral(["humanoid"]))), $effect(_templateObject25$h || (_templateObject25$h = _taggedTemplateLiteral(["Human-Humanoid Hybrid"])))], [$phylum(_templateObject26$f || (_templateObject26$f = _taggedTemplateLiteral(["mer-kin"]))), $effect(_templateObject27$e || (_templateObject27$e = _taggedTemplateLiteral(["Human-Mer-kin Hybrid"])))], [$phylum(_templateObject28$d || (_templateObject28$d = _taggedTemplateLiteral(["orc"]))), $effect(_templateObject29$d || (_templateObject29$d = _taggedTemplateLiteral(["Human-Orc Hybrid"])))], [$phylum(_templateObject30$b || (_templateObject30$b = _taggedTemplateLiteral(["penguin"]))), $effect(_templateObject31$b || (_templateObject31$b = _taggedTemplateLiteral(["Human-Penguin Hybrid"])))], [$phylum(_templateObject32$a || (_templateObject32$a = _taggedTemplateLiteral(["pirate"]))), $effect(_templateObject33$a || (_templateObject33$a = _taggedTemplateLiteral(["Human-Pirate Hybrid"])))], [$phylum(_templateObject34$9 || (_templateObject34$9 = _taggedTemplateLiteral(["plant"]))), $effect(_templateObject35$9 || (_templateObject35$9 = _taggedTemplateLiteral(["Human-Plant Hybrid"])))], [$phylum(_templateObject36$8 || (_templateObject36$8 = _taggedTemplateLiteral(["slime"]))), $effect(_templateObject37$8 || (_templateObject37$8 = _taggedTemplateLiteral(["Human-Slime Hybrid"])))], [$phylum(_templateObject38$8 || (_templateObject38$8 = _taggedTemplateLiteral(["undead"]))), $effect(_templateObject39$8 || (_templateObject39$8 = _taggedTemplateLiteral(["Human-Undead Hybrid"])))], [$phylum(_templateObject40$8 || (_templateObject40$8 = _taggedTemplateLiteral(["weird"]))), $effect(_templateObject41$7 || (_templateObject41$7 = _taggedTemplateLiteral(["Human-Weird Thing Hybrid"])))]]);
+var phylaEffects = new Map([[$phylum(_templateObject2$16 || (_templateObject2$16 = _taggedTemplateLiteral(["beast"]))), $effect(_templateObject3$$ || (_templateObject3$$ = _taggedTemplateLiteral(["Human-Beast Hybrid"])))], [$phylum(_templateObject4$R || (_templateObject4$R = _taggedTemplateLiteral(["bug"]))), $effect(_templateObject5$M || (_templateObject5$M = _taggedTemplateLiteral(["Human-Insect Hybrid"])))], [$phylum(_templateObject6$I || (_templateObject6$I = _taggedTemplateLiteral(["constellation"]))), $effect(_templateObject7$G || (_templateObject7$G = _taggedTemplateLiteral(["Human-Constellation Hybrid"])))], [$phylum(_templateObject8$A || (_templateObject8$A = _taggedTemplateLiteral(["construct"]))), $effect(_templateObject9$w || (_templateObject9$w = _taggedTemplateLiteral(["Human-Machine Hybrid"])))], [$phylum(_templateObject0$s || (_templateObject0$s = _taggedTemplateLiteral(["demon"]))), $effect(_templateObject1$q || (_templateObject1$q = _taggedTemplateLiteral(["Human-Demon Hybrid"])))], [$phylum(_templateObject10$p || (_templateObject10$p = _taggedTemplateLiteral(["dude"]))), $effect(_templateObject11$o || (_templateObject11$o = _taggedTemplateLiteral(["Human-Human Hybrid"])))], [$phylum(_templateObject12$n || (_templateObject12$n = _taggedTemplateLiteral(["elemental"]))), $effect(_templateObject13$l || (_templateObject13$l = _taggedTemplateLiteral(["Human-Elemental Hybrid"])))], [$phylum(_templateObject14$l || (_templateObject14$l = _taggedTemplateLiteral(["elf"]))), $effect(_templateObject15$k || (_templateObject15$k = _taggedTemplateLiteral(["Human-Elf Hybrid"])))], [$phylum(_templateObject16$k || (_templateObject16$k = _taggedTemplateLiteral(["fish"]))), $effect(_templateObject17$j || (_templateObject17$j = _taggedTemplateLiteral(["Human-Fish Hybrid"])))], [$phylum(_templateObject18$i || (_templateObject18$i = _taggedTemplateLiteral(["goblin"]))), $effect(_templateObject19$i || (_templateObject19$i = _taggedTemplateLiteral(["Human-Goblin Hybrid"])))], [$phylum(_templateObject20$h || (_templateObject20$h = _taggedTemplateLiteral(["hippy"]))), $effect(_templateObject21$h || (_templateObject21$h = _taggedTemplateLiteral(["Human-Hobo Hybrid"])))], [$phylum(_templateObject22$h || (_templateObject22$h = _taggedTemplateLiteral(["horror"]))), $effect(_templateObject23$h || (_templateObject23$h = _taggedTemplateLiteral(["Human-Horror Hybrid"])))], [$phylum(_templateObject24$h || (_templateObject24$h = _taggedTemplateLiteral(["humanoid"]))), $effect(_templateObject25$h || (_templateObject25$h = _taggedTemplateLiteral(["Human-Humanoid Hybrid"])))], [$phylum(_templateObject26$f || (_templateObject26$f = _taggedTemplateLiteral(["mer-kin"]))), $effect(_templateObject27$e || (_templateObject27$e = _taggedTemplateLiteral(["Human-Mer-kin Hybrid"])))], [$phylum(_templateObject28$d || (_templateObject28$d = _taggedTemplateLiteral(["orc"]))), $effect(_templateObject29$d || (_templateObject29$d = _taggedTemplateLiteral(["Human-Orc Hybrid"])))], [$phylum(_templateObject30$b || (_templateObject30$b = _taggedTemplateLiteral(["penguin"]))), $effect(_templateObject31$b || (_templateObject31$b = _taggedTemplateLiteral(["Human-Penguin Hybrid"])))], [$phylum(_templateObject32$a || (_templateObject32$a = _taggedTemplateLiteral(["pirate"]))), $effect(_templateObject33$a || (_templateObject33$a = _taggedTemplateLiteral(["Human-Pirate Hybrid"])))], [$phylum(_templateObject34$9 || (_templateObject34$9 = _taggedTemplateLiteral(["plant"]))), $effect(_templateObject35$9 || (_templateObject35$9 = _taggedTemplateLiteral(["Human-Plant Hybrid"])))], [$phylum(_templateObject36$8 || (_templateObject36$8 = _taggedTemplateLiteral(["slime"]))), $effect(_templateObject37$8 || (_templateObject37$8 = _taggedTemplateLiteral(["Human-Slime Hybrid"])))], [$phylum(_templateObject38$8 || (_templateObject38$8 = _taggedTemplateLiteral(["undead"]))), $effect(_templateObject39$8 || (_templateObject39$8 = _taggedTemplateLiteral(["Human-Undead Hybrid"])))], [$phylum(_templateObject40$8 || (_templateObject40$8 = _taggedTemplateLiteral(["weird"]))), $effect(_templateObject41$7 || (_templateObject41$7 = _taggedTemplateLiteral(["Human-Weird Thing Hybrid"])))]]);
 var phylaTonics = new Map([[$phylum(_templateObject42$7 || (_templateObject42$7 = _taggedTemplateLiteral(["beast"]))), $item(_templateObject43$6 || (_templateObject43$6 = _taggedTemplateLiteral(["Gene Tonic: Beast"])))], [$phylum(_templateObject44$6 || (_templateObject44$6 = _taggedTemplateLiteral(["bug"]))), $item(_templateObject45$6 || (_templateObject45$6 = _taggedTemplateLiteral(["Gene Tonic: Insect"])))], [$phylum(_templateObject46$5 || (_templateObject46$5 = _taggedTemplateLiteral(["constellation"]))), $item(_templateObject47$5 || (_templateObject47$5 = _taggedTemplateLiteral(["Gene Tonic: Constellation"])))], [$phylum(_templateObject48$5 || (_templateObject48$5 = _taggedTemplateLiteral(["construct"]))), $item(_templateObject49$4 || (_templateObject49$4 = _taggedTemplateLiteral(["Gene Tonic: Construct"])))], [$phylum(_templateObject50$4 || (_templateObject50$4 = _taggedTemplateLiteral(["demon"]))), $item(_templateObject51$4 || (_templateObject51$4 = _taggedTemplateLiteral(["Gene Tonic: Demon"])))], [$phylum(_templateObject52$3 || (_templateObject52$3 = _taggedTemplateLiteral(["dude"]))), $item(_templateObject53$3 || (_templateObject53$3 = _taggedTemplateLiteral(["Gene Tonic: Humanoid"])))], [$phylum(_templateObject54$3 || (_templateObject54$3 = _taggedTemplateLiteral(["elemental"]))), $item(_templateObject55$3 || (_templateObject55$3 = _taggedTemplateLiteral(["Gene Tonic: Elemental"])))], [$phylum(_templateObject56$3 || (_templateObject56$3 = _taggedTemplateLiteral(["elf"]))), $item(_templateObject57$3 || (_templateObject57$3 = _taggedTemplateLiteral(["Gene Tonic: Elf"])))], [$phylum(_templateObject58$3 || (_templateObject58$3 = _taggedTemplateLiteral(["fish"]))), $item(_templateObject59$3 || (_templateObject59$3 = _taggedTemplateLiteral(["Gene Tonic: Fish"])))], [$phylum(_templateObject60$3 || (_templateObject60$3 = _taggedTemplateLiteral(["goblin"]))), $item(_templateObject61$3 || (_templateObject61$3 = _taggedTemplateLiteral(["Gene Tonic: Goblin"])))], [$phylum(_templateObject62$3 || (_templateObject62$3 = _taggedTemplateLiteral(["hippy"]))), $item(_templateObject63$3 || (_templateObject63$3 = _taggedTemplateLiteral(["Gene Tonic: Hobo"])))], [$phylum(_templateObject64$3 || (_templateObject64$3 = _taggedTemplateLiteral(["horror"]))), $item(_templateObject65$3 || (_templateObject65$3 = _taggedTemplateLiteral(["Gene Tonic: Horror"])))], [$phylum(_templateObject66$3 || (_templateObject66$3 = _taggedTemplateLiteral(["humanoid"]))), $item(_templateObject67$3 || (_templateObject67$3 = _taggedTemplateLiteral(["Gene Tonic: Humanoid"])))], [$phylum(_templateObject68$3 || (_templateObject68$3 = _taggedTemplateLiteral(["mer-kin"]))), $item(_templateObject69$3 || (_templateObject69$3 = _taggedTemplateLiteral(["Gene Tonic: Mer-kin"])))], [$phylum(_templateObject70$3 || (_templateObject70$3 = _taggedTemplateLiteral(["orc"]))), $item(_templateObject71$2 || (_templateObject71$2 = _taggedTemplateLiteral(["Gene Tonic: Orc"])))], [$phylum(_templateObject72$2 || (_templateObject72$2 = _taggedTemplateLiteral(["penguin"]))), $item(_templateObject73$2 || (_templateObject73$2 = _taggedTemplateLiteral(["Gene Tonic: Penguin"])))], [$phylum(_templateObject74$1 || (_templateObject74$1 = _taggedTemplateLiteral(["pirate"]))), $item(_templateObject75$1 || (_templateObject75$1 = _taggedTemplateLiteral(["Gene Tonic: Pirate"])))], [$phylum(_templateObject76$1 || (_templateObject76$1 = _taggedTemplateLiteral(["plant"]))), $item(_templateObject77$1 || (_templateObject77$1 = _taggedTemplateLiteral(["Gene Tonic: Plant"])))], [$phylum(_templateObject78$1 || (_templateObject78$1 = _taggedTemplateLiteral(["slime"]))), $item(_templateObject79$1 || (_templateObject79$1 = _taggedTemplateLiteral(["Gene Tonic: Slime"])))], [$phylum(_templateObject80$1 || (_templateObject80$1 = _taggedTemplateLiteral(["undead"]))), $item(_templateObject81$1 || (_templateObject81$1 = _taggedTemplateLiteral(["Gene Tonic: Undead"])))], [$phylum(_templateObject82$1 || (_templateObject82$1 = _taggedTemplateLiteral(["weird"]))), $item(_templateObject83 || (_templateObject83 = _taggedTemplateLiteral(["Gene Tonic: Weird"])))]]);
 var tonicEffects = Array.from(phylaEffects.values());
 /**
@@ -8084,18 +8084,18 @@ var DNALab = /*#__PURE__*/Object.freeze({
   tonicsLeft: tonicsLeft
 });
 
-var _templateObject$1n, _templateObject2$13, _templateObject3$Z, _templateObject4$P;
+var _templateObject$1o, _templateObject2$15, _templateObject3$_, _templateObject4$Q;
 /**
  * @returns Whether the Winter Garden is our currently installed garden
  */
 function have$11() {
-  return haveInCampground($item(_templateObject$1n || (_templateObject$1n = _taggedTemplateLiteral(["packet of winter seeds"]))));
+  return haveInCampground($item(_templateObject$1o || (_templateObject$1o = _taggedTemplateLiteral(["packet of winter seeds"]))));
 }
 /**
  * @returns Whether we have an unfinished ice sculpture hanging around
  */
 function haveUnfinishedIceSculpture() {
-  return have$1g($item(_templateObject2$13 || (_templateObject2$13 = _taggedTemplateLiteral(["unfinished ice sculpture"]))));
+  return have$1g($item(_templateObject2$15 || (_templateObject2$15 = _taggedTemplateLiteral(["unfinished ice sculpture"]))));
 }
 /**
  * @returns Whether or not we've used an unfinished ice sculpture today
@@ -8107,7 +8107,7 @@ function isUnfinishedIceSculptureUsed() {
  * @returns Whether we're able to use an unfinished ice sculpture in combat right now
  */
 function couldUseUnfinishedIceSculpture() {
-  return have$1g($item(_templateObject3$Z || (_templateObject3$Z = _taggedTemplateLiteral(["unfinished ice sculpture"])))) && !have$1g($item(_templateObject4$P || (_templateObject4$P = _taggedTemplateLiteral(["ice sculpture"]))));
+  return have$1g($item(_templateObject3$_ || (_templateObject3$_ = _taggedTemplateLiteral(["unfinished ice sculpture"])))) && !have$1g($item(_templateObject4$Q || (_templateObject4$Q = _taggedTemplateLiteral(["ice sculpture"]))));
 }
 /**
  * @returns Our current ice sculpture monster; `null` if none
@@ -8127,8 +8127,8 @@ var WinterGarden = /*#__PURE__*/Object.freeze({
   isUnfinishedIceSculptureUsed: isUnfinishedIceSculptureUsed
 });
 
-var _templateObject$1m;
-var BARRELS = $items(_templateObject$1m || (_templateObject$1m = _taggedTemplateLiteral(["little firkin, normal barrel, big tun, weathered barrel, dusty barrel, disintegrating barrel, moist barrel, rotting barrel, mouldering barrel, barnacled barrel"])));
+var _templateObject$1n;
+var BARRELS = $items(_templateObject$1n || (_templateObject$1n = _taggedTemplateLiteral(["little firkin, normal barrel, big tun, weathered barrel, dusty barrel, disintegrating barrel, moist barrel, rotting barrel, mouldering barrel, barnacled barrel"])));
 /**
  * @returns Whether we have the barrel shrine
  */
@@ -8267,12 +8267,12 @@ var ChateauMantegna = /*#__PURE__*/Object.freeze({
   paintingMonster: paintingMonster
 });
 
-var _templateObject$1l;
+var _templateObject$1m;
 /**
  * @returns Do we `have` the Deck of Every Card?
  */
 function have$_() {
-  return have$1g($item(_templateObject$1l || (_templateObject$1l = _taggedTemplateLiteral(["Deck of Every Card"]))));
+  return have$1g($item(_templateObject$1m || (_templateObject$1m = _taggedTemplateLiteral(["Deck of Every Card"]))));
 }
 var cards = Object.freeze(["X of Clubs", "X of Diamonds", "X of Hearts", "X of Spades", "X of Papayas", "X of Kumquats", "X of Salads", "X of Cups", "X of Coins", "X of Swords", "X of Wands", "XVI - The Tower", "Professor Plum", "Spare Tire", "Extra Tank", "Sheep", "Year of Plenty", "Mine", "Laboratory", "Plains", "Swamp", "Mountain", "Forest", "Island", "Lead Pipe", "Rope", "Wrench", "Candlestick", "Knife", "Revolver", "Gift Card", "1952 Mickey Mantle", "XXI - The World", "III - The Empress", "VI - The Lovers", "Healing Salve", "Dark Ritual", "Lightning Bolt", "Giant Growth", "Ancestral Recall", "XI - Strength", "I - The Magician", "0 - The Fool", "X - The Wheel of Fortune", "The Race Card", "Green Card", "IV - The Emperor", "IX - The Hermit", "Werewolf", "The Hive", "XVII - The Star", "VII - The Chariot", "XV - The Devil", "V - The Hierophant", "Fire Elemental", "Christmas Card", "Go Fish", "Goblin Sapper", "II - The High Priestess", "XIV - Temperance", "XVIII - The Moon", "Hunky Fireman Card", "Aquarius Horoscope", "XII - The Hanged Man", "Suit Warehouse Discount Card", "Pirate Birthday Card", "Plantable Greeting Card", "Slimer Trading Card", "XIII - Death", "Unstable Portal"]);
 /**
@@ -8322,7 +8322,7 @@ var DeckOfEveryCard = /*#__PURE__*/Object.freeze({
   have: have$_
 });
 
-var _templateObject$1k, _templateObject2$12, _templateObject3$Y, _templateObject4$O, _templateObject5$K, _templateObject6$G, _templateObject7$E, _templateObject8$y, _templateObject9$v, _templateObject0$r, _templateObject1$p, _templateObject10$o, _templateObject11$n, _templateObject12$m, _templateObject13$k, _templateObject14$k, _templateObject15$j, _templateObject16$j, _templateObject17$i, _templateObject18$h, _templateObject19$h, _templateObject20$g, _templateObject21$g, _templateObject22$g, _templateObject23$g, _templateObject24$g, _templateObject25$g;
+var _templateObject$1l, _templateObject2$14, _templateObject3$Z, _templateObject4$P, _templateObject5$L, _templateObject6$H, _templateObject7$F, _templateObject8$z, _templateObject9$v, _templateObject0$r, _templateObject1$p, _templateObject10$o, _templateObject11$n, _templateObject12$m, _templateObject13$k, _templateObject14$k, _templateObject15$j, _templateObject16$j, _templateObject17$i, _templateObject18$h, _templateObject19$h, _templateObject20$g, _templateObject21$g, _templateObject22$g, _templateObject23$g, _templateObject24$g, _templateObject25$g;
 /**
  * @returns Whether you permanently own Dinseylandfill
  */
@@ -8382,7 +8382,7 @@ var QuestData = /*#__PURE__*/function () {
 }();
 var kioskUrl = "place.php?whichplace=airport_stench&action=airport3_kiosk";
 var maintUrl = "place.php?whichplace=airport_stench&action=airport3_tunnels";
-var quests$1 = [new QuestData("lube", 1, "Track Maintenance", "Super Luber", "questEStSuperLuber", "", 0, false, $item(_templateObject$1k || (_templateObject$1k = _taggedTemplateLiteral(["lube-shoes"]))), $location(_templateObject2$12 || (_templateObject2$12 = _taggedTemplateLiteral(["Barf Mountain"])))), new QuestData("fuel", 0, "Electrical Maintenance", "Give Me Fuel", "questEStGiveMeFuel", "", 0, false, $item(_templateObject3$Y || (_templateObject3$Y = _taggedTemplateLiteral(["none"]))), $location(_templateObject4$O || (_templateObject4$O = _taggedTemplateLiteral(["The Toxic Teacups"])))), new QuestData("sexism", 2, "Sexism Reduction", "Social Justice Adventurer I", "questEStSocialJusticeI", "dinseySocialJusticeIProgress", 15, true, $item(_templateObject5$K || (_templateObject5$K = _taggedTemplateLiteral(["none"]))), $location(_templateObject6$G || (_templateObject6$G = _taggedTemplateLiteral(["Pirates of the Garbage Barges"])))), new QuestData("racism", 3, "Racism Reduction", "Social Justice Adventurer II", "questEStSocialJusticeII", "dinseySocialJusticeIIProgress", 15, true, $item(_templateObject7$E || (_templateObject7$E = _taggedTemplateLiteral(["none"]))), $location(_templateObject8$y || (_templateObject8$y = _taggedTemplateLiteral(["Uncle Gator's Country Fun-Time Liquid Waste Sluice"])))), new QuestData("fun", 4, "Compulsory Fun", "Whistling Zippity-Doo-Dah", "questEStZippityDooDah", "dinseyFunProgress", 15, true, $item(_templateObject9$v || (_templateObject9$v = _taggedTemplateLiteral(["Dinsey mascot mask"]))), $location(_templateObject0$r || (_templateObject0$r = _taggedTemplateLiteral(["The Toxic Teacups"])))), new QuestData("trash", 6, "Waterway Debris Removal", "Teach a Man to Fish Trash", "questEStFishTrash", "dinseyFilthLevel", 0, true, $item(_templateObject1$p || (_templateObject1$p = _taggedTemplateLiteral(["trash net"]))), $location(_templateObject10$o || (_templateObject10$o = _taggedTemplateLiteral(["Pirates of the Garbage Barges"])))), new QuestData("bear", 5, "Bear Removal", "Nasty, Nasty Bears", "questEStNastyBears", "dinseyNastyBearsDefeated", 8, false, $item(_templateObject11$n || (_templateObject11$n = _taggedTemplateLiteral(["none"]))), $location(_templateObject12$m || (_templateObject12$m = _taggedTemplateLiteral(["Uncle Gator's Country Fun-Time Liquid Waste Sluice"])))), new QuestData("food", 7, "Guest Sustenance Assurance", "Will Work With Food", "questEStWorkWithFood", "dinseyTouristsFed", 30, false, $item(_templateObject13$k || (_templateObject13$k = _taggedTemplateLiteral(["none"]))), $location(_templateObject14$k || (_templateObject14$k = _taggedTemplateLiteral(["Barf Mountain"]))))];
+var quests$1 = [new QuestData("lube", 1, "Track Maintenance", "Super Luber", "questEStSuperLuber", "", 0, false, $item(_templateObject$1l || (_templateObject$1l = _taggedTemplateLiteral(["lube-shoes"]))), $location(_templateObject2$14 || (_templateObject2$14 = _taggedTemplateLiteral(["Barf Mountain"])))), new QuestData("fuel", 0, "Electrical Maintenance", "Give Me Fuel", "questEStGiveMeFuel", "", 0, false, $item(_templateObject3$Z || (_templateObject3$Z = _taggedTemplateLiteral(["none"]))), $location(_templateObject4$P || (_templateObject4$P = _taggedTemplateLiteral(["The Toxic Teacups"])))), new QuestData("sexism", 2, "Sexism Reduction", "Social Justice Adventurer I", "questEStSocialJusticeI", "dinseySocialJusticeIProgress", 15, true, $item(_templateObject5$L || (_templateObject5$L = _taggedTemplateLiteral(["none"]))), $location(_templateObject6$H || (_templateObject6$H = _taggedTemplateLiteral(["Pirates of the Garbage Barges"])))), new QuestData("racism", 3, "Racism Reduction", "Social Justice Adventurer II", "questEStSocialJusticeII", "dinseySocialJusticeIIProgress", 15, true, $item(_templateObject7$F || (_templateObject7$F = _taggedTemplateLiteral(["none"]))), $location(_templateObject8$z || (_templateObject8$z = _taggedTemplateLiteral(["Uncle Gator's Country Fun-Time Liquid Waste Sluice"])))), new QuestData("fun", 4, "Compulsory Fun", "Whistling Zippity-Doo-Dah", "questEStZippityDooDah", "dinseyFunProgress", 15, true, $item(_templateObject9$v || (_templateObject9$v = _taggedTemplateLiteral(["Dinsey mascot mask"]))), $location(_templateObject0$r || (_templateObject0$r = _taggedTemplateLiteral(["The Toxic Teacups"])))), new QuestData("trash", 6, "Waterway Debris Removal", "Teach a Man to Fish Trash", "questEStFishTrash", "dinseyFilthLevel", 0, true, $item(_templateObject1$p || (_templateObject1$p = _taggedTemplateLiteral(["trash net"]))), $location(_templateObject10$o || (_templateObject10$o = _taggedTemplateLiteral(["Pirates of the Garbage Barges"])))), new QuestData("bear", 5, "Bear Removal", "Nasty, Nasty Bears", "questEStNastyBears", "dinseyNastyBearsDefeated", 8, false, $item(_templateObject11$n || (_templateObject11$n = _taggedTemplateLiteral(["none"]))), $location(_templateObject12$m || (_templateObject12$m = _taggedTemplateLiteral(["Uncle Gator's Country Fun-Time Liquid Waste Sluice"])))), new QuestData("food", 7, "Guest Sustenance Assurance", "Will Work With Food", "questEStWorkWithFood", "dinseyTouristsFed", 30, false, $item(_templateObject13$k || (_templateObject13$k = _taggedTemplateLiteral(["none"]))), $location(_templateObject14$k || (_templateObject14$k = _taggedTemplateLiteral(["Barf Mountain"]))))];
 /**
  * Disposes of a Bag of park garbage in the Maintenance Tunnels for daily funfunds
  *
@@ -8535,24 +8535,24 @@ var Dinseylandfill = /*#__PURE__*/Object.freeze({
   turnInQuest: turnInQuest
 });
 
-var _templateObject$1j, _templateObject2$11, _templateObject3$X, _templateObject4$N, _templateObject5$J, _templateObject6$F, _templateObject7$D, _templateObject8$x, _templateObject9$u, _templateObject0$q;
+var _templateObject$1k, _templateObject2$13, _templateObject3$Y, _templateObject4$O, _templateObject5$K, _templateObject6$G, _templateObject7$E, _templateObject8$y, _templateObject9$u, _templateObject0$q;
 var Mayo = {
-  nex: $item(_templateObject$1j || (_templateObject$1j = _taggedTemplateLiteral(["Mayonex"]))),
-  diol: $item(_templateObject2$11 || (_templateObject2$11 = _taggedTemplateLiteral(["Mayodiol"]))),
-  zapine: $item(_templateObject3$X || (_templateObject3$X = _taggedTemplateLiteral(["Mayozapine"]))),
-  flex: $item(_templateObject4$N || (_templateObject4$N = _taggedTemplateLiteral(["Mayoflex"])))
+  nex: $item(_templateObject$1k || (_templateObject$1k = _taggedTemplateLiteral(["Mayonex"]))),
+  diol: $item(_templateObject2$13 || (_templateObject2$13 = _taggedTemplateLiteral(["Mayodiol"]))),
+  zapine: $item(_templateObject3$Y || (_templateObject3$Y = _taggedTemplateLiteral(["Mayozapine"]))),
+  flex: $item(_templateObject4$O || (_templateObject4$O = _taggedTemplateLiteral(["Mayoflex"])))
 };
 /**
  * @returns Whether the Mayo Clinic is our current active workshed
  */
 function installed$3() {
-  return require$$0.getWorkshed() === $item(_templateObject5$J || (_templateObject5$J = _taggedTemplateLiteral(["portable Mayo Clinic"])));
+  return require$$0.getWorkshed() === $item(_templateObject5$K || (_templateObject5$K = _taggedTemplateLiteral(["portable Mayo Clinic"])));
 }
 /**
  * @returns Whether we `have` the Mayo Clinic, or it's installed
  */
 function have$Y() {
-  return have$1g($item(_templateObject6$F || (_templateObject6$F = _taggedTemplateLiteral(["portable Mayo Clinic"])))) || installed$3();
+  return have$1g($item(_templateObject6$G || (_templateObject6$G = _taggedTemplateLiteral(["portable Mayo Clinic"])))) || installed$3();
 }
 /**
  * Sets mayo minder to a particular mayo, and ensures you have enough of it.
@@ -8563,7 +8563,7 @@ function have$Y() {
  */
 function setMayoMinder(mayo) {
   var quantity = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 1;
-  if (require$$0.getWorkshed() !== $item(_templateObject7$D || (_templateObject7$D = _taggedTemplateLiteral(["portable Mayo Clinic"])))) return false;
+  if (require$$0.getWorkshed() !== $item(_templateObject7$E || (_templateObject7$E = _taggedTemplateLiteral(["portable Mayo Clinic"])))) return false;
   if (!Object.values(Mayo).includes(mayo)) {
     logger.error("Invalid mayo selected");
     return false;
@@ -8573,7 +8573,7 @@ function setMayoMinder(mayo) {
     return false;
   }
   require$$0.retrieveItem(quantity, mayo);
-  if (!have$1g($item(_templateObject8$x || (_templateObject8$x = _taggedTemplateLiteral(["Mayo Minder\u2122"]))))) require$$0.buy($item(_templateObject9$u || (_templateObject9$u = _taggedTemplateLiteral(["Mayo Minder\u2122"]))));
+  if (!have$1g($item(_templateObject8$y || (_templateObject8$y = _taggedTemplateLiteral(["Mayo Minder\u2122"]))))) require$$0.buy($item(_templateObject9$u || (_templateObject9$u = _taggedTemplateLiteral(["Mayo Minder\u2122"]))));
   if (get$2("mayoMinderSetting") !== mayo.name) {
     withChoice(1076, mayo.id - 8260, () => require$$0.use($item(_templateObject0$q || (_templateObject0$q = _taggedTemplateLiteral(["Mayo Minder\u2122"])))));
   }
@@ -8588,7 +8588,7 @@ var MayoClinic = /*#__PURE__*/Object.freeze({
   setMayoMinder: setMayoMinder
 });
 
-var _templateObject$1i, _templateObject2$10, _templateObject3$W, _templateObject4$M, _templateObject5$I, _templateObject6$E, _templateObject7$C, _templateObject8$w, _templateObject9$t;
+var _templateObject$1j, _templateObject2$12, _templateObject3$X, _templateObject4$N, _templateObject5$J, _templateObject6$F, _templateObject7$D, _templateObject8$x, _templateObject9$t;
 /**
  * @returns Whether or not you can currently access Gingerbread City
  */
@@ -8613,15 +8613,15 @@ function minutesToMidnight() {
 function minutesToNoon() {
   return 9 - turns();
 }
-var LOCATIONS = Object.freeze($locations(_templateObject$1i || (_templateObject$1i = _taggedTemplateLiteral(["Gingerbread Civic Center, Gingerbread Train Station, Gingerbread Industrial Zone, Gingerbread Upscale Retail District, Gingerbread Sewers"]))));
+var LOCATIONS = Object.freeze($locations(_templateObject$1j || (_templateObject$1j = _taggedTemplateLiteral(["Gingerbread Civic Center, Gingerbread Train Station, Gingerbread Industrial Zone, Gingerbread Upscale Retail District, Gingerbread Sewers"]))));
 /**
  * @returns A list of all Gingerbread locations at which you can currently adventure
  */
 function availableLocations$1() {
   return LOCATIONS.filter(l => require$$0.canAdventure(l));
 }
-var NOONS = new Map([[$location(_templateObject2$10 || (_templateObject2$10 = _taggedTemplateLiteral(["Gingerbread Train Station"]))), 1204], [$location(_templateObject3$W || (_templateObject3$W = _taggedTemplateLiteral(["Gingerbread Civic Center"]))), 1202], [$location(_templateObject4$M || (_templateObject4$M = _taggedTemplateLiteral(["Gingerbread Industrial Zone"]))), 1206], [$location(_templateObject5$I || (_templateObject5$I = _taggedTemplateLiteral(["Gingerbread Upscale Retail District"]))), 1208]]);
-var MIDNIGHTS = new Map([[$location(_templateObject6$E || (_templateObject6$E = _taggedTemplateLiteral(["Gingerbread Train Station"]))), 1205], [$location(_templateObject7$C || (_templateObject7$C = _taggedTemplateLiteral(["Gingerbread Civic Center"]))), 1203], [$location(_templateObject8$w || (_templateObject8$w = _taggedTemplateLiteral(["Gingerbread Industrial Zone"]))), 1207], [$location(_templateObject9$t || (_templateObject9$t = _taggedTemplateLiteral(["Gingerbread Upscale Retail District"]))), 1209]]);
+var NOONS = new Map([[$location(_templateObject2$12 || (_templateObject2$12 = _taggedTemplateLiteral(["Gingerbread Train Station"]))), 1204], [$location(_templateObject3$X || (_templateObject3$X = _taggedTemplateLiteral(["Gingerbread Civic Center"]))), 1202], [$location(_templateObject4$N || (_templateObject4$N = _taggedTemplateLiteral(["Gingerbread Industrial Zone"]))), 1206], [$location(_templateObject5$J || (_templateObject5$J = _taggedTemplateLiteral(["Gingerbread Upscale Retail District"]))), 1208]]);
+var MIDNIGHTS = new Map([[$location(_templateObject6$F || (_templateObject6$F = _taggedTemplateLiteral(["Gingerbread Train Station"]))), 1205], [$location(_templateObject7$D || (_templateObject7$D = _taggedTemplateLiteral(["Gingerbread Civic Center"]))), 1203], [$location(_templateObject8$x || (_templateObject8$x = _taggedTemplateLiteral(["Gingerbread Industrial Zone"]))), 1207], [$location(_templateObject9$t || (_templateObject9$t = _taggedTemplateLiteral(["Gingerbread Upscale Retail District"]))), 1209]]);
 /**
  * @param location The location in question
  * @returns The id of the Noon choice adventure at that location; 0 if inapplicable
@@ -8705,8 +8705,8 @@ var counter = /*#__PURE__*/Object.freeze({
   set: set$1
 });
 
-var _templateObject$1h, _templateObject2$$, _templateObject3$V, _templateObject4$L, _templateObject5$H, _templateObject6$D, _templateObject7$B, _templateObject8$v, _templateObject9$s, _templateObject0$p, _templateObject1$o, _templateObject10$n, _templateObject11$m, _templateObject12$l, _templateObject13$j, _templateObject14$j, _templateObject15$i, _templateObject16$i, _templateObject17$h, _templateObject18$g, _templateObject19$g, _templateObject20$f, _templateObject21$f, _templateObject22$f, _templateObject23$f, _templateObject24$f, _templateObject25$f;
-var item$e = $item(_templateObject$1h || (_templateObject$1h = _taggedTemplateLiteral(["Source terminal"])));
+var _templateObject$1i, _templateObject2$11, _templateObject3$W, _templateObject4$M, _templateObject5$I, _templateObject6$E, _templateObject7$C, _templateObject8$w, _templateObject9$s, _templateObject0$p, _templateObject1$o, _templateObject10$n, _templateObject11$m, _templateObject12$l, _templateObject13$j, _templateObject14$j, _templateObject15$i, _templateObject16$i, _templateObject17$h, _templateObject18$g, _templateObject19$g, _templateObject20$f, _templateObject21$f, _templateObject22$f, _templateObject23$f, _templateObject24$f, _templateObject25$f;
+var item$e = $item(_templateObject$1i || (_templateObject$1i = _taggedTemplateLiteral(["Source terminal"])));
 /**
  * @returns Is the terminal currently installed & available in our campground?
  */
@@ -8724,12 +8724,12 @@ function have$X() {
  * - Substats: +3 Stats Per Fight
  */
 var Buffs = {
-  Items: $effect(_templateObject2$$ || (_templateObject2$$ = _taggedTemplateLiteral(["items.enh"]))),
-  Meat: $effect(_templateObject3$V || (_templateObject3$V = _taggedTemplateLiteral(["meat.enh"]))),
-  Init: $effect(_templateObject4$L || (_templateObject4$L = _taggedTemplateLiteral(["init.enh"]))),
-  Critical: $effect(_templateObject5$H || (_templateObject5$H = _taggedTemplateLiteral(["critical.enh"]))),
-  Damage: $effect(_templateObject6$D || (_templateObject6$D = _taggedTemplateLiteral(["damage.enh"]))),
-  Substats: $effect(_templateObject7$B || (_templateObject7$B = _taggedTemplateLiteral(["substats.enh"])))
+  Items: $effect(_templateObject2$11 || (_templateObject2$11 = _taggedTemplateLiteral(["items.enh"]))),
+  Meat: $effect(_templateObject3$W || (_templateObject3$W = _taggedTemplateLiteral(["meat.enh"]))),
+  Init: $effect(_templateObject4$M || (_templateObject4$M = _taggedTemplateLiteral(["init.enh"]))),
+  Critical: $effect(_templateObject5$I || (_templateObject5$I = _taggedTemplateLiteral(["critical.enh"]))),
+  Damage: $effect(_templateObject6$E || (_templateObject6$E = _taggedTemplateLiteral(["damage.enh"]))),
+  Substats: $effect(_templateObject7$C || (_templateObject7$C = _taggedTemplateLiteral(["substats.enh"])))
 };
 /**
  * Acquire a buff from the Source Terminal
@@ -8749,7 +8749,7 @@ function enhance(buff) {
  */
 var RolloverBuffs = {
   /** +5 Familiar Weight */
-  Familiar: $effect(_templateObject8$v || (_templateObject8$v = _taggedTemplateLiteral(["familiar.enq"]))),
+  Familiar: $effect(_templateObject8$w || (_templateObject8$w = _taggedTemplateLiteral(["familiar.enq"]))),
   /** +25 ML */
   Monsters: $effect(_templateObject9$s || (_templateObject9$s = _taggedTemplateLiteral(["monsters.enq"]))),
   /** +5 Prismatic Resistance */
@@ -9045,8 +9045,8 @@ var SourceTerminal = /*#__PURE__*/Object.freeze({
   shouldRedigitize: shouldRedigitize
 });
 
-var _templateObject$1g;
-var item$d = $item(_templateObject$1g || (_templateObject$1g = _taggedTemplateLiteral(["Witchess Set"])));
+var _templateObject$1h;
+var item$d = $item(_templateObject$1h || (_templateObject$1h = _taggedTemplateLiteral(["Witchess Set"])));
 /**
  * @returns Is the Witchess installed and available in our campground?
  */
@@ -9161,9 +9161,9 @@ var MummingTrunk = /*#__PURE__*/Object.freeze({
   currentCostumes: currentCostumes
 });
 
-var _templateObject$1f, _templateObject2$_, _templateObject3$U, _templateObject4$K, _templateObject5$G, _templateObject6$C, _templateObject7$A, _templateObject8$u, _templateObject9$r, _templateObject0$o, _templateObject1$n, _templateObject10$m, _templateObject11$l, _templateObject12$k, _templateObject13$i, _templateObject14$i, _templateObject15$h, _templateObject16$h, _templateObject17$g, _templateObject18$f, _templateObject19$f, _templateObject20$e, _templateObject21$e, _templateObject22$e, _templateObject23$e, _templateObject24$e, _templateObject25$e, _templateObject26$e;
-var pantogram = $item(_templateObject$1f || (_templateObject$1f = _taggedTemplateLiteral(["portable pantogram"])));
-var pants = $item(_templateObject2$_ || (_templateObject2$_ = _taggedTemplateLiteral(["pantogram pants"])));
+var _templateObject$1g, _templateObject2$10, _templateObject3$V, _templateObject4$L, _templateObject5$H, _templateObject6$D, _templateObject7$B, _templateObject8$v, _templateObject9$r, _templateObject0$o, _templateObject1$n, _templateObject10$m, _templateObject11$l, _templateObject12$k, _templateObject13$i, _templateObject14$i, _templateObject15$h, _templateObject16$h, _templateObject17$g, _templateObject18$f, _templateObject19$f, _templateObject20$e, _templateObject21$e, _templateObject22$e, _templateObject23$e, _templateObject24$e, _templateObject25$e, _templateObject26$e;
+var pantogram = $item(_templateObject$1g || (_templateObject$1g = _taggedTemplateLiteral(["portable pantogram"])));
+var pants = $item(_templateObject2$10 || (_templateObject2$10 = _taggedTemplateLiteral(["pantogram pants"])));
 /**
  * @returns Do we `have` the Pantogram itself?
  */
@@ -9191,12 +9191,12 @@ var Element = {
 var LeftSacrifice = {
   ["Maximum HP: 40"]: [-1, 0],
   ["Maximum MP: 20"]: [-2, 0],
-  ["HP Regen Max: 10"]: [$item(_templateObject3$U || (_templateObject3$U = _taggedTemplateLiteral(["red pixel potion"]))), 1],
-  ["HP Regen Max: 15"]: [$item(_templateObject4$K || (_templateObject4$K = _taggedTemplateLiteral(["royal jelly"]))), 1],
-  ["HP Regen Max: 20"]: [$item(_templateObject5$G || (_templateObject5$G = _taggedTemplateLiteral(["scented massage oil"]))), 1],
-  ["MP Regen Max: 10"]: [$item(_templateObject6$C || (_templateObject6$C = _taggedTemplateLiteral(["Cherry Cloaca Cola"]))), 1],
-  ["MP Regen Max: 15"]: [$item(_templateObject7$A || (_templateObject7$A = _taggedTemplateLiteral(["bubblin' crude"]))), 1],
-  ["MP Regen Max: 20"]: [$item(_templateObject8$u || (_templateObject8$u = _taggedTemplateLiteral(["glowing New Age crystal"]))), 1],
+  ["HP Regen Max: 10"]: [$item(_templateObject3$V || (_templateObject3$V = _taggedTemplateLiteral(["red pixel potion"]))), 1],
+  ["HP Regen Max: 15"]: [$item(_templateObject4$L || (_templateObject4$L = _taggedTemplateLiteral(["royal jelly"]))), 1],
+  ["HP Regen Max: 20"]: [$item(_templateObject5$H || (_templateObject5$H = _taggedTemplateLiteral(["scented massage oil"]))), 1],
+  ["MP Regen Max: 10"]: [$item(_templateObject6$D || (_templateObject6$D = _taggedTemplateLiteral(["Cherry Cloaca Cola"]))), 1],
+  ["MP Regen Max: 15"]: [$item(_templateObject7$B || (_templateObject7$B = _taggedTemplateLiteral(["bubblin' crude"]))), 1],
+  ["MP Regen Max: 20"]: [$item(_templateObject8$v || (_templateObject8$v = _taggedTemplateLiteral(["glowing New Age crystal"]))), 1],
   ["Mana Cost: -3"]: [$item(_templateObject9$r || (_templateObject9$r = _taggedTemplateLiteral(["baconstone"]))), 1]
 };
 /**
@@ -9358,20 +9358,20 @@ var Pantogram = /*#__PURE__*/Object.freeze({
   makePantsFromObject: makePantsFromObject
 });
 
-var _templateObject$1e, _templateObject2$Z, _templateObject3$T, _templateObject4$J, _templateObject5$F, _templateObject6$B, _templateObject7$z, _templateObject8$t, _templateObject9$q, _templateObject0$n, _templateObject1$m, _templateObject10$l, _templateObject11$k, _templateObject12$j, _templateObject13$h, _templateObject14$h, _templateObject15$g, _templateObject16$g, _templateObject17$f, _templateObject18$e, _templateObject19$e, _templateObject20$d, _templateObject21$d, _templateObject22$d, _templateObject23$d, _templateObject24$d, _templateObject25$d, _templateObject26$d, _templateObject27$d, _templateObject28$c, _templateObject29$c, _templateObject30$a, _templateObject31$a, _templateObject32$9, _templateObject33$9, _templateObject34$8, _templateObject35$8;
+var _templateObject$1f, _templateObject2$$, _templateObject3$U, _templateObject4$K, _templateObject5$G, _templateObject6$C, _templateObject7$A, _templateObject8$u, _templateObject9$q, _templateObject0$n, _templateObject1$m, _templateObject10$l, _templateObject11$k, _templateObject12$j, _templateObject13$h, _templateObject14$h, _templateObject15$g, _templateObject16$g, _templateObject17$f, _templateObject18$e, _templateObject19$e, _templateObject20$d, _templateObject21$d, _templateObject22$d, _templateObject23$d, _templateObject24$d, _templateObject25$d, _templateObject26$d, _templateObject27$d, _templateObject28$c, _templateObject29$c, _templateObject30$a, _templateObject31$a, _templateObject32$9, _templateObject33$9, _templateObject34$8, _templateObject35$8;
 /**
  * The Robortender itself
  */
-var familiar$3 = $familiar(_templateObject$1e || (_templateObject$1e = _taggedTemplateLiteral(["Robortender"])));
+var familiar$3 = $familiar(_templateObject$1f || (_templateObject$1f = _taggedTemplateLiteral(["Robortender"])));
 /**
  * @returns Whether you have the Robortender in your terrarium/available
  */
 function have$T() {
   return require$$0.haveFamiliar(familiar$3);
 }
-var phylumDrops = new Map([[$phylum(_templateObject2$Z || (_templateObject2$Z = _taggedTemplateLiteral(["Bug"]))), $item(_templateObject3$T || (_templateObject3$T = _taggedTemplateLiteral(["pickled grasshopper"])))],
+var phylumDrops = new Map([[$phylum(_templateObject2$$ || (_templateObject2$$ = _taggedTemplateLiteral(["Bug"]))), $item(_templateObject3$U || (_templateObject3$U = _taggedTemplateLiteral(["pickled grasshopper"])))],
 // bottle of anís
-[$phylum(_templateObject4$J || (_templateObject4$J = _taggedTemplateLiteral(["Constellation"]))), require$$0.Item.get(9348)], [$phylum(_templateObject5$F || (_templateObject5$F = _taggedTemplateLiteral(["Demon"]))), $item(_templateObject6$B || (_templateObject6$B = _taggedTemplateLiteral(["bottle of novelty hot sauce"])))], [$phylum(_templateObject7$z || (_templateObject7$z = _taggedTemplateLiteral(["Elemental"]))), $item(_templateObject8$t || (_templateObject8$t = _taggedTemplateLiteral(["elemental sugarcube"])))], [$phylum(_templateObject9$q || (_templateObject9$q = _taggedTemplateLiteral(["Elf"]))), $item(_templateObject0$n || (_templateObject0$n = _taggedTemplateLiteral(["peppermint sprig"])))], [$phylum(_templateObject1$m || (_templateObject1$m = _taggedTemplateLiteral(["Fish"]))), $item(_templateObject10$l || (_templateObject10$l = _taggedTemplateLiteral(["bottle of clam juice"])))], [$phylum(_templateObject11$k || (_templateObject11$k = _taggedTemplateLiteral(["Goblin"]))), $item(_templateObject12$j || (_templateObject12$j = _taggedTemplateLiteral(["cocktail mushroom"])))], [$phylum(_templateObject13$h || (_templateObject13$h = _taggedTemplateLiteral(["Hippy"]))), $item(_templateObject14$h || (_templateObject14$h = _taggedTemplateLiteral(["shot of granola liqueur"])))], [$phylum(_templateObject15$g || (_templateObject15$g = _taggedTemplateLiteral(["Hobo"]))), $item(_templateObject16$g || (_templateObject16$g = _taggedTemplateLiteral(["can of cherry-flavored sterno"])))], [$phylum(_templateObject17$f || (_templateObject17$f = _taggedTemplateLiteral(["Horror"]))), $item(_templateObject18$e || (_templateObject18$e = _taggedTemplateLiteral(["lump of black ichor"])))], [$phylum(_templateObject19$e || (_templateObject19$e = _taggedTemplateLiteral(["Humanoid"]))), $item(_templateObject20$d || (_templateObject20$d = _taggedTemplateLiteral(["bottle of gregnadigne"])))],
+[$phylum(_templateObject4$K || (_templateObject4$K = _taggedTemplateLiteral(["Constellation"]))), require$$0.Item.get(9348)], [$phylum(_templateObject5$G || (_templateObject5$G = _taggedTemplateLiteral(["Demon"]))), $item(_templateObject6$C || (_templateObject6$C = _taggedTemplateLiteral(["bottle of novelty hot sauce"])))], [$phylum(_templateObject7$A || (_templateObject7$A = _taggedTemplateLiteral(["Elemental"]))), $item(_templateObject8$u || (_templateObject8$u = _taggedTemplateLiteral(["elemental sugarcube"])))], [$phylum(_templateObject9$q || (_templateObject9$q = _taggedTemplateLiteral(["Elf"]))), $item(_templateObject0$n || (_templateObject0$n = _taggedTemplateLiteral(["peppermint sprig"])))], [$phylum(_templateObject1$m || (_templateObject1$m = _taggedTemplateLiteral(["Fish"]))), $item(_templateObject10$l || (_templateObject10$l = _taggedTemplateLiteral(["bottle of clam juice"])))], [$phylum(_templateObject11$k || (_templateObject11$k = _taggedTemplateLiteral(["Goblin"]))), $item(_templateObject12$j || (_templateObject12$j = _taggedTemplateLiteral(["cocktail mushroom"])))], [$phylum(_templateObject13$h || (_templateObject13$h = _taggedTemplateLiteral(["Hippy"]))), $item(_templateObject14$h || (_templateObject14$h = _taggedTemplateLiteral(["shot of granola liqueur"])))], [$phylum(_templateObject15$g || (_templateObject15$g = _taggedTemplateLiteral(["Hobo"]))), $item(_templateObject16$g || (_templateObject16$g = _taggedTemplateLiteral(["can of cherry-flavored sterno"])))], [$phylum(_templateObject17$f || (_templateObject17$f = _taggedTemplateLiteral(["Horror"]))), $item(_templateObject18$e || (_templateObject18$e = _taggedTemplateLiteral(["lump of black ichor"])))], [$phylum(_templateObject19$e || (_templateObject19$e = _taggedTemplateLiteral(["Humanoid"]))), $item(_templateObject20$d || (_templateObject20$d = _taggedTemplateLiteral(["bottle of gregnadigne"])))],
 // bottle of Crème de Fugu
 [$phylum(_templateObject21$d || (_templateObject21$d = _taggedTemplateLiteral(["Mer-kin"]))), require$$0.Item.get(9358)], [$phylum(_templateObject22$d || (_templateObject22$d = _taggedTemplateLiteral(["Orc"]))), $item(_templateObject23$d || (_templateObject23$d = _taggedTemplateLiteral(["baby oil shooter"])))], [$phylum(_templateObject24$d || (_templateObject24$d = _taggedTemplateLiteral(["Penguin"]))), $item(_templateObject25$d || (_templateObject25$d = _taggedTemplateLiteral(["fish head"])))], [$phylum(_templateObject26$d || (_templateObject26$d = _taggedTemplateLiteral(["Pirate"]))), $item(_templateObject27$d || (_templateObject27$d = _taggedTemplateLiteral(["limepatch"])))], [$phylum(_templateObject28$c || (_templateObject28$c = _taggedTemplateLiteral(["Plant"]))), $item(_templateObject29$c || (_templateObject29$c = _taggedTemplateLiteral(["pile of dirt"])))], [$phylum(_templateObject30$a || (_templateObject30$a = _taggedTemplateLiteral(["Slime"]))), $item(_templateObject31$a || (_templateObject31$a = _taggedTemplateLiteral(["slime shooter"])))], [$phylum(_templateObject32$9 || (_templateObject32$9 = _taggedTemplateLiteral(["Weird"]))), $item(_templateObject33$9 || (_templateObject33$9 = _taggedTemplateLiteral(["imaginary lemon"])))]]);
 /**
@@ -9433,7 +9433,7 @@ var Robortender = /*#__PURE__*/Object.freeze({
   minorDrinks: minorDrinks
 });
 
-var _templateObject$1d, _templateObject2$Y, _templateObject3$S, _templateObject4$I, _templateObject5$E;
+var _templateObject$1e, _templateObject2$_, _templateObject3$T, _templateObject4$J, _templateObject5$F;
 /**
  * @returns Whether you have permanent Spacegate Access
  */
@@ -9519,11 +9519,11 @@ function murderBots() {
  */
 function hazardEquipment(hazards) {
   var hazardEquipment = {
-    "toxic atmosphere": $item(_templateObject$1d || (_templateObject$1d = _taggedTemplateLiteral(["filter helmet"]))),
-    "high gravity": $item(_templateObject2$Y || (_templateObject2$Y = _taggedTemplateLiteral(["exo-servo leg braces"]))),
-    irradiated: $item(_templateObject3$S || (_templateObject3$S = _taggedTemplateLiteral(["rad cloak"]))),
-    "magnetic storms": $item(_templateObject4$I || (_templateObject4$I = _taggedTemplateLiteral(["gate transceiver"]))),
-    "high winds": $item(_templateObject5$E || (_templateObject5$E = _taggedTemplateLiteral(["high-friction boots"])))
+    "toxic atmosphere": $item(_templateObject$1e || (_templateObject$1e = _taggedTemplateLiteral(["filter helmet"]))),
+    "high gravity": $item(_templateObject2$_ || (_templateObject2$_ = _taggedTemplateLiteral(["exo-servo leg braces"]))),
+    irradiated: $item(_templateObject3$T || (_templateObject3$T = _taggedTemplateLiteral(["rad cloak"]))),
+    "magnetic storms": $item(_templateObject4$J || (_templateObject4$J = _taggedTemplateLiteral(["gate transceiver"]))),
+    "high winds": $item(_templateObject5$F || (_templateObject5$F = _taggedTemplateLiteral(["high-friction boots"])))
   };
   return Object.entries(hazardEquipment).filter(_ref => {
     var _ref2 = _slicedToArray(_ref, 1),
@@ -9636,7 +9636,7 @@ var Spacegate = /*#__PURE__*/Object.freeze({
   updateStatus: updateStatus
 });
 
-var _templateObject$1c, _templateObject2$X;
+var _templateObject$1d, _templateObject2$Z;
 /**
  * @returns Is the love tunnel available?
  */
@@ -9653,7 +9653,7 @@ function isUsed() {
  * @returns Do we `have` an Enamorang?
  */
 function haveLovEnamorang() {
-  return have$1g($item(_templateObject$1c || (_templateObject$1c = _taggedTemplateLiteral(["LOV Enamorang"]))));
+  return have$1g($item(_templateObject$1d || (_templateObject$1d = _taggedTemplateLiteral(["LOV Enamorang"]))));
 }
 /**
  * @returns How many enamorangs have we used today?
@@ -9747,7 +9747,7 @@ function fightAll(equipment, effect, extra) {
     1227: 1,
     1228: extraChoice(extra)
   }, () => {
-    require$$0.adv1($location(_templateObject2$X || (_templateObject2$X = _taggedTemplateLiteral(["The Tunnel of L.O.V.E."]))), 0, "");
+    require$$0.adv1($location(_templateObject2$Z || (_templateObject2$Z = _taggedTemplateLiteral(["The Tunnel of L.O.V.E."]))), 0, "");
   });
 }
 
@@ -9919,12 +9919,12 @@ var BoxingDaycare = /*#__PURE__*/Object.freeze({
   visitSpa: visitSpa
 });
 
-var _templateObject$1b, _templateObject2$W, _templateObject3$R, _templateObject4$H, _templateObject5$D, _templateObject6$A, _templateObject7$y, _templateObject8$s, _templateObject9$p, _templateObject0$m, _templateObject1$l, _templateObject10$k, _templateObject11$j, _templateObject12$i, _templateObject13$g, _templateObject14$g, _templateObject15$f, _templateObject16$f, _templateObject17$e, _templateObject18$d, _templateObject19$d, _templateObject20$c, _templateObject21$c, _templateObject22$c, _templateObject23$c, _templateObject24$c, _templateObject25$c, _templateObject26$c, _templateObject27$c, _templateObject28$b, _templateObject29$b, _templateObject30$9, _templateObject31$9, _templateObject32$8, _templateObject33$8, _templateObject34$7, _templateObject35$7, _templateObject36$7, _templateObject37$7, _templateObject38$7, _templateObject39$7, _templateObject40$7, _templateObject41$6, _templateObject42$6, _templateObject43$5, _templateObject44$5, _templateObject45$5, _templateObject46$4, _templateObject47$4, _templateObject48$4, _templateObject49$3, _templateObject50$3, _templateObject51$3;
+var _templateObject$1c, _templateObject2$Y, _templateObject3$S, _templateObject4$I, _templateObject5$E, _templateObject6$B, _templateObject7$z, _templateObject8$t, _templateObject9$p, _templateObject0$m, _templateObject1$l, _templateObject10$k, _templateObject11$j, _templateObject12$i, _templateObject13$g, _templateObject14$g, _templateObject15$f, _templateObject16$f, _templateObject17$e, _templateObject18$d, _templateObject19$d, _templateObject20$c, _templateObject21$c, _templateObject22$c, _templateObject23$c, _templateObject24$c, _templateObject25$c, _templateObject26$c, _templateObject27$c, _templateObject28$b, _templateObject29$b, _templateObject30$9, _templateObject31$9, _templateObject32$8, _templateObject33$8, _templateObject34$7, _templateObject35$7, _templateObject36$7, _templateObject37$7, _templateObject38$7, _templateObject39$7, _templateObject40$7, _templateObject41$6, _templateObject42$6, _templateObject43$5, _templateObject44$5, _templateObject45$5, _templateObject46$4, _templateObject47$4, _templateObject48$4, _templateObject49$3, _templateObject50$3, _templateObject51$3;
 /**
  * @returns Whether we `have` the latte lovers member's mug
  */
 function have$P() {
-  return have$1g($item(_templateObject$1b || (_templateObject$1b = _taggedTemplateLiteral(["latte lovers member's mug"]))));
+  return have$1g($item(_templateObject$1c || (_templateObject$1c = _taggedTemplateLiteral(["latte lovers member's mug"]))));
 }
 /**
  * @returns The current target of `Offer Latte`, assuming the effect is active; otherwise, `null`
@@ -9943,20 +9943,20 @@ var INGREDIENTS = {
     modifier: {
       "Spooky Damage": 50
     },
-    location: $location(_templateObject2$W || (_templateObject2$W = _taggedTemplateLiteral(["The Mouldering Mansion"])))
+    location: $location(_templateObject2$Y || (_templateObject2$Y = _taggedTemplateLiteral(["The Mouldering Mansion"])))
   },
   asp: {
     modifier: {
       "Weapon Damage": 25
     },
-    location: $location(_templateObject3$R || (_templateObject3$R = _taggedTemplateLiteral(["The Middle Chamber"])))
+    location: $location(_templateObject3$S || (_templateObject3$S = _taggedTemplateLiteral(["The Middle Chamber"])))
   },
   basil: {
     modifier: {
       "HP Regen Min": 5,
       "HP Regen Max": 5
     },
-    location: $location(_templateObject4$H || (_templateObject4$H = _taggedTemplateLiteral(["The Overgrown Lot"])))
+    location: $location(_templateObject4$I || (_templateObject4$I = _taggedTemplateLiteral(["The Overgrown Lot"])))
   },
   belgian: {
     modifier: {
@@ -9964,25 +9964,25 @@ var INGREDIENTS = {
       "Mysticality Percent": 20,
       "Muscle Percent": 20
     },
-    location: $location(_templateObject5$D || (_templateObject5$D = _taggedTemplateLiteral(["Whitey's Grove"])))
+    location: $location(_templateObject5$E || (_templateObject5$E = _taggedTemplateLiteral(["Whitey's Grove"])))
   },
   chalk: {
     modifier: {
       "Cold Damage": 25
     },
-    location: $location(_templateObject6$A || (_templateObject6$A = _taggedTemplateLiteral(["The Haunted Billiards Room"])))
+    location: $location(_templateObject6$B || (_templateObject6$B = _taggedTemplateLiteral(["The Haunted Billiards Room"])))
   },
   "bug-thistle": {
     modifier: {
       Mysticality: 20
     },
-    location: $location(_templateObject7$y || (_templateObject7$y = _taggedTemplateLiteral(["The Bugbear Pen"])))
+    location: $location(_templateObject7$z || (_templateObject7$z = _taggedTemplateLiteral(["The Bugbear Pen"])))
   },
   butternut: {
     modifier: {
       "Spell Damage": 10
     },
-    location: $location(_templateObject8$s || (_templateObject8$s = _taggedTemplateLiteral(["Madness Bakery"])))
+    location: $location(_templateObject8$t || (_templateObject8$t = _taggedTemplateLiteral(["Madness Bakery"])))
   },
   cajun: {
     modifier: {
@@ -10343,8 +10343,8 @@ var LatteLoversMembersMug = /*#__PURE__*/Object.freeze({
   sniffedMonster: sniffedMonster
 });
 
-var _templateObject$1a;
-var item$c = $item(_templateObject$1a || (_templateObject$1a = _taggedTemplateLiteral(["SongBoom\u2122 BoomBox"])));
+var _templateObject$1b;
+var item$c = $item(_templateObject$1b || (_templateObject$1b = _taggedTemplateLiteral(["SongBoom\u2122 BoomBox"])));
 /**
  * @returns Whether we `have` the SongBoom™ BoomBox
  */
@@ -10404,7 +10404,7 @@ var SongBoom = /*#__PURE__*/Object.freeze({
   songChangesLeft: songChangesLeft
 });
 
-var _templateObject$19, _templateObject2$V, _templateObject3$Q, _templateObject4$G, _templateObject5$C, _templateObject6$z, _templateObject7$x, _templateObject8$r, _templateObject9$o, _templateObject0$l, _templateObject1$k, _templateObject10$j, _templateObject11$i, _templateObject12$h, _templateObject13$f, _templateObject14$f, _templateObject15$e, _templateObject16$e, _templateObject17$d, _templateObject18$c, _templateObject19$c;
+var _templateObject$1a, _templateObject2$X, _templateObject3$R, _templateObject4$H, _templateObject5$D, _templateObject6$A, _templateObject7$y, _templateObject8$s, _templateObject9$o, _templateObject0$l, _templateObject1$k, _templateObject10$j, _templateObject11$i, _templateObject12$h, _templateObject13$f, _templateObject14$f, _templateObject15$e, _templateObject16$e, _templateObject17$d, _templateObject18$c, _templateObject19$c;
 /**
  * Determines whether we `have` the beach comb
  *
@@ -10421,7 +10421,7 @@ function have$N() {
 function available$3() {
   return have$N() || have$1g(require$$0.Item.get("driftwood beach comb"));
 }
-var headBuffs = [$effect(_templateObject$19 || (_templateObject$19 = _taggedTemplateLiteral(["Hot-Headed"]))), $effect(_templateObject2$V || (_templateObject2$V = _taggedTemplateLiteral(["Cold as Nice"]))), $effect(_templateObject3$Q || (_templateObject3$Q = _taggedTemplateLiteral(["A Brush with Grossness"]))), $effect(_templateObject4$G || (_templateObject4$G = _taggedTemplateLiteral(["Does It Have a Skull In There??"]))), $effect(_templateObject5$C || (_templateObject5$C = _taggedTemplateLiteral(["Oiled, Slick"]))), $effect(_templateObject6$z || (_templateObject6$z = _taggedTemplateLiteral(["Lack of Body-Building"]))), $effect(_templateObject7$x || (_templateObject7$x = _taggedTemplateLiteral(["We're All Made of Starfish"]))), $effect(_templateObject8$r || (_templateObject8$r = _taggedTemplateLiteral(["Pomp & Circumsands"]))), $effect(_templateObject9$o || (_templateObject9$o = _taggedTemplateLiteral(["Resting Beach Face"]))), $effect(_templateObject0$l || (_templateObject0$l = _taggedTemplateLiteral(["Do I Know You From Somewhere?"]))), $effect(_templateObject1$k || (_templateObject1$k = _taggedTemplateLiteral(["You Learned Something Maybe!"])))];
+var headBuffs = [$effect(_templateObject$1a || (_templateObject$1a = _taggedTemplateLiteral(["Hot-Headed"]))), $effect(_templateObject2$X || (_templateObject2$X = _taggedTemplateLiteral(["Cold as Nice"]))), $effect(_templateObject3$R || (_templateObject3$R = _taggedTemplateLiteral(["A Brush with Grossness"]))), $effect(_templateObject4$H || (_templateObject4$H = _taggedTemplateLiteral(["Does It Have a Skull In There??"]))), $effect(_templateObject5$D || (_templateObject5$D = _taggedTemplateLiteral(["Oiled, Slick"]))), $effect(_templateObject6$A || (_templateObject6$A = _taggedTemplateLiteral(["Lack of Body-Building"]))), $effect(_templateObject7$y || (_templateObject7$y = _taggedTemplateLiteral(["We're All Made of Starfish"]))), $effect(_templateObject8$s || (_templateObject8$s = _taggedTemplateLiteral(["Pomp & Circumsands"]))), $effect(_templateObject9$o || (_templateObject9$o = _taggedTemplateLiteral(["Resting Beach Face"]))), $effect(_templateObject0$l || (_templateObject0$l = _taggedTemplateLiteral(["Do I Know You From Somewhere?"]))), $effect(_templateObject1$k || (_templateObject1$k = _taggedTemplateLiteral(["You Learned Something Maybe!"])))];
 var head = {
   HOT: $effect(_templateObject10$j || (_templateObject10$j = _taggedTemplateLiteral(["Hot-Headed"]))),
   COLD: $effect(_templateObject11$i || (_templateObject11$i = _taggedTemplateLiteral(["Cold as Nice"]))),
@@ -10521,7 +10521,7 @@ var BeachComb = /*#__PURE__*/Object.freeze({
   tryHead: tryHead
 });
 
-var _templateObject$18;
+var _templateObject$19;
 /**
  * Determines whether we `have` the campsite
  *
@@ -10581,7 +10581,7 @@ function getGazeBuff() {
  */
 function blowSmoke(messages) {
   var times = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 1;
-  var smoke = $item(_templateObject$18 || (_templateObject$18 = _taggedTemplateLiteral(["campfire smoke"])));
+  var smoke = $item(_templateObject$19 || (_templateObject$19 = _taggedTemplateLiteral(["campfire smoke"])));
   require$$0.retrieveItem(smoke, times);
   for (var i = 0; i < times; i++) {
     withChoice(1394, "1&message=".concat(random(messages)), () => {
@@ -10602,8 +10602,8 @@ var CampAway = /*#__PURE__*/Object.freeze({
   have: have$M
 });
 
-var _templateObject$17, _templateObject2$U, _templateObject3$P;
-var familiar$2 = $familiar(_templateObject$17 || (_templateObject$17 = _taggedTemplateLiteral(["Pocket Professor"])));
+var _templateObject$18, _templateObject2$W, _templateObject3$Q;
+var familiar$2 = $familiar(_templateObject$18 || (_templateObject$18 = _taggedTemplateLiteral(["Pocket Professor"])));
 /**
  * @returns Whether you `have` the Pocket Professor
  */
@@ -10624,7 +10624,7 @@ function canThesis() {
  */
 function totalAvailableLectures() {
   var weight = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : totalFamiliarWeight(familiar$2);
-  var includeChip = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : require$$0.haveEquipped($item(_templateObject2$U || (_templateObject2$U = _taggedTemplateLiteral(["Pocket Professor memory chip"]))));
+  var includeChip = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : require$$0.haveEquipped($item(_templateObject2$W || (_templateObject2$W = _taggedTemplateLiteral(["Pocket Professor memory chip"]))));
   return (includeChip ? 2 : 0) + Math.floor(Math.sqrt(weight - 1));
 }
 /**
@@ -10641,7 +10641,7 @@ function lecturesDelivered() {
  */
 function currentlyAvailableLectures() {
   var weight = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : totalFamiliarWeight(familiar$2);
-  var includeChip = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : require$$0.haveEquipped($item(_templateObject3$P || (_templateObject3$P = _taggedTemplateLiteral(["Pocket Professor memory chip"]))));
+  var includeChip = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : require$$0.haveEquipped($item(_templateObject3$Q || (_templateObject3$Q = _taggedTemplateLiteral(["Pocket Professor memory chip"]))));
   return totalAvailableLectures(weight, includeChip) - lecturesDelivered();
 }
 
@@ -10717,8 +10717,8 @@ var Snapper = /*#__PURE__*/Object.freeze({
   trackPhylum: trackPhylum
 });
 
-var _templateObject$16, _templateObject2$T, _templateObject3$O;
-var passive = $skill(_templateObject$16 || (_templateObject$16 = _taggedTemplateLiteral(["Comprehensive Cartography"])));
+var _templateObject$17, _templateObject2$V, _templateObject3$P;
+var passive = $skill(_templateObject$17 || (_templateObject$17 = _taggedTemplateLiteral(["Comprehensive Cartography"])));
 /**
  * Determines whether you `have` the skill Comprehensive Cartography
  *
@@ -10740,7 +10740,7 @@ function tryMapMonster(location, monster) {
   if (!have$J() || !require$$0.canAdventure(location) || require$$0.currentRound() > 0) return "failed";
   if (!currentlyMapping()) {
     if (get$2("_monstersMapped") >= 3) return "failed";
-    require$$0.useSkill(1, $skill(_templateObject2$T || (_templateObject2$T = _taggedTemplateLiteral(["Map the Monsters"]))));
+    require$$0.useSkill(1, $skill(_templateObject2$V || (_templateObject2$V = _taggedTemplateLiteral(["Map the Monsters"]))));
     if (!currentlyMapping()) return "failed";
   }
   return withChoice(1435, "1&heyscriptswhatsupwinkwink=".concat(monster.id), () => {
@@ -10773,7 +10773,7 @@ function mapMonster(location, monster) {
  * @returns The number of monsters you can map today
  */
 function availableMaps() {
-  return have$J() ? $skill(_templateObject3$O || (_templateObject3$O = _taggedTemplateLiteral(["Map the Monsters"]))).dailylimit : 0;
+  return have$J() ? $skill(_templateObject3$P || (_templateObject3$P = _taggedTemplateLiteral(["Map the Monsters"]))).dailylimit : 0;
 }
 /**
  * @returns Whether or not `Map the Monsters` is currently active
@@ -10791,8 +10791,8 @@ var Cartography = /*#__PURE__*/Object.freeze({
   tryMapMonster: tryMapMonster
 });
 
-var _templateObject$15, _templateObject2$S, _templateObject3$N, _templateObject4$F, _templateObject5$B, _templateObject6$y, _templateObject7$w, _templateObject8$q, _templateObject9$n, _templateObject0$k, _templateObject1$j, _templateObject10$i, _templateObject11$h;
-var item$b = $item(_templateObject$15 || (_templateObject$15 = _taggedTemplateLiteral(["Guzzlr tablet"])));
+var _templateObject$16, _templateObject2$U, _templateObject3$O, _templateObject4$G, _templateObject5$C, _templateObject6$z, _templateObject7$x, _templateObject8$r, _templateObject9$n, _templateObject0$k, _templateObject1$j, _templateObject10$i, _templateObject11$h;
+var item$b = $item(_templateObject$16 || (_templateObject$16 = _taggedTemplateLiteral(["Guzzlr tablet"])));
 /**
  * Determines whether you `have` Guzzlr
  *
@@ -10975,7 +10975,7 @@ function getBooze() {
 /**
  * List of the platinum cocktails
  */
-var Cocktails = $items(_templateObject2$S || (_templateObject2$S = _taggedTemplateLiteral(["Buttery Boy, Steamboat, Ghiaccio Colada, Nog-on-the-Cob, Sourfinger"])));
+var Cocktails = $items(_templateObject2$U || (_templateObject2$U = _taggedTemplateLiteral(["Buttery Boy, Steamboat, Ghiaccio Colada, Nog-on-the-Cob, Sourfinger"])));
 /**
  * Determines whether you currently have a Platinum cocktail available
  *
@@ -10994,13 +10994,13 @@ function haveBooze() {
   switch (booze) {
     case null:
       return false;
-    case $item(_templateObject3$N || (_templateObject3$N = _taggedTemplateLiteral(["Guzzlr cocktail set"]))):
+    case $item(_templateObject3$O || (_templateObject3$O = _taggedTemplateLiteral(["Guzzlr cocktail set"]))):
       return havePlatinumBooze();
     default:
       return require$$0.itemAmount(booze) > 0;
   }
 }
-var ingredientToPlatinumCocktail = new Map([[$item(_templateObject4$F || (_templateObject4$F = _taggedTemplateLiteral(["miniature boiler"]))), $item(_templateObject5$B || (_templateObject5$B = _taggedTemplateLiteral(["Steamboat"])))], [$item(_templateObject6$y || (_templateObject6$y = _taggedTemplateLiteral(["cold wad"]))), $item(_templateObject7$w || (_templateObject7$w = _taggedTemplateLiteral(["Ghiaccio Colada"])))], [$item(_templateObject8$q || (_templateObject8$q = _taggedTemplateLiteral(["robin's egg"]))), $item(_templateObject9$n || (_templateObject9$n = _taggedTemplateLiteral(["Nog-on-the-Cob"])))], [$item(_templateObject0$k || (_templateObject0$k = _taggedTemplateLiteral(["mangled finger"]))), $item(_templateObject1$j || (_templateObject1$j = _taggedTemplateLiteral(["Sourfinger"])))], [$item(_templateObject10$i || (_templateObject10$i = _taggedTemplateLiteral(["Dish of Clarified Butter"]))), $item(_templateObject11$h || (_templateObject11$h = _taggedTemplateLiteral(["Buttery Boy"])))]]);
+var ingredientToPlatinumCocktail = new Map([[$item(_templateObject4$G || (_templateObject4$G = _taggedTemplateLiteral(["miniature boiler"]))), $item(_templateObject5$C || (_templateObject5$C = _taggedTemplateLiteral(["Steamboat"])))], [$item(_templateObject6$z || (_templateObject6$z = _taggedTemplateLiteral(["cold wad"]))), $item(_templateObject7$x || (_templateObject7$x = _taggedTemplateLiteral(["Ghiaccio Colada"])))], [$item(_templateObject8$r || (_templateObject8$r = _taggedTemplateLiteral(["robin's egg"]))), $item(_templateObject9$n || (_templateObject9$n = _taggedTemplateLiteral(["Nog-on-the-Cob"])))], [$item(_templateObject0$k || (_templateObject0$k = _taggedTemplateLiteral(["mangled finger"]))), $item(_templateObject1$j || (_templateObject1$j = _taggedTemplateLiteral(["Sourfinger"])))], [$item(_templateObject10$i || (_templateObject10$i = _taggedTemplateLiteral(["Dish of Clarified Butter"]))), $item(_templateObject11$h || (_templateObject11$h = _taggedTemplateLiteral(["Buttery Boy"])))]]);
 var platinumCocktailToIngredient = invertMap(ingredientToPlatinumCocktail);
 /**
  * Determines the cheapest Platinum cocktail to obtain or produce
@@ -11086,8 +11086,8 @@ var Guzzlr = /*#__PURE__*/Object.freeze({
   turnsLeftOnQuest: turnsLeftOnQuest
 });
 
-var _templateObject$14, _templateObject2$R, _templateObject3$M, _templateObject4$E, _templateObject5$A, _templateObject6$x, _templateObject7$v;
-var item$a = $item(_templateObject$14 || (_templateObject$14 = _taggedTemplateLiteral(["unwrapped knock-off retro superhero cape"])));
+var _templateObject$15, _templateObject2$T, _templateObject3$N, _templateObject4$F, _templateObject5$B, _templateObject6$y, _templateObject7$w;
+var item$a = $item(_templateObject$15 || (_templateObject$15 = _taggedTemplateLiteral(["unwrapped knock-off retro superhero cape"])));
 /**
  * Determines whether you have() the Retro Cape.
  *
@@ -11163,7 +11163,7 @@ function getModifier() {
   var mode = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : currentMode();
   return _objectSpread2(_objectSpread2({}, Heroes[hero]), modeMap.get([hero, mode]) ?? {});
 }
-var skills$3 = new Map([[$skill(_templateObject2$R || (_templateObject2$R = _taggedTemplateLiteral(["Smooch of the Daywalker"]))), ["vampire", "kiss"]], [$skill(_templateObject3$M || (_templateObject3$M = _taggedTemplateLiteral(["Slay the Dead"]))), ["vampire", "kill"]], [$skill(_templateObject4$E || (_templateObject4$E = _taggedTemplateLiteral(["Unleash the Devil's Kiss"]))), ["heck", "kiss"]], [$skill(_templateObject5$A || (_templateObject5$A = _taggedTemplateLiteral(["Deploy Robo-Handcuffs"]))), ["robot", "hold"]], [$skill(_templateObject6$x || (_templateObject6$x = _taggedTemplateLiteral(["Blow a Robo-Kiss"]))), ["robot", "kiss"]], [$skill(_templateObject7$v || (_templateObject7$v = _taggedTemplateLiteral(["Precision Shot"]))), ["robot", "kill"]]]);
+var skills$3 = new Map([[$skill(_templateObject2$T || (_templateObject2$T = _taggedTemplateLiteral(["Smooch of the Daywalker"]))), ["vampire", "kiss"]], [$skill(_templateObject3$N || (_templateObject3$N = _taggedTemplateLiteral(["Slay the Dead"]))), ["vampire", "kill"]], [$skill(_templateObject4$F || (_templateObject4$F = _taggedTemplateLiteral(["Unleash the Devil's Kiss"]))), ["heck", "kiss"]], [$skill(_templateObject5$B || (_templateObject5$B = _taggedTemplateLiteral(["Deploy Robo-Handcuffs"]))), ["robot", "hold"]], [$skill(_templateObject6$y || (_templateObject6$y = _taggedTemplateLiteral(["Blow a Robo-Kiss"]))), ["robot", "kiss"]], [$skill(_templateObject7$w || (_templateObject7$w = _taggedTemplateLiteral(["Precision Shot"]))), ["robot", "kill"]]]);
 /**
  * Tunes the Retro Cape to allow it to grant a particular skill.
  *
@@ -11236,8 +11236,8 @@ var CrystalBall = /*#__PURE__*/Object.freeze({
   ponder: ponder
 });
 
-var _templateObject$13, _templateObject2$Q;
-var helmet$1 = $item(_templateObject$13 || (_templateObject$13 = _taggedTemplateLiteral(["Daylight Shavings Helmet"])));
+var _templateObject$14, _templateObject2$S;
+var helmet$1 = $item(_templateObject$14 || (_templateObject$14 = _taggedTemplateLiteral(["Daylight Shavings Helmet"])));
 /**
  * Returns whether the player owns an unpackaged Daylight Shavings Helmet, and it's available in either the inventory or other zones as determined by autoSatisfy settings.
  *
@@ -11246,7 +11246,7 @@ var helmet$1 = $item(_templateObject$13 || (_templateObject$13 = _taggedTemplate
 function have$F() {
   return have$1g(helmet$1);
 }
-var buffs = $effects(_templateObject2$Q || (_templateObject2$Q = _taggedTemplateLiteral(["Spectacle Moustache, Toiletbrush Moustache, Barbell Moustache, Grizzly Beard, Surrealist's Moustache, Musician's Musician's Moustache, Gull-Wing Moustache, Space Warlord's Beard, Pointy Wizard Beard, Cowboy Stache, Friendly Chops"])));
+var buffs = $effects(_templateObject2$S || (_templateObject2$S = _taggedTemplateLiteral(["Spectacle Moustache, Toiletbrush Moustache, Barbell Moustache, Grizzly Beard, Surrealist's Moustache, Musician's Musician's Moustache, Gull-Wing Moustache, Space Warlord's Beard, Pointy Wizard Beard, Cowboy Stache, Friendly Chops"])));
 /**
  * Tells you whether you currently have a beardbuff active. Warning: because of spaghetti, this does not determine buff eligibility.
  *
@@ -11318,8 +11318,8 @@ var DaylightShavings = /*#__PURE__*/Object.freeze({
   nextBuff: nextBuff
 });
 
-var _templateObject$12, _templateObject2$P, _templateObject3$L, _templateObject4$D;
-var cook = $familiar(_templateObject$12 || (_templateObject$12 = _taggedTemplateLiteral(["Shorter-Order Cook"])));
+var _templateObject$13, _templateObject2$R, _templateObject3$M, _templateObject4$E;
+var cook = $familiar(_templateObject$13 || (_templateObject$13 = _taggedTemplateLiteral(["Shorter-Order Cook"])));
 /**
  * @returns Whether you have the Shorter-Order Cook
  */
@@ -11334,8 +11334,8 @@ function have$E() {
  * @returns How much experience you'd get taking this familiar out of the terrarium.
  */
 function pendingExperience(familiar) {
-  var bluePlate = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : require$$0.familiarEquippedEquipment(cook) === $item(_templateObject2$P || (_templateObject2$P = _taggedTemplateLiteral(["blue plate"])));
-  if (!have$E() || !require$$0.canEquip(cook) || !have$1g(familiar) || !require$$0.canEquip(familiar) || $familiars(_templateObject3$L || (_templateObject3$L = _taggedTemplateLiteral(["Stocking Mimic, Inflatable Dodecapede"]))).includes(familiar) || get$2("shortOrderCookFamiliars").split(";").includes(familiar.id.toString())) {
+  var bluePlate = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : require$$0.familiarEquippedEquipment(cook) === $item(_templateObject2$R || (_templateObject2$R = _taggedTemplateLiteral(["blue plate"])));
+  if (!have$E() || !require$$0.canEquip(cook) || !have$1g(familiar) || !require$$0.canEquip(familiar) || $familiars(_templateObject3$M || (_templateObject3$M = _taggedTemplateLiteral(["Stocking Mimic, Inflatable Dodecapede"]))).includes(familiar) || get$2("shortOrderCookFamiliars").split(";").includes(familiar.id.toString())) {
     return 0;
   }
   return bluePlate ? 100 : 81;
@@ -11346,7 +11346,7 @@ function pendingExperience(familiar) {
 function fightsUntilDrop() {
   return clamp(11 - get$2("_shortOrderCookCharge"), 1, 11);
 }
-var drops = $items(_templateObject4$D || (_templateObject4$D = _taggedTemplateLiteral(["short stack of pancakes, short stick of butter, short glass of water, short white, short beer"])));
+var drops = $items(_templateObject4$E || (_templateObject4$E = _taggedTemplateLiteral(["short stack of pancakes, short stick of butter, short glass of water, short white, short beer"])));
 /**
  * Predict the next potion in the cook's drop rotation.
  *
@@ -11366,7 +11366,7 @@ var ShorterOrderCook = /*#__PURE__*/Object.freeze({
   pendingExperience: pendingExperience
 });
 
-var _templateObject$11, _templateObject2$O, _templateObject3$K, _templateObject4$C, _templateObject5$z, _templateObject6$w, _templateObject7$u, _templateObject8$p, _templateObject9$m;
+var _templateObject$12, _templateObject2$Q, _templateObject3$L, _templateObject4$D, _templateObject5$A, _templateObject6$x, _templateObject7$v, _templateObject8$q, _templateObject9$m;
 var item$9 = require$$0.Item.get("autumn-aton");
 /**
  * Is the autumn-aton currently in your inventory, available to deploy?
@@ -11496,39 +11496,39 @@ var UNIQUES = {
   outdoor: {
     low: {
       index: 4,
-      item: $item(_templateObject$11 || (_templateObject$11 = _taggedTemplateLiteral(["autumn leaf"])))
+      item: $item(_templateObject$12 || (_templateObject$12 = _taggedTemplateLiteral(["autumn leaf"])))
     },
     mid: {
       index: 2,
-      item: $item(_templateObject2$O || (_templateObject2$O = _taggedTemplateLiteral(["autumn debris shield"])))
+      item: $item(_templateObject2$Q || (_templateObject2$Q = _taggedTemplateLiteral(["autumn debris shield"])))
     },
     high: {
       index: 6,
-      item: $item(_templateObject3$K || (_templateObject3$K = _taggedTemplateLiteral(["autumn leaf pendant"])))
+      item: $item(_templateObject3$L || (_templateObject3$L = _taggedTemplateLiteral(["autumn leaf pendant"])))
     }
   },
   indoor: {
     low: {
       index: 0,
-      item: $item(_templateObject4$C || (_templateObject4$C = _taggedTemplateLiteral(["AutumnFest ale"])))
+      item: $item(_templateObject4$D || (_templateObject4$D = _taggedTemplateLiteral(["AutumnFest ale"])))
     },
     mid: {
       index: 3,
-      item: $item(_templateObject5$z || (_templateObject5$z = _taggedTemplateLiteral(["autumn-spice donut"])))
+      item: $item(_templateObject5$A || (_templateObject5$A = _taggedTemplateLiteral(["autumn-spice donut"])))
     },
     high: {
       index: 7,
-      item: $item(_templateObject6$w || (_templateObject6$w = _taggedTemplateLiteral(["autumn breeze"])))
+      item: $item(_templateObject6$x || (_templateObject6$x = _taggedTemplateLiteral(["autumn breeze"])))
     }
   },
   underground: {
     low: {
       index: 1,
-      item: $item(_templateObject7$u || (_templateObject7$u = _taggedTemplateLiteral(["autumn sweater-weather sweater"])))
+      item: $item(_templateObject7$v || (_templateObject7$v = _taggedTemplateLiteral(["autumn sweater-weather sweater"])))
     },
     mid: {
       index: 5,
-      item: $item(_templateObject8$p || (_templateObject8$p = _taggedTemplateLiteral(["autumn dollar"])))
+      item: $item(_templateObject8$q || (_templateObject8$q = _taggedTemplateLiteral(["autumn dollar"])))
     },
     high: {
       index: 8,
@@ -11576,8 +11576,8 @@ var AutumnAton = /*#__PURE__*/Object.freeze({
   zoneItems: zoneItems
 });
 
-var _templateObject$10;
-var locket = $item(_templateObject$10 || (_templateObject$10 = _taggedTemplateLiteral(["combat lover's locket"])));
+var _templateObject$11;
+var locket = $item(_templateObject$11 || (_templateObject$11 = _taggedTemplateLiteral(["combat lover's locket"])));
 /**
  * @returns Whether you `have` the Combat Lover's Locket
  */
@@ -11685,18 +11685,18 @@ var CombatLoversLocket = /*#__PURE__*/Object.freeze({
   unlockedLocketMonsters: unlockedLocketMonsters
 });
 
-var _templateObject$$, _templateObject2$N, _templateObject3$J, _templateObject4$B, _templateObject5$y, _templateObject6$v, _templateObject7$t, _templateObject8$o, _templateObject9$l;
+var _templateObject$10, _templateObject2$P, _templateObject3$K, _templateObject4$C, _templateObject5$z, _templateObject6$w, _templateObject7$u, _templateObject8$p, _templateObject9$l;
 /** designer sweatpants */
-var item$8 = $item(_templateObject$$ || (_templateObject$$ = _taggedTemplateLiteral(["designer sweatpants"])));
+var item$8 = $item(_templateObject$10 || (_templateObject$10 = _taggedTemplateLiteral(["designer sweatpants"])));
 /** designer sweatpants sweat skills */
 var skills$2 = {
-  SweatFlick: $skill(_templateObject2$N || (_templateObject2$N = _taggedTemplateLiteral(["Sweat Flick"]))),
-  SweatSpray: $skill(_templateObject3$J || (_templateObject3$J = _taggedTemplateLiteral(["Sweat Spray"]))),
-  SweatFlood: $skill(_templateObject4$B || (_templateObject4$B = _taggedTemplateLiteral(["Sweat Flood"]))),
-  SipSomeSweat: $skill(_templateObject5$y || (_templateObject5$y = _taggedTemplateLiteral(["Sip Some Sweat"]))),
-  SweatSip: $skill(_templateObject6$v || (_templateObject6$v = _taggedTemplateLiteral(["Sweat Sip"]))),
-  DrenchYourselfInSweat: $skill(_templateObject7$t || (_templateObject7$t = _taggedTemplateLiteral(["Drench Yourself in Sweat"]))),
-  SweatOutSomeBooze: $skill(_templateObject8$o || (_templateObject8$o = _taggedTemplateLiteral(["Sweat Out Some Booze"]))),
+  SweatFlick: $skill(_templateObject2$P || (_templateObject2$P = _taggedTemplateLiteral(["Sweat Flick"]))),
+  SweatSpray: $skill(_templateObject3$K || (_templateObject3$K = _taggedTemplateLiteral(["Sweat Spray"]))),
+  SweatFlood: $skill(_templateObject4$C || (_templateObject4$C = _taggedTemplateLiteral(["Sweat Flood"]))),
+  SipSomeSweat: $skill(_templateObject5$z || (_templateObject5$z = _taggedTemplateLiteral(["Sip Some Sweat"]))),
+  SweatSip: $skill(_templateObject6$w || (_templateObject6$w = _taggedTemplateLiteral(["Sweat Sip"]))),
+  DrenchYourselfInSweat: $skill(_templateObject7$u || (_templateObject7$u = _taggedTemplateLiteral(["Drench Yourself in Sweat"]))),
+  SweatOutSomeBooze: $skill(_templateObject8$p || (_templateObject8$p = _taggedTemplateLiteral(["Sweat Out Some Booze"]))),
   MakeSweatAde: $skill(_templateObject9$l || (_templateObject9$l = _taggedTemplateLiteral(["Make Sweat-Ade"])))
 };
 /** Map of skill to sweat cost */
@@ -11783,8 +11783,8 @@ var DesignerSweatpants = /*#__PURE__*/Object.freeze({
   useSkill: useSkill
 });
 
-var _templateObject$_, _templateObject2$M;
-var goose = $familiar(_templateObject$_ || (_templateObject$_ = _taggedTemplateLiteral(["Grey Goose"])));
+var _templateObject$$, _templateObject2$O;
+var goose = $familiar(_templateObject$$ || (_templateObject$$ = _taggedTemplateLiteral(["Grey Goose"])));
 /**
  * Determines whether you `have` the Grey Goose
  *
@@ -11858,7 +11858,7 @@ function fightsUntil(target) {
   var bonusExperience = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : get$1("Familiar Experience");
   var diff = Math.pow(target, 2) - currentExperience();
   if (diff <= 0) return 0;
-  return Math.ceil(diff / (1 + bonusExperience + (have$1g($skill(_templateObject2$M || (_templateObject2$M = _taggedTemplateLiteral(["Testudinal Teachings"])))) ? 1 / 6 : 0)));
+  return Math.ceil(diff / (1 + bonusExperience + (have$1g($skill(_templateObject2$O || (_templateObject2$O = _taggedTemplateLiteral(["Testudinal Teachings"])))) ? 1 / 6 : 0)));
 }
 /**
  * Determines how many matter-duplicating drones are currently hovering around you
@@ -11960,8 +11960,8 @@ var JuneCleaver = /*#__PURE__*/Object.freeze({
   skipsRemaining: skipsRemaining
 });
 
-var _templateObject$Z;
-var item$7 = $item(_templateObject$Z || (_templateObject$Z = _taggedTemplateLiteral(["model train set"])));
+var _templateObject$_;
+var item$7 = $item(_templateObject$_ || (_templateObject$_ = _taggedTemplateLiteral(["model train set"])));
 /**
  * Determines whether the Model Train Set is your current workshed
  *
@@ -12156,13 +12156,13 @@ var TrainSet = /*#__PURE__*/Object.freeze({
   setConfiguration: setConfiguration
 });
 
-var _templateObject$Y;
+var _templateObject$Z;
 /**
  * Do you own a still-suit?
  * @returns Whether you have the tiny stillsuit
  */
 function have$x() {
-  return have$1g($item(_templateObject$Y || (_templateObject$Y = _taggedTemplateLiteral(["tiny stillsuit"]))));
+  return have$1g($item(_templateObject$Z || (_templateObject$Z = _taggedTemplateLiteral(["tiny stillsuit"]))));
 }
 /**
  * @returns the expected adventures from drinking stillsuit distillate
@@ -12286,14 +12286,14 @@ var Stillsuit = /*#__PURE__*/Object.freeze({
   nextDistillateModifiers: nextDistillateModifiers
 });
 
-var _templateObject$X, _templateObject2$L;
+var _templateObject$Y, _templateObject2$N;
 /**
  * @returns Whether you `have` the august scepter
  */
 function have$w() {
-  return have$1g($item(_templateObject$X || (_templateObject$X = _taggedTemplateLiteral(["august scepter"]))));
+  return have$1g($item(_templateObject$Y || (_templateObject$Y = _taggedTemplateLiteral(["august scepter"]))));
 }
-var SKILLS = Object.freeze($skills(_templateObject2$L || (_templateObject2$L = _taggedTemplateLiteral(["Aug. 1st: Mountain Climbing Day!, Aug. 2nd: Find an Eleven-Leaf Clover Day, Aug. 3rd: Watermelon Day!, Aug. 4th: Water Balloon Day!, Aug. 5th: Oyster Day!, Aug. 6th: Fresh Breath Day!, Aug. 7th: Lighthouse Day!, Aug. 8th: Cat Day!, Aug. 9th: Hand Holding Day!, Aug. 10th: World Lion Day!, Aug. 11th: Presidential Joke Day!, Aug. 12th: Elephant Day!, Aug. 13th: Left/Off Hander's Day!, Aug. 14th: Financial Awareness  Day!, Aug. 15th: Relaxation Day!, Aug. 16th: Roller Coaster Day!, Aug. 17th: Thriftshop Day!, Aug. 18th: Serendipity Day!, Aug. 19th: Honey Bee Awareness Day!, Aug. 20th: Mosquito Day!, Aug. 21st: Spumoni Day!, Aug. 22nd: Tooth Fairy Day!, Aug. 23rd: Ride the Wind Day!, Aug. 24th: Waffle Day!, Aug. 25th: Banana Split Day!, Aug. 26th: Toilet Paper Day!, Aug. 27th: Just Because Day!, Aug. 28th: Race Your Mouse Day!, Aug. 29th: More Herbs, Less Salt  Day!, Aug. 30th: Beach Day!, Aug. 31st: Cabernet Sauvignon  Day!"], ["Aug. 1st: Mountain Climbing Day!, Aug. 2nd: Find an Eleven-Leaf Clover Day, Aug. 3rd: Watermelon Day!, Aug. 4th: Water Balloon Day!, Aug. 5th: Oyster Day!, Aug. 6th: Fresh Breath Day!, Aug. 7th: Lighthouse Day!, Aug. 8th: Cat Day!, Aug. 9th: Hand Holding Day!, Aug. 10th: World Lion Day!, Aug. 11th: Presidential Joke Day!, Aug. 12th: Elephant Day!, Aug. 13th: Left/Off Hander's Day!, Aug. 14th: Financial Awareness  Day!, Aug. 15th: Relaxation Day!, Aug. 16th: Roller Coaster Day!, Aug. 17th: Thriftshop Day!, Aug. 18th: Serendipity Day!, Aug. 19th: Honey Bee Awareness Day!, Aug. 20th: Mosquito Day!, Aug. 21st: Spumoni Day!, Aug. 22nd: Tooth Fairy Day!, Aug. 23rd: Ride the Wind Day!, Aug. 24th: Waffle Day!, Aug. 25th: Banana Split Day!, Aug. 26th: Toilet Paper Day!, Aug. 27th: Just Because Day!, Aug. 28th: Race Your Mouse Day!, Aug. 29th: More Herbs\\, Less Salt  Day!, Aug. 30th: Beach Day!, Aug. 31st: Cabernet Sauvignon  Day!"]))));
+var SKILLS = Object.freeze($skills(_templateObject2$N || (_templateObject2$N = _taggedTemplateLiteral(["Aug. 1st: Mountain Climbing Day!, Aug. 2nd: Find an Eleven-Leaf Clover Day, Aug. 3rd: Watermelon Day!, Aug. 4th: Water Balloon Day!, Aug. 5th: Oyster Day!, Aug. 6th: Fresh Breath Day!, Aug. 7th: Lighthouse Day!, Aug. 8th: Cat Day!, Aug. 9th: Hand Holding Day!, Aug. 10th: World Lion Day!, Aug. 11th: Presidential Joke Day!, Aug. 12th: Elephant Day!, Aug. 13th: Left/Off Hander's Day!, Aug. 14th: Financial Awareness  Day!, Aug. 15th: Relaxation Day!, Aug. 16th: Roller Coaster Day!, Aug. 17th: Thriftshop Day!, Aug. 18th: Serendipity Day!, Aug. 19th: Honey Bee Awareness Day!, Aug. 20th: Mosquito Day!, Aug. 21st: Spumoni Day!, Aug. 22nd: Tooth Fairy Day!, Aug. 23rd: Ride the Wind Day!, Aug. 24th: Waffle Day!, Aug. 25th: Banana Split Day!, Aug. 26th: Toilet Paper Day!, Aug. 27th: Just Because Day!, Aug. 28th: Race Your Mouse Day!, Aug. 29th: More Herbs, Less Salt  Day!, Aug. 30th: Beach Day!, Aug. 31st: Cabernet Sauvignon  Day!"], ["Aug. 1st: Mountain Climbing Day!, Aug. 2nd: Find an Eleven-Leaf Clover Day, Aug. 3rd: Watermelon Day!, Aug. 4th: Water Balloon Day!, Aug. 5th: Oyster Day!, Aug. 6th: Fresh Breath Day!, Aug. 7th: Lighthouse Day!, Aug. 8th: Cat Day!, Aug. 9th: Hand Holding Day!, Aug. 10th: World Lion Day!, Aug. 11th: Presidential Joke Day!, Aug. 12th: Elephant Day!, Aug. 13th: Left/Off Hander's Day!, Aug. 14th: Financial Awareness  Day!, Aug. 15th: Relaxation Day!, Aug. 16th: Roller Coaster Day!, Aug. 17th: Thriftshop Day!, Aug. 18th: Serendipity Day!, Aug. 19th: Honey Bee Awareness Day!, Aug. 20th: Mosquito Day!, Aug. 21st: Spumoni Day!, Aug. 22nd: Tooth Fairy Day!, Aug. 23rd: Ride the Wind Day!, Aug. 24th: Waffle Day!, Aug. 25th: Banana Split Day!, Aug. 26th: Toilet Paper Day!, Aug. 27th: Just Because Day!, Aug. 28th: Race Your Mouse Day!, Aug. 29th: More Herbs\\, Less Salt  Day!, Aug. 30th: Beach Day!, Aug. 31st: Cabernet Sauvignon  Day!"]))));
 /**
  * @returns Today's august scepter skill
  */
@@ -12331,9 +12331,9 @@ var AugustScepter = /*#__PURE__*/Object.freeze({
   todaysSkill: todaysSkill
 });
 
-var _templateObject$W, _templateObject2$K, _templateObject3$I, _templateObject4$A, _templateObject5$x, _templateObject6$u, _templateObject7$s, _templateObject8$n, _templateObject9$k, _templateObject0$j, _templateObject1$i, _templateObject10$h, _templateObject11$g, _templateObject12$g, _templateObject13$e, _templateObject14$e, _templateObject15$d, _templateObject16$d;
-var item$6 = $item(_templateObject$W || (_templateObject$W = _taggedTemplateLiteral(["A Guide to Burning Leaves"])));
-var burnFor = new Map([[$monster(_templateObject2$K || (_templateObject2$K = _taggedTemplateLiteral(["flaming leaflet"]))), 11], [$item(_templateObject3$I || (_templateObject3$I = _taggedTemplateLiteral(["autumnic bomb"]))), 37], [$item(_templateObject4$A || (_templateObject4$A = _taggedTemplateLiteral(["impromptu torch"]))), 42], [$item(_templateObject5$x || (_templateObject5$x = _taggedTemplateLiteral(["flaming fig leaf"]))), 43], [$item(_templateObject6$u || (_templateObject6$u = _taggedTemplateLiteral(["smoldering drape"]))), 44], [$item(_templateObject7$s || (_templateObject7$s = _taggedTemplateLiteral(["distilled resin"]))), 50], [$item(_templateObject8$n || (_templateObject8$n = _taggedTemplateLiteral(["autumnal aegis"]))), 66], [$item(_templateObject9$k || (_templateObject9$k = _taggedTemplateLiteral(["lit leaf lasso"]))), 69], [$item(_templateObject0$j || (_templateObject0$j = _taggedTemplateLiteral(["forest canopy bed"]))), 74], [$item(_templateObject1$i || (_templateObject1$i = _taggedTemplateLiteral(["autumnic balm"]))), 99], [$monster(_templateObject10$h || (_templateObject10$h = _taggedTemplateLiteral(["flaming monstera"]))), 111], [$item(_templateObject11$g || (_templateObject11$g = _taggedTemplateLiteral(["day shortener"]))), 222], [$monster(_templateObject12$g || (_templateObject12$g = _taggedTemplateLiteral(["leaviathan"]))), 666], [$item(_templateObject13$e || (_templateObject13$e = _taggedTemplateLiteral(["coping juice"]))), 1111], [$item(_templateObject14$e || (_templateObject14$e = _taggedTemplateLiteral(["smoldering leafcutter ant egg"]))), 6666], [$item(_templateObject15$d || (_templateObject15$d = _taggedTemplateLiteral(["super-heated leaf"]))), 11111]]);
+var _templateObject$X, _templateObject2$M, _templateObject3$J, _templateObject4$B, _templateObject5$y, _templateObject6$v, _templateObject7$t, _templateObject8$o, _templateObject9$k, _templateObject0$j, _templateObject1$i, _templateObject10$h, _templateObject11$g, _templateObject12$g, _templateObject13$e, _templateObject14$e, _templateObject15$d, _templateObject16$d;
+var item$6 = $item(_templateObject$X || (_templateObject$X = _taggedTemplateLiteral(["A Guide to Burning Leaves"])));
+var burnFor = new Map([[$monster(_templateObject2$M || (_templateObject2$M = _taggedTemplateLiteral(["flaming leaflet"]))), 11], [$item(_templateObject3$J || (_templateObject3$J = _taggedTemplateLiteral(["autumnic bomb"]))), 37], [$item(_templateObject4$B || (_templateObject4$B = _taggedTemplateLiteral(["impromptu torch"]))), 42], [$item(_templateObject5$y || (_templateObject5$y = _taggedTemplateLiteral(["flaming fig leaf"]))), 43], [$item(_templateObject6$v || (_templateObject6$v = _taggedTemplateLiteral(["smoldering drape"]))), 44], [$item(_templateObject7$t || (_templateObject7$t = _taggedTemplateLiteral(["distilled resin"]))), 50], [$item(_templateObject8$o || (_templateObject8$o = _taggedTemplateLiteral(["autumnal aegis"]))), 66], [$item(_templateObject9$k || (_templateObject9$k = _taggedTemplateLiteral(["lit leaf lasso"]))), 69], [$item(_templateObject0$j || (_templateObject0$j = _taggedTemplateLiteral(["forest canopy bed"]))), 74], [$item(_templateObject1$i || (_templateObject1$i = _taggedTemplateLiteral(["autumnic balm"]))), 99], [$monster(_templateObject10$h || (_templateObject10$h = _taggedTemplateLiteral(["flaming monstera"]))), 111], [$item(_templateObject11$g || (_templateObject11$g = _taggedTemplateLiteral(["day shortener"]))), 222], [$monster(_templateObject12$g || (_templateObject12$g = _taggedTemplateLiteral(["leaviathan"]))), 666], [$item(_templateObject13$e || (_templateObject13$e = _taggedTemplateLiteral(["coping juice"]))), 1111], [$item(_templateObject14$e || (_templateObject14$e = _taggedTemplateLiteral(["smoldering leafcutter ant egg"]))), 6666], [$item(_templateObject15$d || (_templateObject15$d = _taggedTemplateLiteral(["super-heated leaf"]))), 11111]]);
 /**
  * @returns Whether or not we currently `have` the GuidetoBurningLeaves
  */
@@ -12396,8 +12396,8 @@ var BurningLeaves = /*#__PURE__*/Object.freeze({
   numberOfLeaves: numberOfLeaves
 });
 
-var _templateObject$V, _templateObject2$J, _templateObject3$H, _templateObject4$z, _templateObject5$w, _templateObject6$t, _templateObject7$r;
-var cincho = $item(_templateObject$V || (_templateObject$V = _taggedTemplateLiteral(["Cincho de Mayo"])));
+var _templateObject$W, _templateObject2$L, _templateObject3$I, _templateObject4$A, _templateObject5$x, _templateObject6$u, _templateObject7$s;
+var cincho = $item(_templateObject$W || (_templateObject$W = _taggedTemplateLiteral(["Cincho de Mayo"])));
 /**
  * @returns Whether you `have` the Cincho de Mayo
  */
@@ -12426,12 +12426,12 @@ function totalAvailableCinch() {
   return have$u() ? currentCinch() + sum(new Array(remainingRests).fill(null).map((_, i) => i + get$2("_cinchoRests")), restNumber => cinchRestoredBy(restNumber)) : 0;
 }
 var skills$1 = {
-  SaltAndLime: $skill(_templateObject2$J || (_templateObject2$J = _taggedTemplateLiteral(["Cincho: Dispense Salt and Lime"]))),
-  PartySoundtrack: $skill(_templateObject3$H || (_templateObject3$H = _taggedTemplateLiteral(["Cincho: Party Soundtrack"]))),
-  FiestaExit: $skill(_templateObject4$z || (_templateObject4$z = _taggedTemplateLiteral(["Cincho: Fiesta Exit"]))),
-  ProjectilePiñata: $skill(_templateObject5$w || (_templateObject5$w = _taggedTemplateLiteral(["Cincho: Projectile Pi\xF1ata"]))),
-  PartyFoul: $skill(_templateObject6$t || (_templateObject6$t = _taggedTemplateLiteral(["Cincho: Party Foul"]))),
-  ConfettiExtrava: $skill(_templateObject7$r || (_templateObject7$r = _taggedTemplateLiteral(["Cincho: Confetti Extravaganza"])))
+  SaltAndLime: $skill(_templateObject2$L || (_templateObject2$L = _taggedTemplateLiteral(["Cincho: Dispense Salt and Lime"]))),
+  PartySoundtrack: $skill(_templateObject3$I || (_templateObject3$I = _taggedTemplateLiteral(["Cincho: Party Soundtrack"]))),
+  FiestaExit: $skill(_templateObject4$A || (_templateObject4$A = _taggedTemplateLiteral(["Cincho: Fiesta Exit"]))),
+  ProjectilePiñata: $skill(_templateObject5$x || (_templateObject5$x = _taggedTemplateLiteral(["Cincho: Projectile Pi\xF1ata"]))),
+  PartyFoul: $skill(_templateObject6$u || (_templateObject6$u = _taggedTemplateLiteral(["Cincho: Party Foul"]))),
+  ConfettiExtrava: $skill(_templateObject7$s || (_templateObject7$s = _taggedTemplateLiteral(["Cincho: Confetti Extravaganza"])))
 };
 
 var CinchoDeMayo = /*#__PURE__*/Object.freeze({
@@ -12443,8 +12443,8 @@ var CinchoDeMayo = /*#__PURE__*/Object.freeze({
   totalAvailableCinch: totalAvailableCinch
 });
 
-var _templateObject$U, _templateObject2$I, _templateObject3$G, _templateObject4$y, _templateObject5$v, _templateObject6$s, _templateObject7$q, _templateObject8$m, _templateObject9$j, _templateObject0$i, _templateObject1$h, _templateObject10$g, _templateObject11$f, _templateObject12$f;
-var item$5 = $item(_templateObject$U || (_templateObject$U = _taggedTemplateLiteral(["closed-circuit pay phone"])));
+var _templateObject$V, _templateObject2$K, _templateObject3$H, _templateObject4$z, _templateObject5$w, _templateObject6$t, _templateObject7$r, _templateObject8$n, _templateObject9$j, _templateObject0$i, _templateObject1$h, _templateObject10$g, _templateObject11$f, _templateObject12$f;
+var item$5 = $item(_templateObject$V || (_templateObject$V = _taggedTemplateLiteral(["closed-circuit pay phone"])));
 /**
  * @returns Whether we currently have the closed-circuit pay phone
  */
@@ -12467,13 +12467,13 @@ function rufusTarget() {
   }
 }
 var INGRESS_RIFTS = {
-  desertbeach: $location(_templateObject2$I || (_templateObject2$I = _taggedTemplateLiteral(["Shadow Rift (Desert Beach)"]))),
-  forestvillage: $location(_templateObject3$G || (_templateObject3$G = _taggedTemplateLiteral(["Shadow Rift (Forest Village)"]))),
-  mclargehuge: $location(_templateObject4$y || (_templateObject4$y = _taggedTemplateLiteral(["Shadow Rift (Mt. McLargeHuge)"]))),
-  beanstalk: $location(_templateObject5$v || (_templateObject5$v = _taggedTemplateLiteral(["Shadow Rift (Somewhere Over the Beanstalk)"]))),
-  manor3: $location(_templateObject6$s || (_templateObject6$s = _taggedTemplateLiteral(["Shadow Rift (Spookyraven Manor Third Floor)"]))),
-  "8bit": $location(_templateObject7$q || (_templateObject7$q = _taggedTemplateLiteral(["Shadow Rift (The 8-Bit Realm)"]))),
-  pyramid: $location(_templateObject8$m || (_templateObject8$m = _taggedTemplateLiteral(["Shadow Rift (The Ancient Buried Pyramid)"]))),
+  desertbeach: $location(_templateObject2$K || (_templateObject2$K = _taggedTemplateLiteral(["Shadow Rift (Desert Beach)"]))),
+  forestvillage: $location(_templateObject3$H || (_templateObject3$H = _taggedTemplateLiteral(["Shadow Rift (Forest Village)"]))),
+  mclargehuge: $location(_templateObject4$z || (_templateObject4$z = _taggedTemplateLiteral(["Shadow Rift (Mt. McLargeHuge)"]))),
+  beanstalk: $location(_templateObject5$w || (_templateObject5$w = _taggedTemplateLiteral(["Shadow Rift (Somewhere Over the Beanstalk)"]))),
+  manor3: $location(_templateObject6$t || (_templateObject6$t = _taggedTemplateLiteral(["Shadow Rift (Spookyraven Manor Third Floor)"]))),
+  "8bit": $location(_templateObject7$r || (_templateObject7$r = _taggedTemplateLiteral(["Shadow Rift (The 8-Bit Realm)"]))),
+  pyramid: $location(_templateObject8$n || (_templateObject8$n = _taggedTemplateLiteral(["Shadow Rift (The Ancient Buried Pyramid)"]))),
   giantcastle: $location(_templateObject9$j || (_templateObject9$j = _taggedTemplateLiteral(["Shadow Rift (The Castle in the Clouds in the Sky)"]))),
   woods: $location(_templateObject0$i || (_templateObject0$i = _taggedTemplateLiteral(["Shadow Rift (The Distant Woods)"]))),
   hiddencity: $location(_templateObject1$h || (_templateObject1$h = _taggedTemplateLiteral(["Shadow Rift (The Hidden City)"]))),
@@ -12578,8 +12578,8 @@ var ClosedCircuitPayphone = /*#__PURE__*/Object.freeze({
   submitQuest: submitQuest
 });
 
-var _templateObject$T;
-var item$4 = $item(_templateObject$T || (_templateObject$T = _taggedTemplateLiteral(["cursed monkey's paw"])));
+var _templateObject$U;
+var item$4 = $item(_templateObject$U || (_templateObject$U = _taggedTemplateLiteral(["cursed monkey's paw"])));
 /**
  * @returns Whether or not we currently `have` the cursed monkey's paw
  */
@@ -12715,8 +12715,8 @@ var CursedMonkeyPaw = /*#__PURE__*/Object.freeze({
   wishes: wishes
 });
 
-var _templateObject$S;
-var helmet = $item(_templateObject$S || (_templateObject$S = _taggedTemplateLiteral(["Apriling band helmet"])));
+var _templateObject$T;
+var helmet = $item(_templateObject$T || (_templateObject$T = _taggedTemplateLiteral(["Apriling band helmet"])));
 /**
  * @returns whether you `have` the Apriling band helmet
  */
@@ -12831,8 +12831,8 @@ var AprilingBandHelmet = /*#__PURE__*/Object.freeze({
   play: play
 });
 
-var _templateObject$R, _templateObject2$H, _templateObject3$F, _templateObject4$x;
-var familiar = $familiar(_templateObject$R || (_templateObject$R = _taggedTemplateLiteral(["Chest Mimic"])));
+var _templateObject$S, _templateObject2$J, _templateObject3$G, _templateObject4$y;
+var familiar = $familiar(_templateObject$S || (_templateObject$S = _taggedTemplateLiteral(["Chest Mimic"])));
 /**
  * @returns Whether you `have` the Chest Mimic familiar.
  */
@@ -12850,7 +12850,7 @@ var withBank = action => {
     require$$0.useFamiliar(initial);
   }
 };
-var canDonate = () => have$1g($item(_templateObject2$H || (_templateObject2$H = _taggedTemplateLiteral(["mimic egg"])))) && get$2("_mimicEggsDonated") < 3;
+var canDonate = () => have$1g($item(_templateObject2$J || (_templateObject2$J = _taggedTemplateLiteral(["mimic egg"])))) && get$2("_mimicEggsDonated") < 3;
 var canReceive = () => familiar.experience >= 100 && get$2("_mimicEggsObtained") < 11;
 var makeXpath = (selectNumber, disabled) => "(//select[@name=\"mid\"])[".concat(selectNumber, "]/option").concat(disabled ? "[@disabled]" : "", "/@value");
 function getMonsters(selectNumber, page) {
@@ -12910,7 +12910,7 @@ function receive(monster) {
  * @returns Whether we successfully differentiated our egg
  */
 function differentiate(monster) {
-  var page = directlyUse($item(_templateObject3$F || (_templateObject3$F = _taggedTemplateLiteral(["mimic egg"]))));
+  var page = directlyUse($item(_templateObject3$G || (_templateObject3$G = _taggedTemplateLiteral(["mimic egg"]))));
   var monsters = getMonsters(1, page);
   if (!monsters.includes(monster)) {
     require$$0.visitUrl("main.php");
@@ -12936,7 +12936,7 @@ function eggMonsters() {
  * @returns How many of a Monster we can differentiate
  */
 function differentiableQuantity(monster) {
-  if (!have$1g($item(_templateObject4$x || (_templateObject4$x = _taggedTemplateLiteral(["mimic egg"]))))) return 0;
+  if (!have$1g($item(_templateObject4$y || (_templateObject4$y = _taggedTemplateLiteral(["mimic egg"]))))) return 0;
   return eggMonsters().get(monster) ?? 0;
 }
 
@@ -12952,13 +12952,13 @@ var ChestMimic = /*#__PURE__*/Object.freeze({
   receive: receive
 });
 
-var _templateObject$Q, _templateObject2$G, _templateObject3$E, _templateObject4$w, _templateObject5$u, _templateObject6$r, _templateObject7$p, _templateObject8$l, _templateObject9$i, _templateObject0$h, _templateObject1$g, _templateObject10$f;
+var _templateObject$R, _templateObject2$I, _templateObject3$F, _templateObject4$x, _templateObject5$v, _templateObject6$s, _templateObject7$q, _templateObject8$m, _templateObject9$i, _templateObject0$h, _templateObject1$g, _templateObject10$f;
 var RINGS = Object.freeze([["yam1", "sword", "eye", "chair", "fur", "vessel"], ["lightning", "bottle", "meat", "wood", "yam2"], ["yam3", "wall", "cheese", "eyepatch"], ["explosion", "clock", "yam4"]]);
 /**
  * @returns Whether you `have` the Mayam calendar
  */
 function have$p() {
-  return have$1g($item(_templateObject$Q || (_templateObject$Q = _taggedTemplateLiteral(["Mayam Calendar"]))));
+  return have$1g($item(_templateObject$R || (_templateObject$R = _taggedTemplateLiteral(["Mayam Calendar"]))));
 }
 /**
  * @returns The Mayam calendar symbols you've used so far today.
@@ -13015,13 +13015,13 @@ function submit() {
   return require$$0.cliExecute("mayam rings ".concat(combination.join(" ").replace(/yam\d/g, "yam")));
 }
 var RESONANCES = Object.freeze({
-  "eye yam2 eyepatch yam4": $item(_templateObject2$G || (_templateObject2$G = _taggedTemplateLiteral(["Mayam spinach"]))),
-  "vessel yam2 cheese explosion": $item(_templateObject3$E || (_templateObject3$E = _taggedTemplateLiteral(["stuffed yam stinkbomb"]))),
-  "yam1 meat cheese yam4": $item(_templateObject4$w || (_templateObject4$w = _taggedTemplateLiteral(["yam and swiss"]))),
-  "sword yam2 eyepatch explosion": $item(_templateObject5$u || (_templateObject5$u = _taggedTemplateLiteral(["yam cannon"]))),
-  "fur lightning eyepatch yam4": $item(_templateObject6$r || (_templateObject6$r = _taggedTemplateLiteral(["tiny yam cannon"]))),
-  "yam1 lightning yam3 clock": $item(_templateObject7$p || (_templateObject7$p = _taggedTemplateLiteral(["yam battery"]))),
-  "fur yam2 wall yam4": $item(_templateObject8$l || (_templateObject8$l = _taggedTemplateLiteral(["furry yam buckler"]))),
+  "eye yam2 eyepatch yam4": $item(_templateObject2$I || (_templateObject2$I = _taggedTemplateLiteral(["Mayam spinach"]))),
+  "vessel yam2 cheese explosion": $item(_templateObject3$F || (_templateObject3$F = _taggedTemplateLiteral(["stuffed yam stinkbomb"]))),
+  "yam1 meat cheese yam4": $item(_templateObject4$x || (_templateObject4$x = _taggedTemplateLiteral(["yam and swiss"]))),
+  "sword yam2 eyepatch explosion": $item(_templateObject5$v || (_templateObject5$v = _taggedTemplateLiteral(["yam cannon"]))),
+  "fur lightning eyepatch yam4": $item(_templateObject6$s || (_templateObject6$s = _taggedTemplateLiteral(["tiny yam cannon"]))),
+  "yam1 lightning yam3 clock": $item(_templateObject7$q || (_templateObject7$q = _taggedTemplateLiteral(["yam battery"]))),
+  "fur yam2 wall yam4": $item(_templateObject8$m || (_templateObject8$m = _taggedTemplateLiteral(["furry yam buckler"]))),
   "yam1 yam2 yam3 explosion": $item(_templateObject9$i || (_templateObject9$i = _taggedTemplateLiteral(["thanksgiving bomb"]))),
   "yam1 meat eyepatch yam4": $item(_templateObject0$h || (_templateObject0$h = _taggedTemplateLiteral(["yamtility belt"]))),
   "chair yam2 yam3 clock": $effect(_templateObject1$g || (_templateObject1$g = _taggedTemplateLiteral(["Caught Yam-Handed"]))),
@@ -13081,8 +13081,8 @@ var MayamCalendar = /*#__PURE__*/Object.freeze({
   toCombinationString: toCombinationString
 });
 
-var _templateObject$P, _templateObject2$F, _templateObject3$D;
-var item$3 = $item(_templateObject$P || (_templateObject$P = _taggedTemplateLiteral(["tearaway pants"])));
+var _templateObject$Q, _templateObject2$H, _templateObject3$E;
+var item$3 = $item(_templateObject$Q || (_templateObject$Q = _taggedTemplateLiteral(["tearaway pants"])));
 /**
  * @returns Whether you `have` the tearaway pants
  */
@@ -13113,11 +13113,11 @@ function expectedTotalAdventures(turnsToSpend) {
  * @returns Whether we've successfully unlocked the moxie guild
  */
 function unlockGuild() {
-  if (!$classes(_templateObject2$F || (_templateObject2$F = _taggedTemplateLiteral(["Disco Bandit, Accordion Thief"]))).includes(require$$0.myClass())) return false;
+  if (!$classes(_templateObject2$H || (_templateObject2$H = _taggedTemplateLiteral(["Disco Bandit, Accordion Thief"]))).includes(require$$0.myClass())) return false;
   if (getStep("questG08Moxie") >= QuestState.FINISHED) return true;
   if (!have$o()) return false;
   withOutfitCheckpoint(() => {
-    require$$0.equip($slot(_templateObject3$D || (_templateObject3$D = _taggedTemplateLiteral(["pants"]))), item$3);
+    require$$0.equip($slot(_templateObject3$E || (_templateObject3$E = _taggedTemplateLiteral(["pants"]))), item$3);
     require$$0.visitUrl("guild.php?place=challenge");
   });
   return getStep("questG08Moxie") >= QuestState.FINISHED;
@@ -13131,30 +13131,30 @@ var TearawayPants = /*#__PURE__*/Object.freeze({
   unlockGuild: unlockGuild
 });
 
-var _templateObject$O, _templateObject2$E, _templateObject3$C, _templateObject4$v, _templateObject5$t;
+var _templateObject$P, _templateObject2$G, _templateObject3$D, _templateObject4$w, _templateObject5$u;
 /**
  * @returns Whether you `have` the Bat Wings
  */
 function have$n() {
-  return have$1g($item(_templateObject$O || (_templateObject$O = _taggedTemplateLiteral(["bat wings"]))));
+  return have$1g($item(_templateObject$P || (_templateObject$P = _taggedTemplateLiteral(["bat wings"]))));
 }
 /**
  * @returns The number of times you can swoop like a bat today
  */
 function swoopsRemaining() {
-  return have$n() ? $skill(_templateObject2$E || (_templateObject2$E = _taggedTemplateLiteral(["Swoop like a Bat"]))).dailylimit : 0;
+  return have$n() ? $skill(_templateObject2$G || (_templateObject2$G = _taggedTemplateLiteral(["Swoop like a Bat"]))).dailylimit : 0;
 }
 /**
  * @returns The number of times you can rest upside down today
  */
 function restUpsideDownRemaining() {
-  return have$n() ? $skill(_templateObject3$C || (_templateObject3$C = _taggedTemplateLiteral(["Rest upside down"]))).dailylimit : 0;
+  return have$n() ? $skill(_templateObject3$D || (_templateObject3$D = _taggedTemplateLiteral(["Rest upside down"]))).dailylimit : 0;
 }
 /**
  * @returns The number of times you can summon a cauldron of bats today
  */
 function cauldronsRemaining() {
-  return have$n() ? $skill(_templateObject4$v || (_templateObject4$v = _taggedTemplateLiteral(["Summon Cauldron of Bats"]))).dailylimit : 0;
+  return have$n() ? $skill(_templateObject4$w || (_templateObject4$w = _taggedTemplateLiteral(["Summon Cauldron of Bats"]))).dailylimit : 0;
 }
 /**
  * Calculates the chance of getting a free fight with the Bat Wings equipped
@@ -13177,7 +13177,7 @@ function jumpBridge() {
     return true;
   }
   withOutfitCheckpoint(() => {
-    require$$0.equip($item(_templateObject5$t || (_templateObject5$t = _taggedTemplateLiteral(["bat wings"]))));
+    require$$0.equip($item(_templateObject5$u || (_templateObject5$u = _taggedTemplateLiteral(["bat wings"]))));
     require$$0.visitUrl("place.php?whichplace=orc_chasm&action=bridge_jump"); // Jump the bridge
     require$$0.visitUrl("place.php?whichplace=highlands&action=highlands_dude"); // Tell mafia you jumped the bridge
   });
@@ -13194,8 +13194,8 @@ var BatWings = /*#__PURE__*/Object.freeze({
   swoopsRemaining: swoopsRemaining
 });
 
-var _templateObject$N;
-var item$2 = $item(_templateObject$N || (_templateObject$N = _taggedTemplateLiteral(["Everfull Dart Holster"])));
+var _templateObject$O;
+var item$2 = $item(_templateObject$O || (_templateObject$O = _taggedTemplateLiteral(["Everfull Dart Holster"])));
 /**
  * @returns whether you `have` the Everfull Dart Holster
  */
@@ -13249,8 +13249,8 @@ var EverfullDarts = /*#__PURE__*/Object.freeze({
   perksMaxed: perksMaxed
 });
 
-var _templateObject$M, _templateObject2$D, _templateObject3$B, _templateObject4$u, _templateObject5$s, _templateObject6$q, _templateObject7$o, _templateObject8$k, _templateObject9$h, _templateObject0$g, _templateObject1$f, _templateObject10$e, _templateObject11$e, _templateObject12$e, _templateObject13$d, _templateObject14$d, _templateObject15$c, _templateObject16$c, _templateObject17$c;
-var item$1 = $item(_templateObject$M || (_templateObject$M = _taggedTemplateLiteral(["TakerSpace letter of Marque"])));
+var _templateObject$N, _templateObject2$F, _templateObject3$C, _templateObject4$v, _templateObject5$t, _templateObject6$r, _templateObject7$p, _templateObject8$l, _templateObject9$h, _templateObject0$g, _templateObject1$f, _templateObject10$e, _templateObject11$e, _templateObject12$e, _templateObject13$d, _templateObject14$d, _templateObject15$c, _templateObject16$c, _templateObject17$c;
+var item$1 = $item(_templateObject$N || (_templateObject$N = _taggedTemplateLiteral(["TakerSpace letter of Marque"])));
 /**
  * Determines whether the TakerSpace letter of Marque is your current workshed
  *
@@ -13268,7 +13268,7 @@ function have$l() {
   return installed$1() || have$1g(item$1);
 }
 var RESOURCES = ["Spice", "Rum", "Anchor", "Mast", "Silk", "Gold"];
-var RECIPES = new Map([[$item(_templateObject2$D || (_templateObject2$D = _taggedTemplateLiteral(["deft pirate hook"]))), [0, 0, 1, 1, 0, 1]], [$item(_templateObject3$B || (_templateObject3$B = _taggedTemplateLiteral(["iron tricorn hat"]))), [0, 0, 2, 1, 0, 0]], [$item(_templateObject4$u || (_templateObject4$u = _taggedTemplateLiteral(["jolly roger flag"]))), [0, 1, 0, 1, 1, 0]], [$item(_templateObject5$s || (_templateObject5$s = _taggedTemplateLiteral(["sleeping profane parrot"]))), [15, 3, 0, 0, 2, 1]], [$item(_templateObject6$q || (_templateObject6$q = _taggedTemplateLiteral(["pirrrate's currrse"]))), [2, 2, 0, 0, 0, 0]], [$item(_templateObject7$o || (_templateObject7$o = _taggedTemplateLiteral(["tankard of spiced rum"]))), [1, 2, 0, 0, 0, 0]], [$item(_templateObject8$k || (_templateObject8$k = _taggedTemplateLiteral(["tankard of spiced Goldschlepper"]))), [0, 2, 0, 0, 0, 1]], [$item(_templateObject9$h || (_templateObject9$h = _taggedTemplateLiteral(["packaged luxury garment"]))), [0, 0, 0, 0, 3, 2]], [$item(_templateObject0$g || (_templateObject0$g = _taggedTemplateLiteral(["harpoon"]))), [0, 0, 0, 2, 0, 0]], [$item(_templateObject1$f || (_templateObject1$f = _taggedTemplateLiteral(["chili powder cutlass"]))), [5, 0, 1, 0, 0, 0]], [$item(_templateObject10$e || (_templateObject10$e = _taggedTemplateLiteral(["cursed Aztec tamale"]))), [2, 0, 0, 0, 0, 0]], [$item(_templateObject11$e || (_templateObject11$e = _taggedTemplateLiteral(["jolly roger tattoo kit"]))), [0, 6, 1, 1, 0, 6]], [$item(_templateObject12$e || (_templateObject12$e = _taggedTemplateLiteral(["golden pet rock"]))), [0, 0, 0, 0, 0, 7]], [$item(_templateObject13$d || (_templateObject13$d = _taggedTemplateLiteral(["groggles"]))), [0, 6, 0, 0, 0, 0]], [$item(_templateObject14$d || (_templateObject14$d = _taggedTemplateLiteral(["pirate dinghy"]))), [0, 0, 1, 1, 1, 0]], [$item(_templateObject15$c || (_templateObject15$c = _taggedTemplateLiteral(["anchor bomb"]))), [0, 1, 3, 1, 0, 1]], [$item(_templateObject16$c || (_templateObject16$c = _taggedTemplateLiteral(["silky pirate drawers"]))), [0, 0, 0, 0, 2, 0]], [$item(_templateObject17$c || (_templateObject17$c = _taggedTemplateLiteral(["spices"]))), [1, 0, 0, 0, 0, 0]]]);
+var RECIPES = new Map([[$item(_templateObject2$F || (_templateObject2$F = _taggedTemplateLiteral(["deft pirate hook"]))), [0, 0, 1, 1, 0, 1]], [$item(_templateObject3$C || (_templateObject3$C = _taggedTemplateLiteral(["iron tricorn hat"]))), [0, 0, 2, 1, 0, 0]], [$item(_templateObject4$v || (_templateObject4$v = _taggedTemplateLiteral(["jolly roger flag"]))), [0, 1, 0, 1, 1, 0]], [$item(_templateObject5$t || (_templateObject5$t = _taggedTemplateLiteral(["sleeping profane parrot"]))), [15, 3, 0, 0, 2, 1]], [$item(_templateObject6$r || (_templateObject6$r = _taggedTemplateLiteral(["pirrrate's currrse"]))), [2, 2, 0, 0, 0, 0]], [$item(_templateObject7$p || (_templateObject7$p = _taggedTemplateLiteral(["tankard of spiced rum"]))), [1, 2, 0, 0, 0, 0]], [$item(_templateObject8$l || (_templateObject8$l = _taggedTemplateLiteral(["tankard of spiced Goldschlepper"]))), [0, 2, 0, 0, 0, 1]], [$item(_templateObject9$h || (_templateObject9$h = _taggedTemplateLiteral(["packaged luxury garment"]))), [0, 0, 0, 0, 3, 2]], [$item(_templateObject0$g || (_templateObject0$g = _taggedTemplateLiteral(["harpoon"]))), [0, 0, 0, 2, 0, 0]], [$item(_templateObject1$f || (_templateObject1$f = _taggedTemplateLiteral(["chili powder cutlass"]))), [5, 0, 1, 0, 0, 0]], [$item(_templateObject10$e || (_templateObject10$e = _taggedTemplateLiteral(["cursed Aztec tamale"]))), [2, 0, 0, 0, 0, 0]], [$item(_templateObject11$e || (_templateObject11$e = _taggedTemplateLiteral(["jolly roger tattoo kit"]))), [0, 6, 1, 1, 0, 6]], [$item(_templateObject12$e || (_templateObject12$e = _taggedTemplateLiteral(["golden pet rock"]))), [0, 0, 0, 0, 0, 7]], [$item(_templateObject13$d || (_templateObject13$d = _taggedTemplateLiteral(["groggles"]))), [0, 6, 0, 0, 0, 0]], [$item(_templateObject14$d || (_templateObject14$d = _taggedTemplateLiteral(["pirate dinghy"]))), [0, 0, 1, 1, 1, 0]], [$item(_templateObject15$c || (_templateObject15$c = _taggedTemplateLiteral(["anchor bomb"]))), [0, 1, 3, 1, 0, 1]], [$item(_templateObject16$c || (_templateObject16$c = _taggedTemplateLiteral(["silky pirate drawers"]))), [0, 0, 0, 0, 2, 0]], [$item(_templateObject17$c || (_templateObject17$c = _taggedTemplateLiteral(["spices"]))), [1, 0, 0, 0, 0, 0]]]);
 /**
  * @returns A copy of our map of all recipes
  */
@@ -13362,12 +13362,12 @@ var TakerSpace = /*#__PURE__*/Object.freeze({
   recipeFor: recipeFor
 });
 
-var _templateObject$L, _templateObject2$C, _templateObject3$A;
+var _templateObject$M, _templateObject2$E, _templateObject3$B;
 /**
  * @returns Whether or not you have the crepe paper parachute cape
  */
 function have$k() {
-  return have$1g($item(_templateObject$L || (_templateObject$L = _taggedTemplateLiteral(["crepe paper parachute cape"]))));
+  return have$1g($item(_templateObject$M || (_templateObject$M = _taggedTemplateLiteral(["crepe paper parachute cape"]))));
 }
 var visitParachute = () => require$$0.visitUrl("inventory.php?action=parachute&pwd");
 function checkMonsters(html) {
@@ -13377,7 +13377,7 @@ function checkMonsters(html) {
  * @returns An array of monsters currently available in the Parachute.
  */
 function availableMonsters$1() {
-  if (!have$k() || have$1g($effect(_templateObject2$C || (_templateObject2$C = _taggedTemplateLiteral(["Everything looks Beige"]))))) return [];
+  if (!have$k() || have$1g($effect(_templateObject2$E || (_templateObject2$E = _taggedTemplateLiteral(["Everything looks Beige"]))))) return [];
   return checkMonsters(visitParachute());
 }
 /**
@@ -13387,7 +13387,7 @@ function availableMonsters$1() {
  */
 function fight(target) {
   if (!have$k()) return false;
-  if (have$1g($effect(_templateObject3$A || (_templateObject3$A = _taggedTemplateLiteral(["Everything looks Beige"]))))) return false;
+  if (have$1g($effect(_templateObject3$B || (_templateObject3$B = _taggedTemplateLiteral(["Everything looks Beige"]))))) return false;
   var monsters = checkMonsters(visitParachute());
   var monster = undelay(target, monsters);
   if (!monsters.includes(monster)) return false;
@@ -13407,12 +13407,12 @@ var CrepeParachute = /*#__PURE__*/Object.freeze({
   have: have$k
 });
 
-var _templateObject$K;
+var _templateObject$L;
 /**
  * @returns Whether you `have` the Toy Cupid's bow
  */
 function have$j() {
-  return have$1g($item(_templateObject$K || (_templateObject$K = _taggedTemplateLiteral(["toy Cupid bow"]))));
+  return have$1g($item(_templateObject$L || (_templateObject$L = _taggedTemplateLiteral(["toy Cupid bow"]))));
 }
 /**
  * @returns The current familiar your cupid bow is getting the equip of (null if there isn't one)
@@ -13455,41 +13455,41 @@ var ToyCupidBow = /*#__PURE__*/Object.freeze({
   turnsLeft: turnsLeft
 });
 
-var _templateObject$J, _templateObject2$B, _templateObject3$z, _templateObject4$t, _templateObject5$r, _templateObject6$p, _templateObject7$n, _templateObject8$j, _templateObject9$g, _templateObject0$f, _templateObject1$e, _templateObject10$d, _templateObject11$d, _templateObject12$d, _templateObject13$c, _templateObject14$c, _templateObject15$b, _templateObject16$b, _templateObject17$b, _templateObject18$b, _templateObject19$b, _templateObject20$b, _templateObject21$b, _templateObject22$b, _templateObject23$b, _templateObject24$b, _templateObject25$b, _templateObject26$b, _templateObject27$b, _templateObject28$a, _templateObject29$a, _templateObject30$8, _templateObject31$8, _templateObject32$7, _templateObject33$7, _templateObject34$6, _templateObject35$6, _templateObject36$6, _templateObject37$6, _templateObject38$6, _templateObject39$6, _templateObject40$6, _templateObject41$5, _templateObject42$5;
+var _templateObject$K, _templateObject2$D, _templateObject3$A, _templateObject4$u, _templateObject5$s, _templateObject6$q, _templateObject7$o, _templateObject8$k, _templateObject9$g, _templateObject0$f, _templateObject1$e, _templateObject10$d, _templateObject11$d, _templateObject12$d, _templateObject13$c, _templateObject14$c, _templateObject15$b, _templateObject16$b, _templateObject17$b, _templateObject18$b, _templateObject19$b, _templateObject20$b, _templateObject21$b, _templateObject22$b, _templateObject23$b, _templateObject24$b, _templateObject25$b, _templateObject26$b, _templateObject27$b, _templateObject28$a, _templateObject29$a, _templateObject30$8, _templateObject31$8, _templateObject32$7, _templateObject33$7, _templateObject34$6, _templateObject35$6, _templateObject36$6, _templateObject37$6, _templateObject38$6, _templateObject39$6, _templateObject40$6, _templateObject41$5, _templateObject42$5;
 /**
  * @returns Whether you `have` the Leprecondo
  */
 function have$i() {
-  return have$1g($item(_templateObject$J || (_templateObject$J = _taggedTemplateLiteral(["Leprecondo"]))));
+  return have$1g($item(_templateObject$K || (_templateObject$K = _taggedTemplateLiteral(["Leprecondo"]))));
 }
 var NEEDS = Object.freeze(["exercise", "mental stimulation", "dumb entertainment", "food", "booze", "sleep"]);
 var FURNITURE_PIECES = Object.freeze(["empty", "buckets of concrete", "thrift store oil painting", "boxes of old comic books", "second-hand hot plate", "beer cooler", "free mattress", "gigantic chess set", "UltraDance karaoke machine", "cupcake treadmill", "beer pong table", "padded weight bench", "internet-connected laptop", "sous vide laboratory", "programmable blender", "sensory deprivation tank", "fruit-smashing robot", "ManCave™ sports bar set", "couch and flatscreen", "kegerator", "fine upholstered dining set", "whiskeybed", "high-end home workout system", "complete classics library", "ultimate retro game console", "Omnipot", "fully-stocked wet bar", "four-poster bed"]);
 var Furniture = Object.freeze({
   "beer cooler": {
-    booze: $items(_templateObject2$B || (_templateObject2$B = _taggedTemplateLiteral(["beer bomb, bloody beer, ice-cold fotie, ice-cold Sir Schlitz, ice-cold Willer, overpriced \"imported\" beer, plain old beer"])))
+    booze: $items(_templateObject2$D || (_templateObject2$D = _taggedTemplateLiteral(["beer bomb, bloody beer, ice-cold fotie, ice-cold Sir Schlitz, ice-cold Willer, overpriced \"imported\" beer, plain old beer"])))
   },
   "beer pong table": {
-    booze: $items(_templateObject3$z || (_templateObject3$z = _taggedTemplateLiteral(["beer bomb, bloody beer, ice-cold fotie, ice-cold Sir Schlitz, ice-cold Willer, overpriced \"imported\" beer, plain old beer"]))),
-    exercise: $item(_templateObject4$t || (_templateObject4$t = _taggedTemplateLiteral(["table tennis ball"])))
+    booze: $items(_templateObject3$A || (_templateObject3$A = _taggedTemplateLiteral(["beer bomb, bloody beer, ice-cold fotie, ice-cold Sir Schlitz, ice-cold Willer, overpriced \"imported\" beer, plain old beer"]))),
+    exercise: $item(_templateObject4$u || (_templateObject4$u = _taggedTemplateLiteral(["table tennis ball"])))
   },
   "boxes of old comic books": {
     "dumb entertainment": {
-      effect: $effect(_templateObject5$r || (_templateObject5$r = _taggedTemplateLiteral(["Wasting Time"]))),
+      effect: $effect(_templateObject5$s || (_templateObject5$s = _taggedTemplateLiteral(["Wasting Time"]))),
       duration: 10
     }
   },
   "buckets of concrete": {
     exercise: {
-      effect: $effect(_templateObject6$p || (_templateObject6$p = _taggedTemplateLiteral(["Gym Bros"]))),
+      effect: $effect(_templateObject6$q || (_templateObject6$q = _taggedTemplateLiteral(["Gym Bros"]))),
       duration: 10
     }
   },
   "complete classics library": {
-    "mental stimulation": $item(_templateObject7$n || (_templateObject7$n = _taggedTemplateLiteral(["leprechaun antidepressant pill"])))
+    "mental stimulation": $item(_templateObject7$o || (_templateObject7$o = _taggedTemplateLiteral(["leprechaun antidepressant pill"])))
   },
   "couch and flatscreen": {
     "dumb entertainment": {
-      effect: $effect(_templateObject8$j || (_templateObject8$j = _taggedTemplateLiteral(["Your Days Are Numbed"]))),
+      effect: $effect(_templateObject8$k || (_templateObject8$k = _taggedTemplateLiteral(["Your Days Are Numbed"]))),
       duration: 10
     },
     sleep: {
@@ -13766,7 +13766,7 @@ var Raffle = /*#__PURE__*/Object.freeze({
   getRafflePrizes: getRafflePrizes
 });
 
-var _templateObject$I, _templateObject2$A, _templateObject3$y, _templateObject4$s, _templateObject5$q, _templateObject6$o, _templateObject7$m, _templateObject8$i;
+var _templateObject$J, _templateObject2$C, _templateObject3$z, _templateObject4$t, _templateObject5$r, _templateObject6$p, _templateObject7$n, _templateObject8$j;
 /**
  * @returns Whether or not you have Cyber Realm
  */
@@ -13779,8 +13779,8 @@ function have$h() {
 function available() {
   return realmAvailable("cyber");
 }
-var ZONE_3_ITEMS_ARRAY = [$item(_templateObject$I || (_templateObject$I = _taggedTemplateLiteral(["dedigitizer schematic: virtual cybertattoo"]))), // Index 0 → Day 1
-$item(_templateObject2$A || (_templateObject2$A = _taggedTemplateLiteral(["dedigitizer schematic: SLEEP(5) rom chip"]))), $item(_templateObject3$y || (_templateObject3$y = _taggedTemplateLiteral(["dedigitizer schematic: insignificant bit"]))), $item(_templateObject4$s || (_templateObject4$s = _taggedTemplateLiteral(["dedigitizer schematic: OVERCLOCK(10) rom chip"]))), $item(_templateObject5$q || (_templateObject5$q = _taggedTemplateLiteral(["dedigitizer schematic: hashing vise"]))), $item(_templateObject6$o || (_templateObject6$o = _taggedTemplateLiteral(["dedigitizer schematic: geofencing rapier"]))), $item(_templateObject7$m || (_templateObject7$m = _taggedTemplateLiteral(["dedigitizer schematic: STATS+++ rom chip"]))), $item(_templateObject8$i || (_templateObject8$i = _taggedTemplateLiteral(["dedigitizer schematic: geofencing shield"])))];
+var ZONE_3_ITEMS_ARRAY = [$item(_templateObject$J || (_templateObject$J = _taggedTemplateLiteral(["dedigitizer schematic: virtual cybertattoo"]))), // Index 0 → Day 1
+$item(_templateObject2$C || (_templateObject2$C = _taggedTemplateLiteral(["dedigitizer schematic: SLEEP(5) rom chip"]))), $item(_templateObject3$z || (_templateObject3$z = _taggedTemplateLiteral(["dedigitizer schematic: insignificant bit"]))), $item(_templateObject4$t || (_templateObject4$t = _taggedTemplateLiteral(["dedigitizer schematic: OVERCLOCK(10) rom chip"]))), $item(_templateObject5$r || (_templateObject5$r = _taggedTemplateLiteral(["dedigitizer schematic: hashing vise"]))), $item(_templateObject6$p || (_templateObject6$p = _taggedTemplateLiteral(["dedigitizer schematic: geofencing rapier"]))), $item(_templateObject7$n || (_templateObject7$n = _taggedTemplateLiteral(["dedigitizer schematic: STATS+++ rom chip"]))), $item(_templateObject8$j || (_templateObject8$j = _taggedTemplateLiteral(["dedigitizer schematic: geofencing shield"])))];
 /**
  * @returns The Zone 3 Item we expect to find today, based on KOL Calendar
  */
@@ -13795,8 +13795,8 @@ var CyberRealm = /*#__PURE__*/Object.freeze({
   zone3Rewards: zone3Rewards
 });
 
-var _templateObject$H;
-var peridot = $item(_templateObject$H || (_templateObject$H = _taggedTemplateLiteral(["Peridot of Peril"])));
+var _templateObject$I;
+var peridot = $item(_templateObject$I || (_templateObject$I = _taggedTemplateLiteral(["Peridot of Peril"])));
 /**
  * @returns Whether you `have` the Peridot of Peril.
  */
@@ -13868,8 +13868,8 @@ var PeridotOfPeril = /*#__PURE__*/Object.freeze({
   zonesToday: zonesToday
 });
 
-var _templateObject$G, _templateObject2$z, _templateObject3$x, _templateObject4$r, _templateObject5$p, _templateObject6$n, _templateObject7$l, _templateObject8$h, _templateObject9$f, _templateObject0$e, _templateObject1$d, _templateObject10$c, _templateObject11$c, _templateObject12$c, _templateObject13$b, _templateObject14$b, _templateObject15$a, _templateObject16$a, _templateObject17$a, _templateObject18$a, _templateObject19$a, _templateObject20$a, _templateObject21$a, _templateObject22$a, _templateObject23$a, _templateObject24$a, _templateObject25$a, _templateObject26$a, _templateObject27$a, _templateObject28$9, _templateObject29$9;
-var beret = $item(_templateObject$G || (_templateObject$G = _taggedTemplateLiteral(["prismatic beret"])));
+var _templateObject$H, _templateObject2$B, _templateObject3$y, _templateObject4$s, _templateObject5$q, _templateObject6$o, _templateObject7$m, _templateObject8$i, _templateObject9$f, _templateObject0$e, _templateObject1$d, _templateObject10$c, _templateObject11$c, _templateObject12$c, _templateObject13$b, _templateObject14$b, _templateObject15$a, _templateObject16$a, _templateObject17$a, _templateObject18$a, _templateObject19$a, _templateObject20$a, _templateObject21$a, _templateObject22$a, _templateObject23$a, _templateObject24$a, _templateObject25$a, _templateObject26$a, _templateObject27$a, _templateObject28$9, _templateObject29$9;
+var beret = $item(_templateObject$H || (_templateObject$H = _taggedTemplateLiteral(["prismatic beret"])));
 var valueEffect = (effect, duration, valuer) => typeof valuer === "function" ? valuer(effect, duration) : Array.isArray(valuer) ? Number(valuer.includes(effect)) * duration : sum(Object.entries(valuer), _ref => {
   var _ref2 = _slicedToArray(_ref, 2),
     modifier = _ref2[0],
@@ -13883,21 +13883,21 @@ function have$f() {
   return have$1g(beret);
 }
 function getEffectivePower(item) {
-  var hammerTime = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : have$1g($effect(_templateObject2$z || (_templateObject2$z = _taggedTemplateLiteral(["Hammertime"]))));
+  var hammerTime = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : have$1g($effect(_templateObject2$B || (_templateObject2$B = _taggedTemplateLiteral(["Hammertime"]))));
   switch (require$$0.toSlot(item)) {
-    case $slot(_templateObject3$x || (_templateObject3$x = _taggedTemplateLiteral(["hat"]))):
-      return require$$0.getPower(item) * (1 + (have$1g($skill(_templateObject4$r || (_templateObject4$r = _taggedTemplateLiteral(["Tao of the Terrapin"])))) ? 1 : 0));
-    case $slot(_templateObject5$p || (_templateObject5$p = _taggedTemplateLiteral(["shirt"]))):
+    case $slot(_templateObject3$y || (_templateObject3$y = _taggedTemplateLiteral(["hat"]))):
+      return require$$0.getPower(item) * (1 + (have$1g($skill(_templateObject4$s || (_templateObject4$s = _taggedTemplateLiteral(["Tao of the Terrapin"])))) ? 1 : 0));
+    case $slot(_templateObject5$q || (_templateObject5$q = _taggedTemplateLiteral(["shirt"]))):
       return require$$0.getPower(item);
-    case $slot(_templateObject6$n || (_templateObject6$n = _taggedTemplateLiteral(["pants"]))):
-      return require$$0.getPower(item) * (1 + (have$1g($skill(_templateObject7$l || (_templateObject7$l = _taggedTemplateLiteral(["Tao of the Terrapin"])))) ? 1 : 0) + (hammerTime ? 3 : 0));
+    case $slot(_templateObject6$o || (_templateObject6$o = _taggedTemplateLiteral(["pants"]))):
+      return require$$0.getPower(item) * (1 + (have$1g($skill(_templateObject7$m || (_templateObject7$m = _taggedTemplateLiteral(["Tao of the Terrapin"])))) ? 1 : 0) + (hammerTime ? 3 : 0));
     default:
       return 0;
   }
 }
 function sumEquipmentPower() {
   var overrideEquipment = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {
-    hat: require$$0.equippedItem($slot(_templateObject8$h || (_templateObject8$h = _taggedTemplateLiteral(["hat"])))),
+    hat: require$$0.equippedItem($slot(_templateObject8$i || (_templateObject8$i = _taggedTemplateLiteral(["hat"])))),
     pants: require$$0.equippedItem($slot(_templateObject9$f || (_templateObject9$f = _taggedTemplateLiteral(["pants"])))),
     shirt: require$$0.equippedItem($slot(_templateObject0$e || (_templateObject0$e = _taggedTemplateLiteral(["shirt"])))),
     hammerTime: have$1g($effect(_templateObject1$d || (_templateObject1$d = _taggedTemplateLiteral(["Hammertime"]))))
@@ -14115,12 +14115,12 @@ var PrismaticBeret = /*#__PURE__*/Object.freeze({
   have: have$f
 });
 
-var _templateObject$F, _templateObject2$y, _templateObject3$w, _templateObject4$q, _templateObject5$o, _templateObject6$m, _templateObject7$k, _templateObject8$g, _templateObject9$e, _templateObject0$d, _templateObject1$c, _templateObject10$b, _templateObject11$b, _templateObject12$b, _templateObject13$a, _templateObject14$a, _templateObject15$9, _templateObject16$9, _templateObject17$9, _templateObject18$9, _templateObject19$9, _templateObject20$9, _templateObject21$9, _templateObject22$9, _templateObject23$9, _templateObject24$9, _templateObject25$9, _templateObject26$9, _templateObject27$9;
+var _templateObject$G, _templateObject2$A, _templateObject3$x, _templateObject4$r, _templateObject5$p, _templateObject6$n, _templateObject7$l, _templateObject8$h, _templateObject9$e, _templateObject0$d, _templateObject1$c, _templateObject10$b, _templateObject11$b, _templateObject12$b, _templateObject13$a, _templateObject14$a, _templateObject15$9, _templateObject16$9, _templateObject17$9, _templateObject18$9, _templateObject19$9, _templateObject20$9, _templateObject21$9, _templateObject22$9, _templateObject23$9, _templateObject24$9, _templateObject25$9, _templateObject26$9, _templateObject27$9;
 /**
  * @returns Whether or not you have the blood cubic zirconia.
  */
 function have$e() {
-  return have$1g($item(_templateObject$F || (_templateObject$F = _taggedTemplateLiteral(["blood cubic zirconia"]))));
+  return have$1g($item(_templateObject$G || (_templateObject$G = _taggedTemplateLiteral(["blood cubic zirconia"]))));
 }
 /**
  * @param skill The BCZ skill to check.
@@ -14141,7 +14141,7 @@ function skillCost(skill) {
     return [11, 23, 37][_position] * 10 ** (_cycle + 5);
   }
 }
-var COSTS = new Map([[$skill(_templateObject2$y || (_templateObject2$y = _taggedTemplateLiteral(["BCZ: Blood Geyser"]))), $stat(_templateObject3$w || (_templateObject3$w = _taggedTemplateLiteral(["SubMuscle"])))], [$skill(_templateObject4$q || (_templateObject4$q = _taggedTemplateLiteral(["BCZ: Refracted Gaze"]))), $stat(_templateObject5$o || (_templateObject5$o = _taggedTemplateLiteral(["SubMysticality"])))], [$skill(_templateObject6$m || (_templateObject6$m = _taggedTemplateLiteral(["BCZ: Sweat Bullets"]))), $stat(_templateObject7$k || (_templateObject7$k = _taggedTemplateLiteral(["SubMoxie"])))], [$skill(_templateObject8$g || (_templateObject8$g = _taggedTemplateLiteral(["BCZ: Blood Bath"]))), $stat(_templateObject9$e || (_templateObject9$e = _taggedTemplateLiteral(["SubMuscle"])))], [$skill(_templateObject0$d || (_templateObject0$d = _taggedTemplateLiteral(["BCZ: Craft a Pheromone Cocktail"]))), $stat(_templateObject1$c || (_templateObject1$c = _taggedTemplateLiteral(["SubMoxie"])))], [$skill(_templateObject10$b || (_templateObject10$b = _taggedTemplateLiteral(["BCZ: Create Blood Thinner"]))), $stat(_templateObject11$b || (_templateObject11$b = _taggedTemplateLiteral(["SubMuscle"])))], [$skill(_templateObject12$b || (_templateObject12$b = _taggedTemplateLiteral(["BCZ: Dial it up to 11"]))), $stat(_templateObject13$a || (_templateObject13$a = _taggedTemplateLiteral(["SubMysticality"])))], [$skill(_templateObject14$a || (_templateObject14$a = _taggedTemplateLiteral(["BCZ: Prepare Spinal Tapas"]))), $stat(_templateObject15$9 || (_templateObject15$9 = _taggedTemplateLiteral(["SubMysticality"])))], [$skill(_templateObject16$9 || (_templateObject16$9 = _taggedTemplateLiteral(["BCZ: Sweat Equity"]))), $stat(_templateObject17$9 || (_templateObject17$9 = _taggedTemplateLiteral(["SubMoxie"])))]]);
+var COSTS = new Map([[$skill(_templateObject2$A || (_templateObject2$A = _taggedTemplateLiteral(["BCZ: Blood Geyser"]))), $stat(_templateObject3$x || (_templateObject3$x = _taggedTemplateLiteral(["SubMuscle"])))], [$skill(_templateObject4$r || (_templateObject4$r = _taggedTemplateLiteral(["BCZ: Refracted Gaze"]))), $stat(_templateObject5$p || (_templateObject5$p = _taggedTemplateLiteral(["SubMysticality"])))], [$skill(_templateObject6$n || (_templateObject6$n = _taggedTemplateLiteral(["BCZ: Sweat Bullets"]))), $stat(_templateObject7$l || (_templateObject7$l = _taggedTemplateLiteral(["SubMoxie"])))], [$skill(_templateObject8$h || (_templateObject8$h = _taggedTemplateLiteral(["BCZ: Blood Bath"]))), $stat(_templateObject9$e || (_templateObject9$e = _taggedTemplateLiteral(["SubMuscle"])))], [$skill(_templateObject0$d || (_templateObject0$d = _taggedTemplateLiteral(["BCZ: Craft a Pheromone Cocktail"]))), $stat(_templateObject1$c || (_templateObject1$c = _taggedTemplateLiteral(["SubMoxie"])))], [$skill(_templateObject10$b || (_templateObject10$b = _taggedTemplateLiteral(["BCZ: Create Blood Thinner"]))), $stat(_templateObject11$b || (_templateObject11$b = _taggedTemplateLiteral(["SubMuscle"])))], [$skill(_templateObject12$b || (_templateObject12$b = _taggedTemplateLiteral(["BCZ: Dial it up to 11"]))), $stat(_templateObject13$a || (_templateObject13$a = _taggedTemplateLiteral(["SubMysticality"])))], [$skill(_templateObject14$a || (_templateObject14$a = _taggedTemplateLiteral(["BCZ: Prepare Spinal Tapas"]))), $stat(_templateObject15$9 || (_templateObject15$9 = _taggedTemplateLiteral(["SubMysticality"])))], [$skill(_templateObject16$9 || (_templateObject16$9 = _taggedTemplateLiteral(["BCZ: Sweat Equity"]))), $stat(_templateObject17$9 || (_templateObject17$9 = _taggedTemplateLiteral(["SubMoxie"])))]]);
 var PREFS = new Map([[$skill(_templateObject18$9 || (_templateObject18$9 = _taggedTemplateLiteral(["BCZ: Blood Geyser"]))), "_bczBloodGeyserCasts"], [$skill(_templateObject19$9 || (_templateObject19$9 = _taggedTemplateLiteral(["BCZ: Refracted Gaze"]))), "_bczRefractedGazeCasts"], [$skill(_templateObject20$9 || (_templateObject20$9 = _taggedTemplateLiteral(["BCZ: Sweat Bullets"]))), "_bczSweatBulletsCasts"], [$skill(_templateObject21$9 || (_templateObject21$9 = _taggedTemplateLiteral(["BCZ: Blood Bath"]))), "_bczBloodBathCasts"], [$skill(_templateObject22$9 || (_templateObject22$9 = _taggedTemplateLiteral(["BCZ: Dial it up to 11"]))), "_bczDialitupCasts"], [$skill(_templateObject23$9 || (_templateObject23$9 = _taggedTemplateLiteral(["BCZ: Sweat Equity"]))), "_bczSweatEquityCasts"], [$skill(_templateObject24$9 || (_templateObject24$9 = _taggedTemplateLiteral(["BCZ: Create Blood Thinner"]))), "_bczBloodThinnerCasts"], [$skill(_templateObject25$9 || (_templateObject25$9 = _taggedTemplateLiteral(["BCZ: Prepare Spinal Tapas"]))), "_bczSpinalTapasCasts"], [$skill(_templateObject26$9 || (_templateObject26$9 = _taggedTemplateLiteral(["BCZ: Craft a Pheromone Cocktail"]))), "_bczPheromoneCocktailCasts"]]);
 /**
  * @param skill The BCZ skill to check.
@@ -14223,12 +14223,12 @@ var BloodCubicZirconia = /*#__PURE__*/Object.freeze({
   timesCast: timesCast
 });
 
-var _templateObject$E, _templateObject2$x, _templateObject3$v, _templateObject4$p, _templateObject5$n;
-var item = $item(_templateObject$E || (_templateObject$E = _taggedTemplateLiteral(["Monodent of the Sea"])));
+var _templateObject$F, _templateObject2$z, _templateObject3$w, _templateObject4$q, _templateObject5$o;
+var item = $item(_templateObject$F || (_templateObject$F = _taggedTemplateLiteral(["Monodent of the Sea"])));
 var skills = {
-  SummonAWave: $skill(_templateObject2$x || (_templateObject2$x = _taggedTemplateLiteral(["Sea *dent: Summon a Wave"]))),
-  ThrowALightningBolt: $skill(_templateObject3$v || (_templateObject3$v = _taggedTemplateLiteral(["Sea *dent: Throw a Lightning Bolt"]))),
-  TalkToSomeFish: $skill(_templateObject4$p || (_templateObject4$p = _taggedTemplateLiteral(["Sea *dent: Talk to Some Fish"])))
+  SummonAWave: $skill(_templateObject2$z || (_templateObject2$z = _taggedTemplateLiteral(["Sea *dent: Summon a Wave"]))),
+  ThrowALightningBolt: $skill(_templateObject3$w || (_templateObject3$w = _taggedTemplateLiteral(["Sea *dent: Throw a Lightning Bolt"]))),
+  TalkToSomeFish: $skill(_templateObject4$q || (_templateObject4$q = _taggedTemplateLiteral(["Sea *dent: Talk to Some Fish"])))
 };
 /**
  * @returns Whether you `have` the Monodent of the Sea.
@@ -14261,7 +14261,7 @@ function killsToNextTine() {
  * @returns Whether the monster can be turned into Some Fish.
  */
 function canFishify(monster) {
-  return monster !== require$$0.Monster.none && monster.phylum !== $phylum(_templateObject5$n || (_templateObject5$n = _taggedTemplateLiteral(["fish"]))) && !monster.boss && monster.instakillable;
+  return monster !== require$$0.Monster.none && monster.phylum !== $phylum(_templateObject5$o || (_templateObject5$o = _taggedTemplateLiteral(["fish"]))) && !monster.boss && monster.instakillable;
 }
 /**
  * @returns The number of Lightning Bolts you have left today.
@@ -14332,8 +14332,8 @@ var MonodentOfTheSea = /*#__PURE__*/Object.freeze({
   waveZone: waveZone
 });
 
-var _templateObject$D, _templateObject2$w, _templateObject3$u, _templateObject4$o, _templateObject5$m, _templateObject6$l, _templateObject7$j, _templateObject8$f, _templateObject9$d, _templateObject0$c, _templateObject1$b, _templateObject10$a, _templateObject11$a, _templateObject12$a, _templateObject13$9, _templateObject14$9;
-var BONE_PHYLA = new Map([[$phylum(_templateObject$D || (_templateObject$D = _taggedTemplateLiteral(["beast"]))), 0.3], [$phylum(_templateObject2$w || (_templateObject2$w = _taggedTemplateLiteral(["bug"]))), 0.05], [$phylum(_templateObject3$u || (_templateObject3$u = _taggedTemplateLiteral(["construct"]))), 0.1], [$phylum(_templateObject4$o || (_templateObject4$o = _taggedTemplateLiteral(["demon"]))), 0.4], [$phylum(_templateObject5$m || (_templateObject5$m = _taggedTemplateLiteral(["elf"]))), 0.5], [$phylum(_templateObject6$l || (_templateObject6$l = _taggedTemplateLiteral(["fish"]))), 0.15], [$phylum(_templateObject7$j || (_templateObject7$j = _taggedTemplateLiteral(["goblin"]))), 0.4], [$phylum(_templateObject8$f || (_templateObject8$f = _taggedTemplateLiteral(["hobo"]))), 0.5], [$phylum(_templateObject9$d || (_templateObject9$d = _taggedTemplateLiteral(["humanoid"]))), 0.4], [$phylum(_templateObject0$c || (_templateObject0$c = _taggedTemplateLiteral(["orc"]))), 0.7], [$phylum(_templateObject1$b || (_templateObject1$b = _taggedTemplateLiteral(["penguin"]))), 0.2], [$phylum(_templateObject10$a || (_templateObject10$a = _taggedTemplateLiteral(["pirate"]))), 0.7], [$phylum(_templateObject11$a || (_templateObject11$a = _taggedTemplateLiteral(["dude"]))), 0.5], [$phylum(_templateObject12$a || (_templateObject12$a = _taggedTemplateLiteral(["undead"]))), 0.3], [$phylum(_templateObject13$9 || (_templateObject13$9 = _taggedTemplateLiteral(["weird"]))), 0.2]]);
+var _templateObject$E, _templateObject2$y, _templateObject3$v, _templateObject4$p, _templateObject5$n, _templateObject6$m, _templateObject7$k, _templateObject8$g, _templateObject9$d, _templateObject0$c, _templateObject1$b, _templateObject10$a, _templateObject11$a, _templateObject12$a, _templateObject13$9, _templateObject14$9;
+var BONE_PHYLA = new Map([[$phylum(_templateObject$E || (_templateObject$E = _taggedTemplateLiteral(["beast"]))), 0.3], [$phylum(_templateObject2$y || (_templateObject2$y = _taggedTemplateLiteral(["bug"]))), 0.05], [$phylum(_templateObject3$v || (_templateObject3$v = _taggedTemplateLiteral(["construct"]))), 0.1], [$phylum(_templateObject4$p || (_templateObject4$p = _taggedTemplateLiteral(["demon"]))), 0.4], [$phylum(_templateObject5$n || (_templateObject5$n = _taggedTemplateLiteral(["elf"]))), 0.5], [$phylum(_templateObject6$m || (_templateObject6$m = _taggedTemplateLiteral(["fish"]))), 0.15], [$phylum(_templateObject7$k || (_templateObject7$k = _taggedTemplateLiteral(["goblin"]))), 0.4], [$phylum(_templateObject8$g || (_templateObject8$g = _taggedTemplateLiteral(["hobo"]))), 0.5], [$phylum(_templateObject9$d || (_templateObject9$d = _taggedTemplateLiteral(["humanoid"]))), 0.4], [$phylum(_templateObject0$c || (_templateObject0$c = _taggedTemplateLiteral(["orc"]))), 0.7], [$phylum(_templateObject1$b || (_templateObject1$b = _taggedTemplateLiteral(["penguin"]))), 0.2], [$phylum(_templateObject10$a || (_templateObject10$a = _taggedTemplateLiteral(["pirate"]))), 0.7], [$phylum(_templateObject11$a || (_templateObject11$a = _taggedTemplateLiteral(["dude"]))), 0.5], [$phylum(_templateObject12$a || (_templateObject12$a = _taggedTemplateLiteral(["undead"]))), 0.3], [$phylum(_templateObject13$9 || (_templateObject13$9 = _taggedTemplateLiteral(["weird"]))), 0.2]]);
 /**
  * @returns Whether or not you have the Skeleton of Crimbo Past.
  */
@@ -14373,24 +14373,24 @@ var SkeletonOfCrimboPast = /*#__PURE__*/Object.freeze({
   have: have$c
 });
 
-var _templateObject$C, _templateObject2$v, _templateObject3$t, _templateObject4$n;
+var _templateObject$D, _templateObject2$x, _templateObject3$u, _templateObject4$o;
 /**
  * @returns Whether you `have` the Legendary Seal-Clubbing Club
  */
 function have$b() {
-  return have$1g($item(_templateObject$C || (_templateObject$C = _taggedTemplateLiteral(["legendary seal-clubbing club"]))));
+  return have$1g($item(_templateObject$D || (_templateObject$D = _taggedTemplateLiteral(["legendary seal-clubbing club"]))));
 }
 /**
  * @returns The number of casts of Club 'Em Across the Battlefield available to you right now.
  */
 function clubAcrossBattlefieldAvailable() {
-  return have$b() ? $skill(_templateObject2$v || (_templateObject2$v = _taggedTemplateLiteral(["Club 'Em Across the Battlefield"]))).dailylimit : 0;
+  return have$b() ? $skill(_templateObject2$x || (_templateObject2$x = _taggedTemplateLiteral(["Club 'Em Across the Battlefield"]))).dailylimit : 0;
 }
 /**
  * @returns The number of casts of Club 'Em Into Next Week available to you right now.
  */
 function clubIntoNextWeekAvailable() {
-  return have$b() ? $skill(_templateObject3$t || (_templateObject3$t = _taggedTemplateLiteral(["Club 'Em Into Next Week"]))).dailylimit : 0;
+  return have$b() ? $skill(_templateObject3$u || (_templateObject3$u = _taggedTemplateLiteral(["Club 'Em Into Next Week"]))).dailylimit : 0;
 }
 /**
  * @returns The monster you currently have copied with Club 'Em Into Next Week.
@@ -14408,7 +14408,7 @@ function turnsUntilNextWeekFight() {
  * @returns The number of casts of Club 'Em Back In Time available to you right now.
  */
 function clubBackInTimeAvailable() {
-  return have$b() ? $skill(_templateObject4$n || (_templateObject4$n = _taggedTemplateLiteral(["Club 'Em Back in Time"]))).dailylimit : 0;
+  return have$b() ? $skill(_templateObject4$o || (_templateObject4$o = _taggedTemplateLiteral(["Club 'Em Back in Time"]))).dailylimit : 0;
 }
 
 var LegendarySealClubbingClub = /*#__PURE__*/Object.freeze({
@@ -14421,14 +14421,14 @@ var LegendarySealClubbingClub = /*#__PURE__*/Object.freeze({
   turnsUntilNextWeekFight: turnsUntilNextWeekFight
 });
 
-var _templateObject$B, _templateObject2$u;
+var _templateObject$C, _templateObject2$w;
 /**
  * @returns Whether or not you `have` The Eternity Codpiece
  */
 function have$a() {
-  return have$1g($item(_templateObject$B || (_templateObject$B = _taggedTemplateLiteral(["The Eternity Codpiece"]))));
+  return have$1g($item(_templateObject$C || (_templateObject$C = _taggedTemplateLiteral(["The Eternity Codpiece"]))));
 }
-var SLOTS = Object.freeze($slots(_templateObject2$u || (_templateObject2$u = _taggedTemplateLiteral(["codpiece1, codpiece2, codpiece3, codpiece4, codpiece5"]))));
+var SLOTS = Object.freeze($slots(_templateObject2$w || (_templateObject2$w = _taggedTemplateLiteral(["codpiece1, codpiece2, codpiece3, codpiece4, codpiece5"]))));
 /**
  * @returns An array of the current gems you have equipped in your codpiece, regardless of whether the codpiece is active
  */
@@ -14461,14 +14461,14 @@ var EternityCodpiece = /*#__PURE__*/Object.freeze({
   modifiers: modifiers
 });
 
-var _templateObject$A, _templateObject2$t, _templateObject3$s;
+var _templateObject$B, _templateObject2$v, _templateObject3$t;
 /**
  * @returns Whether you `have` the Cup of 13s.
  */
 function have$9() {
-  return have$1g($item(_templateObject$A || (_templateObject$A = _taggedTemplateLiteral(["Cup of 13s"]))));
+  return have$1g($item(_templateObject$B || (_templateObject$B = _taggedTemplateLiteral(["Cup of 13s"]))));
 }
-var RESULTS = Object.freeze([].concat(_toConsumableArray($stats(_templateObject2$t || (_templateObject2$t = _taggedTemplateLiteral(["Muscle, Mysticality, Moxie"])))), _toConsumableArray($effects(_templateObject3$s || (_templateObject3$s = _taggedTemplateLiteral(["Runneth Over, Runneth On Empty, Runneth Wild, Runneth With The Pack, Runneth a Tight Ship, Runneth a Fever, Runneth Cold, Runneth On Fumes, Runneth For Thy Life, Runneth Into Thine Ex"]))))));
+var RESULTS = Object.freeze([].concat(_toConsumableArray($stats(_templateObject2$v || (_templateObject2$v = _taggedTemplateLiteral(["Muscle, Mysticality, Moxie"])))), _toConsumableArray($effects(_templateObject3$t || (_templateObject3$t = _taggedTemplateLiteral(["Runneth Over, Runneth On Empty, Runneth Wild, Runneth With The Pack, Runneth a Tight Ship, Runneth a Fever, Runneth Cold, Runneth On Fumes, Runneth For Thy Life, Runneth Into Thine Ex"]))))));
 /**
  *
  * @param item The item you're passing into the cup
@@ -14546,9 +14546,9 @@ var CupOfThirteens = /*#__PURE__*/Object.freeze({
   resultFrom: resultFrom
 });
 
-var _templateObject$z, _templateObject2$s, _templateObject3$r;
-var BASIC_FRUIT = $items(_templateObject$z || (_templateObject$z = _taggedTemplateLiteral(["orange, grapefruit, grapes, lemon, lime, papaya, cranberries, strawberry, cherry, kumquat, tangerine, raspberry, kiwi, blackberry, banana, cactus fruit, plum, pear, peach"])));
-var ADVANCED_FRUIT = $items(_templateObject2$s || (_templateObject2$s = _taggedTemplateLiteral(["classic banana, antique watermelon, quince"])));
+var _templateObject$A, _templateObject2$u, _templateObject3$s;
+var BASIC_FRUIT = $items(_templateObject$A || (_templateObject$A = _taggedTemplateLiteral(["orange, grapefruit, grapes, lemon, lime, papaya, cranberries, strawberry, cherry, kumquat, tangerine, raspberry, kiwi, blackberry, banana, cactus fruit, plum, pear, peach"])));
+var ADVANCED_FRUIT = $items(_templateObject2$u || (_templateObject2$u = _taggedTemplateLiteral(["classic banana, antique watermelon, quince"])));
 function getSeed(classId, pathId, daycount) {
   return classId ** 3 + 84 * pathId + 123 * (daycount - 1) + 381;
 }
@@ -14656,7 +14656,7 @@ function laughingStockDrops(maxFights) {
  * @returns Whether or not you `have` The Portable Laughingstock
  */
 function have$8() {
-  return have$1g($item(_templateObject3$r || (_templateObject3$r = _taggedTemplateLiteral(["Portable Laughing Stock"]))));
+  return have$1g($item(_templateObject3$s || (_templateObject3$s = _taggedTemplateLiteral(["Portable Laughing Stock"]))));
 }
 /**
  * @returns Whether or not you can predict the next Portable Laughingstock drop
@@ -14711,16 +14711,16 @@ var LaughingStock = /*#__PURE__*/Object.freeze({
   nextDrop: nextDrop
 });
 
-var _templateObject$y, _templateObject2$r, _templateObject3$q, _templateObject4$m, _templateObject5$l, _templateObject6$k, _templateObject7$i, _templateObject8$e, _templateObject9$c, _templateObject0$b, _templateObject1$a, _templateObject10$9, _templateObject11$9, _templateObject12$9, _templateObject13$8, _templateObject14$8, _templateObject15$8, _templateObject16$8, _templateObject17$8, _templateObject18$8, _templateObject19$8, _templateObject20$8, _templateObject21$8, _templateObject22$8, _templateObject23$8, _templateObject24$8, _templateObject25$8, _templateObject26$8, _templateObject27$8, _templateObject28$8, _templateObject29$8, _templateObject30$7, _templateObject31$7, _templateObject32$6, _templateObject33$6;
-var summonSkill$6 = $skill(_templateObject$y || (_templateObject$y = _taggedTemplateLiteral(["Summon Taffy"])));
+var _templateObject$z, _templateObject2$t, _templateObject3$r, _templateObject4$n, _templateObject5$m, _templateObject6$l, _templateObject7$j, _templateObject8$f, _templateObject9$c, _templateObject0$b, _templateObject1$a, _templateObject10$9, _templateObject11$9, _templateObject12$9, _templateObject13$8, _templateObject14$8, _templateObject15$8, _templateObject16$8, _templateObject17$8, _templateObject18$8, _templateObject19$8, _templateObject20$8, _templateObject21$8, _templateObject22$8, _templateObject23$8, _templateObject24$8, _templateObject25$8, _templateObject26$8, _templateObject27$8, _templateObject28$8, _templateObject29$8, _templateObject30$7, _templateObject31$7, _templateObject32$6, _templateObject33$6;
+var summonSkill$6 = $skill(_templateObject$z || (_templateObject$z = _taggedTemplateLiteral(["Summon Taffy"])));
 /**
  * @returns true if the player can Summon Taffy
  */
 function have$7() {
   return have$1g(summonSkill$6);
 }
-var RED_TAFFY_DROPS = $items(_templateObject2$r || (_templateObject2$r = _taggedTemplateLiteral(["Alewife\u2122 Ale, bazookafish bubble gum, beefy fish meat, dull fish scale, eel battery, eel sauce, glistening fish meat, high-pressure seltzer bottle, imitation crab crate, ink bladder, live nautical mine, Mer-kin healscroll, Mer-kin lunchbox, Mer-kin thingpouch, pufferfish spine, rough fish scale, salinated mint julep, sand dollar, sea lace, seaweed, shark cartilage, slick fish meat, slug of rum, slug of shochu, slug of vodka, soggy seed packet"])));
-var RED_TAFFY_DROP_WEIGHTS = new Map([[$item(_templateObject3$q || (_templateObject3$q = _taggedTemplateLiteral(["Alewife\u2122 Ale"]))), 0.03], [$item(_templateObject4$m || (_templateObject4$m = _taggedTemplateLiteral(["bazookafish bubble gum"]))), 0.03], [$item(_templateObject5$l || (_templateObject5$l = _taggedTemplateLiteral(["beefy fish meat"]))), 0.03], [$item(_templateObject6$k || (_templateObject6$k = _taggedTemplateLiteral(["dull fish scale"]))), 0.0925], [$item(_templateObject7$i || (_templateObject7$i = _taggedTemplateLiteral(["eel battery"]))), 0.03], [$item(_templateObject8$e || (_templateObject8$e = _taggedTemplateLiteral(["eel sauce"]))), 0.03], [$item(_templateObject9$c || (_templateObject9$c = _taggedTemplateLiteral(["glistening fish meat"]))), 0.03], [$item(_templateObject0$b || (_templateObject0$b = _taggedTemplateLiteral(["high-pressure seltzer bottle"]))), 0.03], [$item(_templateObject1$a || (_templateObject1$a = _taggedTemplateLiteral(["imitation crab crate"]))), 0.03], [$item(_templateObject10$9 || (_templateObject10$9 = _taggedTemplateLiteral(["ink bladder"]))), 0.03], [$item(_templateObject11$9 || (_templateObject11$9 = _taggedTemplateLiteral(["live nautical mine"]))), 0.03], [$item(_templateObject12$9 || (_templateObject12$9 = _taggedTemplateLiteral(["Mer-kin healscroll"]))), 0.03], [$item(_templateObject13$8 || (_templateObject13$8 = _taggedTemplateLiteral(["Mer-kin lunchbox"]))), 0.0925], [$item(_templateObject14$8 || (_templateObject14$8 = _taggedTemplateLiteral(["Mer-kin thingpouch"]))), 0.03], [$item(_templateObject15$8 || (_templateObject15$8 = _taggedTemplateLiteral(["pufferfish spine"]))), 0.03], [$item(_templateObject16$8 || (_templateObject16$8 = _taggedTemplateLiteral(["rough fish scale"]))), 0.03], [$item(_templateObject17$8 || (_templateObject17$8 = _taggedTemplateLiteral(["salinated mint julep"]))), 0.03], [$item(_templateObject18$8 || (_templateObject18$8 = _taggedTemplateLiteral(["sand dollar"]))), 0.125], [$item(_templateObject19$8 || (_templateObject19$8 = _taggedTemplateLiteral(["sea lace"]))), 0.03], [$item(_templateObject20$8 || (_templateObject20$8 = _taggedTemplateLiteral(["seaweed"]))), 0.03], [$item(_templateObject21$8 || (_templateObject21$8 = _taggedTemplateLiteral(["shark cartilage"]))), 0.03], [$item(_templateObject22$8 || (_templateObject22$8 = _taggedTemplateLiteral(["slick fish meat"]))), 0.03], [$item(_templateObject23$8 || (_templateObject23$8 = _taggedTemplateLiteral(["slug of rum"]))), 0.03], [$item(_templateObject24$8 || (_templateObject24$8 = _taggedTemplateLiteral(["slug of shochu"]))), 0.03], [$item(_templateObject25$8 || (_templateObject25$8 = _taggedTemplateLiteral(["slug of vodka"]))), 0.03], [$item(_templateObject26$8 || (_templateObject26$8 = _taggedTemplateLiteral(["soggy seed packet"]))), 0.03]]);
+var RED_TAFFY_DROPS = $items(_templateObject2$t || (_templateObject2$t = _taggedTemplateLiteral(["Alewife\u2122 Ale, bazookafish bubble gum, beefy fish meat, dull fish scale, eel battery, eel sauce, glistening fish meat, high-pressure seltzer bottle, imitation crab crate, ink bladder, live nautical mine, Mer-kin healscroll, Mer-kin lunchbox, Mer-kin thingpouch, pufferfish spine, rough fish scale, salinated mint julep, sand dollar, sea lace, seaweed, shark cartilage, slick fish meat, slug of rum, slug of shochu, slug of vodka, soggy seed packet"])));
+var RED_TAFFY_DROP_WEIGHTS = new Map([[$item(_templateObject3$r || (_templateObject3$r = _taggedTemplateLiteral(["Alewife\u2122 Ale"]))), 0.03], [$item(_templateObject4$n || (_templateObject4$n = _taggedTemplateLiteral(["bazookafish bubble gum"]))), 0.03], [$item(_templateObject5$m || (_templateObject5$m = _taggedTemplateLiteral(["beefy fish meat"]))), 0.03], [$item(_templateObject6$l || (_templateObject6$l = _taggedTemplateLiteral(["dull fish scale"]))), 0.0925], [$item(_templateObject7$j || (_templateObject7$j = _taggedTemplateLiteral(["eel battery"]))), 0.03], [$item(_templateObject8$f || (_templateObject8$f = _taggedTemplateLiteral(["eel sauce"]))), 0.03], [$item(_templateObject9$c || (_templateObject9$c = _taggedTemplateLiteral(["glistening fish meat"]))), 0.03], [$item(_templateObject0$b || (_templateObject0$b = _taggedTemplateLiteral(["high-pressure seltzer bottle"]))), 0.03], [$item(_templateObject1$a || (_templateObject1$a = _taggedTemplateLiteral(["imitation crab crate"]))), 0.03], [$item(_templateObject10$9 || (_templateObject10$9 = _taggedTemplateLiteral(["ink bladder"]))), 0.03], [$item(_templateObject11$9 || (_templateObject11$9 = _taggedTemplateLiteral(["live nautical mine"]))), 0.03], [$item(_templateObject12$9 || (_templateObject12$9 = _taggedTemplateLiteral(["Mer-kin healscroll"]))), 0.03], [$item(_templateObject13$8 || (_templateObject13$8 = _taggedTemplateLiteral(["Mer-kin lunchbox"]))), 0.0925], [$item(_templateObject14$8 || (_templateObject14$8 = _taggedTemplateLiteral(["Mer-kin thingpouch"]))), 0.03], [$item(_templateObject15$8 || (_templateObject15$8 = _taggedTemplateLiteral(["pufferfish spine"]))), 0.03], [$item(_templateObject16$8 || (_templateObject16$8 = _taggedTemplateLiteral(["rough fish scale"]))), 0.03], [$item(_templateObject17$8 || (_templateObject17$8 = _taggedTemplateLiteral(["salinated mint julep"]))), 0.03], [$item(_templateObject18$8 || (_templateObject18$8 = _taggedTemplateLiteral(["sand dollar"]))), 0.125], [$item(_templateObject19$8 || (_templateObject19$8 = _taggedTemplateLiteral(["sea lace"]))), 0.03], [$item(_templateObject20$8 || (_templateObject20$8 = _taggedTemplateLiteral(["seaweed"]))), 0.03], [$item(_templateObject21$8 || (_templateObject21$8 = _taggedTemplateLiteral(["shark cartilage"]))), 0.03], [$item(_templateObject22$8 || (_templateObject22$8 = _taggedTemplateLiteral(["slick fish meat"]))), 0.03], [$item(_templateObject23$8 || (_templateObject23$8 = _taggedTemplateLiteral(["slug of rum"]))), 0.03], [$item(_templateObject24$8 || (_templateObject24$8 = _taggedTemplateLiteral(["slug of shochu"]))), 0.03], [$item(_templateObject25$8 || (_templateObject25$8 = _taggedTemplateLiteral(["slug of vodka"]))), 0.03], [$item(_templateObject26$8 || (_templateObject26$8 = _taggedTemplateLiteral(["soggy seed packet"]))), 0.03]]);
 /**
  * @returns map containing the chance of an item to be summoned
  */
@@ -14743,13 +14743,13 @@ var PulledTaffy = /*#__PURE__*/Object.freeze({
   have: have$7
 });
 
-var _templateObject$x, _templateObject2$q, _templateObject3$p, _templateObject4$l, _templateObject5$k, _templateObject6$j, _templateObject7$h, _templateObject8$d, _templateObject9$b, _templateObject0$a, _templateObject1$9;
+var _templateObject$y, _templateObject2$s, _templateObject3$q, _templateObject4$m, _templateObject5$l, _templateObject6$k, _templateObject7$i, _templateObject8$e, _templateObject9$b, _templateObject0$a, _templateObject1$9;
 var FOUNTAIN_OPTIONS = ["Black Rosacea", "Black Rose Guardin'", "Lucky!"];
 /**
  * @returns whether you have the rose garden
  */
 function have$6() {
-  return haveInCampground($item(_templateObject$x || (_templateObject$x = _taggedTemplateLiteral(["black garden rose"])))) || have$1g($item(_templateObject2$q || (_templateObject2$q = _taggedTemplateLiteral(["black garden rose"]))));
+  return haveInCampground($item(_templateObject$y || (_templateObject$y = _taggedTemplateLiteral(["black garden rose"])))) || have$1g($item(_templateObject2$s || (_templateObject2$s = _taggedTemplateLiteral(["black garden rose"]))));
 }
 /**
  * @returns whether you have the rose garden installed
@@ -14776,9 +14776,9 @@ var MISC_PATTERNS = [{
   pattern: /^Leave the garden$/
 }];
 var ITEM_MAP = {
-  incense: $item(_templateObject3$p || (_templateObject3$p = _taggedTemplateLiteral(["clove incense"]))),
-  bowl: $item(_templateObject4$l || (_templateObject4$l = _taggedTemplateLiteral(["black rose bowl"]))),
-  wine: $item(_templateObject5$k || (_templateObject5$k = _taggedTemplateLiteral(["black garden ros\xE9"])))
+  incense: $item(_templateObject3$q || (_templateObject3$q = _taggedTemplateLiteral(["clove incense"]))),
+  bowl: $item(_templateObject4$m || (_templateObject4$m = _taggedTemplateLiteral(["black rose bowl"]))),
+  wine: $item(_templateObject5$l || (_templateObject5$l = _taggedTemplateLiteral(["black garden ros\xE9"])))
 };
 function appendChoice(choices, key, choice) {
   return _objectSpread2(_objectSpread2({}, choices), {}, {
@@ -14879,13 +14879,13 @@ function obtainItems() {
     return obtainedItems;
   });
 }
-var fountainBuffs = new Map([[$effect(_templateObject6$j || (_templateObject6$j = _taggedTemplateLiteral(["Black Rosacea"]))), {
+var fountainBuffs = new Map([[$effect(_templateObject6$k || (_templateObject6$k = _taggedTemplateLiteral(["Black Rosacea"]))), {
   canAcquire: () => require$$0.myMeat() >= 1,
   option: 1
-}], [$effect(_templateObject7$h || (_templateObject7$h = _taggedTemplateLiteral(["Black Rose Guardin'"]))), {
+}], [$effect(_templateObject7$i || (_templateObject7$i = _taggedTemplateLiteral(["Black Rose Guardin'"]))), {
   canAcquire: () => require$$0.myMeat() >= 1000,
   option: 2
-}], [$effect(_templateObject8$d || (_templateObject8$d = _taggedTemplateLiteral(["Lucky!"]))), {
+}], [$effect(_templateObject8$e || (_templateObject8$e = _taggedTemplateLiteral(["Lucky!"]))), {
   canAcquire: () => !have$1g($effect(_templateObject9$b || (_templateObject9$b = _taggedTemplateLiteral(["Lucky!"])))) && require$$0.itemAmount($item(_templateObject0$a || (_templateObject0$a = _taggedTemplateLiteral(["black rose pentacle"])))) > 0,
   option: 3
 }]]);
@@ -15010,10 +15010,10 @@ function couldUseSpookyPuttySheet() {
 }
 var SpookyPuttySheet = new Copier(() => couldUseSpookyPuttySheet(), () => prepareSpookyPuttySheet(), () => couldUseSpookyPuttySheet(), () => getSpookyPuttySheetMonster(), () => useSpookyPuttySheet());
 
-var _templateObject$w, _templateObject2$p, _templateObject3$o, _templateObject4$k, _templateObject5$j, _templateObject6$i, _templateObject7$g;
-var summonSkill$5 = $skill(_templateObject$w || (_templateObject$w = _taggedTemplateLiteral(["Summon Candy Heart"])));
+var _templateObject$x, _templateObject2$r, _templateObject3$p, _templateObject4$l, _templateObject5$k, _templateObject6$j, _templateObject7$h;
+var summonSkill$5 = $skill(_templateObject$x || (_templateObject$x = _taggedTemplateLiteral(["Summon Candy Heart"])));
 var libramChance$2 = 1.0 / 6;
-var libramExpected$3 = new Map([[$item(_templateObject2$p || (_templateObject2$p = _taggedTemplateLiteral(["green candy heart"]))), libramChance$2], [$item(_templateObject3$o || (_templateObject3$o = _taggedTemplateLiteral(["lavender candy heart"]))), libramChance$2], [$item(_templateObject4$k || (_templateObject4$k = _taggedTemplateLiteral(["orange candy heart"]))), libramChance$2], [$item(_templateObject5$j || (_templateObject5$j = _taggedTemplateLiteral(["pink candy heart"]))), libramChance$2], [$item(_templateObject6$i || (_templateObject6$i = _taggedTemplateLiteral(["white candy heart"]))), libramChance$2], [$item(_templateObject7$g || (_templateObject7$g = _taggedTemplateLiteral(["yellow candy heart"]))), libramChance$2]]);
+var libramExpected$3 = new Map([[$item(_templateObject2$r || (_templateObject2$r = _taggedTemplateLiteral(["green candy heart"]))), libramChance$2], [$item(_templateObject3$p || (_templateObject3$p = _taggedTemplateLiteral(["lavender candy heart"]))), libramChance$2], [$item(_templateObject4$l || (_templateObject4$l = _taggedTemplateLiteral(["orange candy heart"]))), libramChance$2], [$item(_templateObject5$k || (_templateObject5$k = _taggedTemplateLiteral(["pink candy heart"]))), libramChance$2], [$item(_templateObject6$j || (_templateObject6$j = _taggedTemplateLiteral(["white candy heart"]))), libramChance$2], [$item(_templateObject7$h || (_templateObject7$h = _taggedTemplateLiteral(["yellow candy heart"]))), libramChance$2]]);
 /**
  * @returns true if the player can Summon Candy Heart
  */
@@ -15027,8 +15027,8 @@ function expected$5() {
   return libramExpected$3;
 }
 
-var _templateObject$v, _templateObject2$o, _templateObject3$n, _templateObject4$j, _templateObject5$i, _templateObject6$h, _templateObject7$f;
-var summonSkill$4 = $skill(_templateObject$v || (_templateObject$v = _taggedTemplateLiteral(["Summon Party Favor"])));
+var _templateObject$w, _templateObject2$q, _templateObject3$o, _templateObject4$k, _templateObject5$j, _templateObject6$i, _templateObject7$g;
+var summonSkill$4 = $skill(_templateObject$w || (_templateObject$w = _taggedTemplateLiteral(["Summon Party Favor"])));
 /**
  * @returns true if the player can Summon Party Favors
  */
@@ -15043,13 +15043,13 @@ function expected$4() {
   var totalRareChance = 1.0 / 2 ** (rareSummons + 1);
   var commonChance = (1.0 - totalRareChance) / 3;
   var rareChance = totalRareChance / 3;
-  return new Map([[$item(_templateObject2$o || (_templateObject2$o = _taggedTemplateLiteral(["divine blowout"]))), commonChance], [$item(_templateObject3$n || (_templateObject3$n = _taggedTemplateLiteral(["divine can of silly string"]))), commonChance], [$item(_templateObject4$j || (_templateObject4$j = _taggedTemplateLiteral(["divine noisemaker"]))), commonChance], [$item(_templateObject5$i || (_templateObject5$i = _taggedTemplateLiteral(["divine champagne flute"]))), rareChance], [$item(_templateObject6$h || (_templateObject6$h = _taggedTemplateLiteral(["divine champagne popper"]))), rareChance], [$item(_templateObject7$f || (_templateObject7$f = _taggedTemplateLiteral(["divine cracker"]))), rareChance]]);
+  return new Map([[$item(_templateObject2$q || (_templateObject2$q = _taggedTemplateLiteral(["divine blowout"]))), commonChance], [$item(_templateObject3$o || (_templateObject3$o = _taggedTemplateLiteral(["divine can of silly string"]))), commonChance], [$item(_templateObject4$k || (_templateObject4$k = _taggedTemplateLiteral(["divine noisemaker"]))), commonChance], [$item(_templateObject5$j || (_templateObject5$j = _taggedTemplateLiteral(["divine champagne flute"]))), rareChance], [$item(_templateObject6$i || (_templateObject6$i = _taggedTemplateLiteral(["divine champagne popper"]))), rareChance], [$item(_templateObject7$g || (_templateObject7$g = _taggedTemplateLiteral(["divine cracker"]))), rareChance]]);
 }
 
-var _templateObject$u, _templateObject2$n, _templateObject3$m, _templateObject4$i, _templateObject5$h, _templateObject6$g, _templateObject7$e;
-var summonSkill$3 = $skill(_templateObject$u || (_templateObject$u = _taggedTemplateLiteral(["Summon Love Song"])));
+var _templateObject$v, _templateObject2$p, _templateObject3$n, _templateObject4$j, _templateObject5$i, _templateObject6$h, _templateObject7$f;
+var summonSkill$3 = $skill(_templateObject$v || (_templateObject$v = _taggedTemplateLiteral(["Summon Love Song"])));
 var libramChance$1 = 1.0 / 6;
-var libramExpected$2 = new Map([[$item(_templateObject2$n || (_templateObject2$n = _taggedTemplateLiteral(["love song of disturbing obsession"]))), libramChance$1], [$item(_templateObject3$m || (_templateObject3$m = _taggedTemplateLiteral(["love song of icy revenge"]))), libramChance$1], [$item(_templateObject4$i || (_templateObject4$i = _taggedTemplateLiteral(["love song of naughty innuendo"]))), libramChance$1], [$item(_templateObject5$h || (_templateObject5$h = _taggedTemplateLiteral(["love song of smoldering passion"]))), libramChance$1], [$item(_templateObject6$g || (_templateObject6$g = _taggedTemplateLiteral(["love song of sugary cuteness"]))), libramChance$1], [$item(_templateObject7$e || (_templateObject7$e = _taggedTemplateLiteral(["love song of vague ambiguity"]))), libramChance$1]]);
+var libramExpected$2 = new Map([[$item(_templateObject2$p || (_templateObject2$p = _taggedTemplateLiteral(["love song of disturbing obsession"]))), libramChance$1], [$item(_templateObject3$n || (_templateObject3$n = _taggedTemplateLiteral(["love song of icy revenge"]))), libramChance$1], [$item(_templateObject4$j || (_templateObject4$j = _taggedTemplateLiteral(["love song of naughty innuendo"]))), libramChance$1], [$item(_templateObject5$i || (_templateObject5$i = _taggedTemplateLiteral(["love song of smoldering passion"]))), libramChance$1], [$item(_templateObject6$h || (_templateObject6$h = _taggedTemplateLiteral(["love song of sugary cuteness"]))), libramChance$1], [$item(_templateObject7$f || (_templateObject7$f = _taggedTemplateLiteral(["love song of vague ambiguity"]))), libramChance$1]]);
 /**
  * @returns true if the player can Summon Love Song
  */
@@ -15063,8 +15063,8 @@ function expected$3() {
   return libramExpected$2;
 }
 
-var _templateObject$t, _templateObject2$m, _templateObject3$l;
-var summonSkill$2 = $skill(_templateObject$t || (_templateObject$t = _taggedTemplateLiteral(["Summon BRICKOs"])));
+var _templateObject$u, _templateObject2$o, _templateObject3$m;
+var summonSkill$2 = $skill(_templateObject$u || (_templateObject$u = _taggedTemplateLiteral(["Summon BRICKOs"])));
 /**
  * @returns true if the player can Summon BRICKOs
  */
@@ -15077,13 +15077,13 @@ function have$2() {
 function expected$2() {
   var eyeSummons = get$2("_brickoEyeSummons");
   var eyeChance = eyeSummons === 3 ? 0.0 : eyeSummons === 0 ? 0.5 : 1.0 / 3.0;
-  return new Map([[$item(_templateObject2$m || (_templateObject2$m = _taggedTemplateLiteral(["BRICKO eye brick"]))), eyeChance], [$item(_templateObject3$l || (_templateObject3$l = _taggedTemplateLiteral(["BRICKO brick"]))), 3.0 - eyeChance]]);
+  return new Map([[$item(_templateObject2$o || (_templateObject2$o = _taggedTemplateLiteral(["BRICKO eye brick"]))), eyeChance], [$item(_templateObject3$m || (_templateObject3$m = _taggedTemplateLiteral(["BRICKO brick"]))), 3.0 - eyeChance]]);
 }
 
-var _templateObject$s, _templateObject2$l, _templateObject3$k, _templateObject4$h, _templateObject5$g, _templateObject6$f, _templateObject7$d;
-var summonSkill$1 = $skill(_templateObject$s || (_templateObject$s = _taggedTemplateLiteral(["Summon Dice"])));
+var _templateObject$t, _templateObject2$n, _templateObject3$l, _templateObject4$i, _templateObject5$h, _templateObject6$g, _templateObject7$e;
+var summonSkill$1 = $skill(_templateObject$t || (_templateObject$t = _taggedTemplateLiteral(["Summon Dice"])));
 var libramChance = 1.0 / 6;
-var libramExpected$1 = new Map([[$item(_templateObject2$l || (_templateObject2$l = _taggedTemplateLiteral(["d4"]))), libramChance], [$item(_templateObject3$k || (_templateObject3$k = _taggedTemplateLiteral(["d6"]))), libramChance], [$item(_templateObject4$h || (_templateObject4$h = _taggedTemplateLiteral(["d8"]))), libramChance], [$item(_templateObject5$g || (_templateObject5$g = _taggedTemplateLiteral(["d10"]))), libramChance], [$item(_templateObject6$f || (_templateObject6$f = _taggedTemplateLiteral(["d12"]))), libramChance], [$item(_templateObject7$d || (_templateObject7$d = _taggedTemplateLiteral(["d20"]))), libramChance]]);
+var libramExpected$1 = new Map([[$item(_templateObject2$n || (_templateObject2$n = _taggedTemplateLiteral(["d4"]))), libramChance], [$item(_templateObject3$l || (_templateObject3$l = _taggedTemplateLiteral(["d6"]))), libramChance], [$item(_templateObject4$i || (_templateObject4$i = _taggedTemplateLiteral(["d8"]))), libramChance], [$item(_templateObject5$h || (_templateObject5$h = _taggedTemplateLiteral(["d10"]))), libramChance], [$item(_templateObject6$g || (_templateObject6$g = _taggedTemplateLiteral(["d12"]))), libramChance], [$item(_templateObject7$e || (_templateObject7$e = _taggedTemplateLiteral(["d20"]))), libramChance]]);
 /**
  * @returns true if the player can Summon Dice
  */
@@ -15097,11 +15097,11 @@ function expected$1() {
   return libramExpected$1;
 }
 
-var _templateObject$r, _templateObject2$k, _templateObject3$j, _templateObject4$g, _templateObject5$f, _templateObject6$e, _templateObject7$c, _templateObject8$c, _templateObject9$a, _templateObject0$9;
-var summonSkill = $skill(_templateObject$r || (_templateObject$r = _taggedTemplateLiteral(["Summon Resolutions"])));
+var _templateObject$s, _templateObject2$m, _templateObject3$k, _templateObject4$h, _templateObject5$g, _templateObject6$f, _templateObject7$d, _templateObject8$d, _templateObject9$a, _templateObject0$9;
+var summonSkill = $skill(_templateObject$s || (_templateObject$s = _taggedTemplateLiteral(["Summon Resolutions"])));
 var commonChance = 0.98 / 6;
 var rareChance = 0.02 / 3;
-var libramExpected = new Map([[$item(_templateObject2$k || (_templateObject2$k = _taggedTemplateLiteral(["resolution: be feistier"]))), commonChance], [$item(_templateObject3$j || (_templateObject3$j = _taggedTemplateLiteral(["resolution: be happier"]))), commonChance], [$item(_templateObject4$g || (_templateObject4$g = _taggedTemplateLiteral(["resolution: be sexier"]))), commonChance], [$item(_templateObject5$f || (_templateObject5$f = _taggedTemplateLiteral(["resolution: be smarter"]))), commonChance], [$item(_templateObject6$e || (_templateObject6$e = _taggedTemplateLiteral(["resolution: be stronger"]))), commonChance], [$item(_templateObject7$c || (_templateObject7$c = _taggedTemplateLiteral(["resolution: be wealthier"]))), commonChance], [$item(_templateObject8$c || (_templateObject8$c = _taggedTemplateLiteral(["resolution: be kinder"]))), rareChance], [$item(_templateObject9$a || (_templateObject9$a = _taggedTemplateLiteral(["resolution: be luckier"]))), rareChance], [$item(_templateObject0$9 || (_templateObject0$9 = _taggedTemplateLiteral(["resolution: be more adventurous"]))), rareChance]]);
+var libramExpected = new Map([[$item(_templateObject2$m || (_templateObject2$m = _taggedTemplateLiteral(["resolution: be feistier"]))), commonChance], [$item(_templateObject3$k || (_templateObject3$k = _taggedTemplateLiteral(["resolution: be happier"]))), commonChance], [$item(_templateObject4$h || (_templateObject4$h = _taggedTemplateLiteral(["resolution: be sexier"]))), commonChance], [$item(_templateObject5$g || (_templateObject5$g = _taggedTemplateLiteral(["resolution: be smarter"]))), commonChance], [$item(_templateObject6$f || (_templateObject6$f = _taggedTemplateLiteral(["resolution: be stronger"]))), commonChance], [$item(_templateObject7$d || (_templateObject7$d = _taggedTemplateLiteral(["resolution: be wealthier"]))), commonChance], [$item(_templateObject8$d || (_templateObject8$d = _taggedTemplateLiteral(["resolution: be kinder"]))), rareChance], [$item(_templateObject9$a || (_templateObject9$a = _taggedTemplateLiteral(["resolution: be luckier"]))), rareChance], [$item(_templateObject0$9 || (_templateObject0$9 = _taggedTemplateLiteral(["resolution: be more adventurous"]))), rareChance]]);
 /**
  * @returns Whether the player can Summon Resolutions
  */
@@ -15115,7 +15115,7 @@ function expected() {
   return libramExpected;
 }
 
-var _templateObject$q, _templateObject2$j, _templateObject3$i, _templateObject4$f, _templateObject5$e, _templateObject6$d, _templateObject7$b, _templateObject8$b, _templateObject9$9, _templateObject0$8, _templateObject1$8, _templateObject10$8, _templateObject11$8, _templateObject12$8;
+var _templateObject$r, _templateObject2$l, _templateObject3$j, _templateObject4$g, _templateObject5$f, _templateObject6$e, _templateObject7$c, _templateObject8$c, _templateObject9$9, _templateObject0$8, _templateObject1$8, _templateObject10$8, _templateObject11$8, _templateObject12$8;
 /**
  *
  * @param summonSkill The libram summoning skill
@@ -15123,19 +15123,19 @@ var _templateObject$q, _templateObject2$j, _templateObject3$i, _templateObject4$
  */
 function expectedLibramSummon(summonSkill) {
   switch (summonSkill) {
-    case $skill(_templateObject$q || (_templateObject$q = _taggedTemplateLiteral(["Summon Candy Heart"]))):
+    case $skill(_templateObject$r || (_templateObject$r = _taggedTemplateLiteral(["Summon Candy Heart"]))):
       return expected$5();
-    case $skill(_templateObject2$j || (_templateObject2$j = _taggedTemplateLiteral(["Summon Party Favor"]))):
+    case $skill(_templateObject2$l || (_templateObject2$l = _taggedTemplateLiteral(["Summon Party Favor"]))):
       return expected$4();
-    case $skill(_templateObject3$i || (_templateObject3$i = _taggedTemplateLiteral(["Summon Love Song"]))):
+    case $skill(_templateObject3$j || (_templateObject3$j = _taggedTemplateLiteral(["Summon Love Song"]))):
       return expected$3();
-    case $skill(_templateObject4$f || (_templateObject4$f = _taggedTemplateLiteral(["Summon BRICKOs"]))):
+    case $skill(_templateObject4$g || (_templateObject4$g = _taggedTemplateLiteral(["Summon BRICKOs"]))):
       return expected$2();
-    case $skill(_templateObject5$e || (_templateObject5$e = _taggedTemplateLiteral(["Summon Dice"]))):
+    case $skill(_templateObject5$f || (_templateObject5$f = _taggedTemplateLiteral(["Summon Dice"]))):
       return expected$1();
-    case $skill(_templateObject6$d || (_templateObject6$d = _taggedTemplateLiteral(["Summon Resolutions"]))):
+    case $skill(_templateObject6$e || (_templateObject6$e = _taggedTemplateLiteral(["Summon Resolutions"]))):
       return expected();
-    case $skill(_templateObject7$b || (_templateObject7$b = _taggedTemplateLiteral(["Summon Taffy"]))):
+    case $skill(_templateObject7$c || (_templateObject7$c = _taggedTemplateLiteral(["Summon Taffy"]))):
       return expected$6();
   }
   return new Map();
@@ -15147,7 +15147,7 @@ function expectedLibramSummon(summonSkill) {
 function possibleLibramSummons() {
   var results = new Map();
   if (have$5()) {
-    results.set($skill(_templateObject8$b || (_templateObject8$b = _taggedTemplateLiteral(["Summon Candy Heart"]))), expected$5());
+    results.set($skill(_templateObject8$c || (_templateObject8$c = _taggedTemplateLiteral(["Summon Candy Heart"]))), expected$5());
   }
   if (have$4()) {
     results.set($skill(_templateObject9$9 || (_templateObject9$9 = _taggedTemplateLiteral(["Summon Party Favor"]))), expected$4());
@@ -15189,7 +15189,7 @@ function bestLibramToCast() {
   })[0];
 }
 
-var _templateObject$p, _templateObject2$i, _templateObject3$h, _templateObject4$e, _templateObject5$d, _templateObject6$c, _templateObject7$a, _templateObject8$a, _templateObject9$8;
+var _templateObject$q, _templateObject2$k, _templateObject3$i, _templateObject4$f, _templateObject5$e, _templateObject6$d, _templateObject7$b, _templateObject8$b, _templateObject9$8;
 var Lifestyle;
 (function (Lifestyle) {
   Lifestyle[Lifestyle["casual"] = 1] = "casual";
@@ -15273,11 +15273,11 @@ function inputToMoonId(moon, playerClass) {
   if (typeof moon === "number") return moon;
   var offset = () => {
     switch (playerClass.primestat) {
-      case $stat(_templateObject$p || (_templateObject$p = _taggedTemplateLiteral(["Muscle"]))):
+      case $stat(_templateObject$q || (_templateObject$q = _taggedTemplateLiteral(["Muscle"]))):
         return 0;
-      case $stat(_templateObject2$i || (_templateObject2$i = _taggedTemplateLiteral(["Mysticality"]))):
+      case $stat(_templateObject2$k || (_templateObject2$k = _taggedTemplateLiteral(["Mysticality"]))):
         return 1;
-      case $stat(_templateObject3$h || (_templateObject3$h = _taggedTemplateLiteral(["Moxie"]))):
+      case $stat(_templateObject3$i || (_templateObject3$i = _taggedTemplateLiteral(["Moxie"]))):
         return 2;
       default:
         throw new AscendError("unknown prime stat for ".concat(playerClass));
@@ -15334,8 +15334,8 @@ function isInValhalla() {
 function ascend$1(options) {
   var DEFAULT_OPTIONS = {
     kolGender: get$2("defaultGenderOverride", "female") === "male" ? KolGender.male : KolGender.female,
-    consumable: $item(_templateObject4$e || (_templateObject4$e = _taggedTemplateLiteral(["astral six-pack"]))),
-    pet: $item(_templateObject5$d || (_templateObject5$d = _taggedTemplateLiteral(["none"])))
+    consumable: $item(_templateObject4$f || (_templateObject4$f = _taggedTemplateLiteral(["astral six-pack"]))),
+    pet: $item(_templateObject5$e || (_templateObject5$e = _taggedTemplateLiteral(["none"])))
   };
   var prunedOptions = Object.fromEntries(Object.entries(options).filter(_ref3 => {
     var _ref4 = _slicedToArray(_ref3, 2),
@@ -15357,10 +15357,10 @@ function ascend$1(options) {
   if (path.id < 0) throw new AscendError("Invalid path: ".concat(path, "!"));
   var moonId = inputToMoonId(moon, playerClass);
   if (moonId < 1 || moonId > 9) throw new Error("Invalid moon ".concat(moon));
-  if (!$items(_templateObject6$c || (_templateObject6$c = _taggedTemplateLiteral(["none, astral six-pack, astral hot dog dinner, [10882]carton of astral energy drinks"]))).includes(consumable)) {
+  if (!$items(_templateObject6$d || (_templateObject6$d = _taggedTemplateLiteral(["none, astral six-pack, astral hot dog dinner, [10882]carton of astral energy drinks"]))).includes(consumable)) {
     throw new AscendError("Invalid astral consumable: ".concat(consumable));
   }
-  if (!$items(_templateObject7$a || (_templateObject7$a = _taggedTemplateLiteral(["none, astral bludgeon, astral shield, astral chapeau, astral bracer, astral longbow, astral shorts, astral mace, astral trousers, astral ring, astral statuette, astral pistol, astral mask, astral pet sweater, astral shirt, astral belt"]))).includes(pet)) {
+  if (!$items(_templateObject7$b || (_templateObject7$b = _taggedTemplateLiteral(["none, astral bludgeon, astral shield, astral chapeau, astral bracer, astral longbow, astral shorts, astral mace, astral trousers, astral ring, astral statuette, astral pistol, astral mask, astral pet sweater, astral shirt, astral belt"]))).includes(pet)) {
     throw new AscendError("Invalid astral pet: ".concat(pet));
   }
   var unownedSkills = _toConsumableArray((permOptions === null || permOptions === void 0 ? void 0 : permOptions.permSkills.keys()) ?? []).filter(skill => !require$$0.haveSkill(skill));
@@ -15378,7 +15378,7 @@ function ascend$1(options) {
     throw new AscendError("Failed to ascend--do you have a pending trade offer?");
   }
   require$$0.visitUrl("afterlife.php?action=pearlygates");
-  if (consumable !== $item(_templateObject8$a || (_templateObject8$a = _taggedTemplateLiteral(["none"])))) {
+  if (consumable !== $item(_templateObject8$b || (_templateObject8$b = _taggedTemplateLiteral(["none"])))) {
     require$$0.visitUrl("afterlife.php?action=buydeli&whichitem=".concat(consumable.id));
   }
   if (pet !== $item(_templateObject9$8 || (_templateObject9$8 = _taggedTemplateLiteral(["none"])))) {
@@ -19019,14 +19019,14 @@ function bulkSell(coinmaster, items) {
   return require$$0.batchClose();
 }
 
-var _templateObject$o, _templateObject2$h, _templateObject3$g, _templateObject4$d, _templateObject5$c, _templateObject6$b, _templateObject7$9, _templateObject8$9;
+var _templateObject$p, _templateObject2$j, _templateObject3$h, _templateObject4$e, _templateObject5$d, _templateObject6$c, _templateObject7$a, _templateObject8$a;
 /**
  * Cast Rain Man and fight the target monster
  * @param target the monster to fight
  */
 function rainMan(target) {
   if (canRainMan(target)) {
-    withChoice(970, "1&whichmonster=".concat(target.id), () => require$$0.useSkill(1, $skill(_templateObject$o || (_templateObject$o = _taggedTemplateLiteral(["Rain Man"])))));
+    withChoice(970, "1&whichmonster=".concat(target.id), () => require$$0.useSkill(1, $skill(_templateObject$p || (_templateObject$p = _taggedTemplateLiteral(["Rain Man"])))));
   }
 }
 /**
@@ -19035,7 +19035,7 @@ function rainMan(target) {
  * @returns true if you can summon the target monster, false otherwise
  */
 function canRainMan(target) {
-  if (!have$1g($skill(_templateObject2$h || (_templateObject2$h = _taggedTemplateLiteral(["Rain Man"])))) ||
+  if (!have$1g($skill(_templateObject2$j || (_templateObject2$j = _taggedTemplateLiteral(["Rain Man"])))) ||
   // having the skill implies you are in heavy rains path
   require$$0.myRain() < 50 || !target.copyable || target.id < 0) {
     return false;
@@ -19043,7 +19043,7 @@ function canRainMan(target) {
   if (require$$0.monsterFactoidsAvailable(target, false) > 0) {
     return true;
   }
-  var page = withChoice(970, 2, () => require$$0.visitUrl("runskillz.php?pwd&action=Skillz&whichskill=".concat($skill(_templateObject3$g || (_templateObject3$g = _taggedTemplateLiteral(["Rain Man"]))).id, "&quantity=1")));
+  var page = withChoice(970, 2, () => require$$0.visitUrl("runskillz.php?pwd&action=Skillz&whichskill=".concat($skill(_templateObject3$h || (_templateObject3$h = _taggedTemplateLiteral(["Rain Man"]))).id, "&quantity=1")));
   return page.indexOf("<option value=".concat(target.id, ">")) > 0;
 }
 var RAIN_MONSTER_WINDOW_BEGIN = "Rain Monster window begin";
@@ -19061,16 +19061,16 @@ function expectedWanderer(location) {
   if (waterLevel > 1 && waterLevel < 6) {
     return wanderers[waterLevel - 1];
   } else if (waterLevel === 6 && location.environment === "underground") {
-    return $monster(_templateObject4$d || (_templateObject4$d = _taggedTemplateLiteral(["giant tardigrade"])));
+    return $monster(_templateObject4$e || (_templateObject4$e = _taggedTemplateLiteral(["giant tardigrade"])));
   } else if (waterLevel === 6 && location.environment === "indoor") {
-    return $monster(_templateObject5$c || (_templateObject5$c = _taggedTemplateLiteral(["aquaconda"])));
+    return $monster(_templateObject5$d || (_templateObject5$d = _taggedTemplateLiteral(["aquaconda"])));
   } else if (waterLevel === 6 && location.environment === "outdoor") {
-    return $monster(_templateObject6$b || (_templateObject6$b = _taggedTemplateLiteral(["storm cow"])));
+    return $monster(_templateObject6$c || (_templateObject6$c = _taggedTemplateLiteral(["storm cow"])));
   } else {
-    return $monster(_templateObject7$9 || (_templateObject7$9 = _taggedTemplateLiteral(["giant isopod"])));
+    return $monster(_templateObject7$a || (_templateObject7$a = _taggedTemplateLiteral(["giant isopod"])));
   }
 }
-var path$1 = $path(_templateObject8$9 || (_templateObject8$9 = _taggedTemplateLiteral(["Heavy Rains"])));
+var path$1 = $path(_templateObject8$a || (_templateObject8$a = _taggedTemplateLiteral(["Heavy Rains"])));
 
 var HeavyRains = /*#__PURE__*/Object.freeze({
   __proto__: null,
@@ -19083,10 +19083,10 @@ var HeavyRains = /*#__PURE__*/Object.freeze({
   wanderers: wanderers
 });
 
-var _templateObject$n, _templateObject2$g, _templateObject3$f, _templateObject4$c, _templateObject5$b, _templateObject6$a, _CommunityService, _templateObject7$8, _templateObject8$8, _templateObject9$7, _templateObject0$7, _templateObject1$7, _templateObject10$7, _templateObject11$7, _templateObject12$7, _templateObject13$7, _templateObject14$7, _templateObject15$7, _templateObject16$7, _templateObject17$7, _templateObject18$7, _templateObject19$7, _templateObject20$7, _templateObject21$7, _templateObject22$7, _templateObject23$7, _templateObject24$7, _templateObject25$7, _templateObject26$7, _templateObject27$7, _templateObject28$7, _templateObject29$7;
-var thralls = new Map([[$stat(_templateObject$n || (_templateObject$n = _taggedTemplateLiteral(["muscle"]))), $thrall(_templateObject2$g || (_templateObject2$g = _taggedTemplateLiteral(["Elbow Macaroni"])))], [$stat(_templateObject3$f || (_templateObject3$f = _taggedTemplateLiteral(["moxie"]))), $thrall(_templateObject4$c || (_templateObject4$c = _taggedTemplateLiteral(["Penne Dreadful"])))]]);
+var _templateObject$o, _templateObject2$i, _templateObject3$g, _templateObject4$d, _templateObject5$c, _templateObject6$b, _CommunityService, _templateObject7$9, _templateObject8$9, _templateObject9$7, _templateObject0$7, _templateObject1$7, _templateObject10$7, _templateObject11$7, _templateObject12$7, _templateObject13$7, _templateObject14$7, _templateObject15$7, _templateObject16$7, _templateObject17$7, _templateObject18$7, _templateObject19$7, _templateObject20$7, _templateObject21$7, _templateObject22$7, _templateObject23$7, _templateObject24$7, _templateObject25$7, _templateObject26$7, _templateObject27$7, _templateObject28$7, _templateObject29$7;
+var thralls = new Map([[$stat(_templateObject$o || (_templateObject$o = _taggedTemplateLiteral(["muscle"]))), $thrall(_templateObject2$i || (_templateObject2$i = _taggedTemplateLiteral(["Elbow Macaroni"])))], [$stat(_templateObject3$g || (_templateObject3$g = _taggedTemplateLiteral(["moxie"]))), $thrall(_templateObject4$d || (_templateObject4$d = _taggedTemplateLiteral(["Penne Dreadful"])))]]);
 var statCommunityServicePredictor = stat => {
-  return () => 60 - Math.floor(1 / 30 * (require$$0.myBuffedstat(stat) - require$$0.myBasestat(thralls.get(stat) === require$$0.myThrall() && !have$1g($effect(_templateObject5$b || (_templateObject5$b = _taggedTemplateLiteral(["Expert Oiliness"])))) ? $stat(_templateObject6$a || (_templateObject6$a = _taggedTemplateLiteral(["mysticality"]))) : stat)));
+  return () => 60 - Math.floor(1 / 30 * (require$$0.myBuffedstat(stat) - require$$0.myBasestat(thralls.get(stat) === require$$0.myThrall() && !have$1g($effect(_templateObject5$c || (_templateObject5$c = _taggedTemplateLiteral(["Expert Oiliness"])))) ? $stat(_templateObject6$b || (_templateObject6$b = _taggedTemplateLiteral(["mysticality"]))) : stat)));
 };
 var visitCouncil = () => require$$0.visitUrl("council.php");
 // Use the object arg for situations like Raw Combat Rate
@@ -19366,8 +19366,8 @@ var CommunityService = /*#__PURE__*/function () {
 _CommunityService = CommunityService;
 _defineProperty(CommunityService, "taskTimers", new Map());
 _defineProperty(CommunityService, "log", {});
-_defineProperty(CommunityService, "HP", new _CommunityService(1, "HP", "Donate Blood", () => 60 - Math.floor((require$$0.myMaxhp() - require$$0.myBuffedstat($stat(_templateObject7$8 || (_templateObject7$8 = _taggedTemplateLiteral(["muscle"])))) - 3) / 30), new Requirement(["HP"], {})));
-_defineProperty(CommunityService, "Muscle", new _CommunityService(2, "Muscle", "Feed The Children", statCommunityServicePredictor($stat(_templateObject8$8 || (_templateObject8$8 = _taggedTemplateLiteral(["Muscle"])))), new Requirement(["Muscle"], {})));
+_defineProperty(CommunityService, "HP", new _CommunityService(1, "HP", "Donate Blood", () => 60 - Math.floor((require$$0.myMaxhp() - require$$0.myBuffedstat($stat(_templateObject7$9 || (_templateObject7$9 = _taggedTemplateLiteral(["muscle"])))) - 3) / 30), new Requirement(["HP"], {})));
+_defineProperty(CommunityService, "Muscle", new _CommunityService(2, "Muscle", "Feed The Children", statCommunityServicePredictor($stat(_templateObject8$9 || (_templateObject8$9 = _taggedTemplateLiteral(["Muscle"])))), new Requirement(["Muscle"], {})));
 _defineProperty(CommunityService, "Mysticality", new _CommunityService(3, "Mysticality", "Build Playground Mazes", statCommunityServicePredictor($stat(_templateObject9$7 || (_templateObject9$7 = _taggedTemplateLiteral(["Mysticality"])))), new Requirement(["Mysticality"], {})));
 _defineProperty(CommunityService, "Moxie", new _CommunityService(4, "Moxie", "Feed Conspirators", statCommunityServicePredictor($stat(_templateObject0$7 || (_templateObject0$7 = _taggedTemplateLiteral(["Moxie"])))), new Requirement(["Moxie"], {})));
 _defineProperty(CommunityService, "FamiliarWeight", new _CommunityService(5, "Familiar Weight", "Breed More Collies", function () {
@@ -19436,7 +19436,7 @@ _defineProperty(CommunityService, "donate", () => {
 });
 _defineProperty(CommunityService, "path", $path(_templateObject29$7 || (_templateObject29$7 = _taggedTemplateLiteral(["Community Service"]))));
 
-var _templateObject$m;
+var _templateObject$n;
 /**
  * Visits the Cooling Tank on level 8 of the Fallout shelter to gain 300 rads
  */
@@ -19455,7 +19455,7 @@ function spa() {
 function chronoLab() {
   require$$0.visitUrl("place.php?whichplace=falloutshelter&action=vault5");
 }
-var path = $path(_templateObject$m || (_templateObject$m = _taggedTemplateLiteral(["Nuclear Autumn"])));
+var path = $path(_templateObject$n || (_templateObject$n = _taggedTemplateLiteral(["Nuclear Autumn"])));
 
 var NuclearAutumn = /*#__PURE__*/Object.freeze({
   __proto__: null,
@@ -19635,10 +19635,10 @@ function bestSolution(memoizationTable, values, currentIndex, remainingCapacity)
   return result;
 }
 
-var _templateObject$l, _templateObject2$f, _templateObject3$e, _templateObject4$b, _templateObject5$a, _templateObject6$9, _templateObject7$7, _templateObject8$7, _templateObject9$6, _templateObject0$6, _templateObject1$6, _templateObject10$6, _templateObject11$6, _templateObject12$6, _templateObject13$6, _templateObject14$6, _templateObject15$6, _templateObject16$6, _templateObject17$6, _templateObject18$6, _templateObject19$6, _templateObject20$6, _templateObject21$6, _templateObject22$6, _templateObject23$6, _templateObject24$6, _templateObject25$6, _templateObject26$6, _templateObject27$6, _templateObject28$6, _templateObject29$6, _templateObject30$6, _templateObject31$6, _templateObject32$5, _templateObject33$5, _templateObject34$5, _templateObject35$5, _templateObject36$5, _templateObject37$5, _templateObject38$5, _templateObject39$5, _templateObject40$5, _templateObject41$4, _templateObject42$4, _templateObject43$4, _templateObject44$4, _templateObject45$4, _templateObject46$3, _templateObject47$3, _templateObject48$3, _templateObject49$2, _templateObject50$2, _templateObject51$2, _templateObject52$2, _templateObject53$2, _templateObject54$2, _templateObject55$2, _templateObject56$2, _templateObject57$2, _templateObject58$2, _templateObject59$2, _templateObject60$2, _templateObject61$2, _templateObject62$2, _templateObject63$2, _templateObject64$2, _templateObject65$2, _templateObject66$2, _templateObject67$2, _templateObject68$2, _templateObject69$2, _templateObject70$2;
+var _templateObject$m, _templateObject2$h, _templateObject3$f, _templateObject4$c, _templateObject5$b, _templateObject6$a, _templateObject7$8, _templateObject8$8, _templateObject9$6, _templateObject0$6, _templateObject1$6, _templateObject10$6, _templateObject11$6, _templateObject12$6, _templateObject13$6, _templateObject14$6, _templateObject15$6, _templateObject16$6, _templateObject17$6, _templateObject18$6, _templateObject19$6, _templateObject20$6, _templateObject21$6, _templateObject22$6, _templateObject23$6, _templateObject24$6, _templateObject25$6, _templateObject26$6, _templateObject27$6, _templateObject28$6, _templateObject29$6, _templateObject30$6, _templateObject31$6, _templateObject32$5, _templateObject33$5, _templateObject34$5, _templateObject35$5, _templateObject36$5, _templateObject37$5, _templateObject38$5, _templateObject39$5, _templateObject40$5, _templateObject41$4, _templateObject42$4, _templateObject43$4, _templateObject44$4, _templateObject45$4, _templateObject46$3, _templateObject47$3, _templateObject48$3, _templateObject49$2, _templateObject50$2, _templateObject51$2, _templateObject52$2, _templateObject53$2, _templateObject54$2, _templateObject55$2, _templateObject56$2, _templateObject57$2, _templateObject58$2, _templateObject59$2, _templateObject60$2, _templateObject61$2, _templateObject62$2, _templateObject63$2, _templateObject64$2, _templateObject65$2, _templateObject66$2, _templateObject67$2, _templateObject68$2, _templateObject69$2, _templateObject70$2;
 function isMonday() {
   // Checking Tuesday's ruby is a hack to see if it's Monday in Arizona.
-  return get$1("Muscle Percent", $item(_templateObject$l || (_templateObject$l = _taggedTemplateLiteral(["Tuesday's ruby"])))) > 0;
+  return get$1("Muscle Percent", $item(_templateObject$m || (_templateObject$m = _taggedTemplateLiteral(["Tuesday's ruby"])))) > 0;
 }
 function seasoningAdventures(item) {
   var _getRange = getRange(item.adventures),
@@ -19677,7 +19677,7 @@ function _expectedAdventures(menuItem, modifiers) {
       adventures = Math.floor(adventures * forkMugMultiplier);
     }
     if ((_item$notes6 = item.notes) !== null && _item$notes6 !== void 0 && _item$notes6.includes("SAUCY") && modifiers.saucemaven) {
-      adventures += require$$0.myPrimestat() === $stat(_templateObject2$f || (_templateObject2$f = _taggedTemplateLiteral(["Mysticality"]))) ? 5 : 3;
+      adventures += require$$0.myPrimestat() === $stat(_templateObject2$h || (_templateObject2$h = _taggedTemplateLiteral(["Mysticality"]))) ? 5 : 3;
     }
     if (garish) adventures += 5;
     if (refinedPalate) adventures = Math.floor(adventures * 1.25);
@@ -19780,19 +19780,19 @@ var MenuItem = /*#__PURE__*/function () {
   }], [{
     key: "defaultOptions",
     value: function defaultOptions() {
-      return new Map([[$item(_templateObject3$e || (_templateObject3$e = _taggedTemplateLiteral(["distention pill"]))), {
+      return new Map([[$item(_templateObject3$f || (_templateObject3$f = _taggedTemplateLiteral(["distention pill"]))), {
         organ: "food",
-        maximum: !have$1g($item(_templateObject4$b || (_templateObject4$b = _taggedTemplateLiteral(["distention pill"])))) || get$2("_distentionPillUsed") ? 0 : 1,
+        maximum: !have$1g($item(_templateObject4$c || (_templateObject4$c = _taggedTemplateLiteral(["distention pill"])))) || get$2("_distentionPillUsed") ? 0 : 1,
         size: -1
-      }], [$item(_templateObject5$a || (_templateObject5$a = _taggedTemplateLiteral(["synthetic dog hair pill"]))), {
+      }], [$item(_templateObject5$b || (_templateObject5$b = _taggedTemplateLiteral(["synthetic dog hair pill"]))), {
         organ: "booze",
-        maximum: !have$1g($item(_templateObject6$9 || (_templateObject6$9 = _taggedTemplateLiteral(["synthetic dog hair pill"])))) || get$2("_syntheticDogHairPillUsed") ? 0 : 1,
+        maximum: !have$1g($item(_templateObject6$a || (_templateObject6$a = _taggedTemplateLiteral(["synthetic dog hair pill"])))) || get$2("_syntheticDogHairPillUsed") ? 0 : 1,
         size: -1
-      }], [$item(_templateObject7$7 || (_templateObject7$7 = _taggedTemplateLiteral(["cuppa Voraci tea"]))), {
+      }], [$item(_templateObject7$8 || (_templateObject7$8 = _taggedTemplateLiteral(["cuppa Voraci tea"]))), {
         organ: "food",
         maximum: get$2("_voraciTeaUsed") ? 0 : 1,
         size: -1
-      }], [$item(_templateObject8$7 || (_templateObject8$7 = _taggedTemplateLiteral(["cuppa Sobrie tea"]))), {
+      }], [$item(_templateObject8$8 || (_templateObject8$8 = _taggedTemplateLiteral(["cuppa Sobrie tea"]))), {
         organ: "booze",
         maximum: get$2("_sobrieTeaUsed") ? 0 : 1,
         size: -1
@@ -20309,7 +20309,7 @@ var Diet = /*#__PURE__*/function () {
   }]);
 }();
 
-var _templateObject$k, _templateObject2$e, _templateObject3$d;
+var _templateObject$l, _templateObject2$g, _templateObject3$e;
 var Dungeon = /*#__PURE__*/function () {
   /**
    * Creates dungeon object for managing clan dungeons
@@ -20436,9 +20436,9 @@ var Dungeon = /*#__PURE__*/function () {
     }
   }]);
 }();
-var Dreadsylvania = new Dungeon("Dreadsylvania", $items(_templateObject$k || (_templateObject$k = _taggedTemplateLiteral(["Great Wolf's headband, Great Wolf's right paw, Great Wolf's left paw, Great Wolf's lice, Great Wolf's rocket launcher, Great Wolf's beastly trousers, Drapes-You-Regally, Warms-Your-Tush, Covers-Your-Head, Protects-Your-Junk, Quiets-Your-Steps, Helps-You-Sleep, Mayor Ghost's khakis, Mayor Ghost's cloak, Mayor Ghost's toupee, Mayor Ghost's scissors, Mayor Ghost's sash, Mayor Ghost's gavel, zombie mariachi hat, zombie accordion, zombie mariachi pants, HOA regulation book, HOA zombie eyes, HOA citation pad, Unkillable Skeleton's skullcap, Unkillable Skeleton's shinguards, Unkillable Skeleton's breastplate, Unkillable Skeleton's shield, Unkillable Skeleton's sawsword, Unkillable Skeleton's restless leg, skull capacitor, Thunkula's drinking cap, Drunkula's silky pants, Drunkula's cape, Drunkula's ring of haze, Drunkula's wineglass, Drunkula's bell, bottle of Bloodweiser, bottle of Bloodweiser, bottle of Bloodweiser, bottle of Bloodweiser, electric Kool-Aid, electric Kool-Aid, electric Kool-Aid, electric Kool-Aid, ghost pepper, ghost pepper, ghost pepper, ghost pepper, Gets-You-Drunk, Gets-You-Drunk, Gets-You-Drunk, Gets-You-Drunk, wriggling severed nose, wriggling severed nose, wriggling severed nose, wriggling severed nose, Hunger\u2122 Sauce, Hunger\u2122 Sauce, Hunger\u2122 Sauce, Hunger\u2122 Sauce"]))), "translatemap", "foldmap", 1000000, "dvmap.gif", "foldmap.gif");
-var Hobopolis = new Dungeon("Hobopolis", $items(_templateObject2$e || (_templateObject2$e = _taggedTemplateLiteral(["Ol' Scratch's ash can, Ol' Scratch's ol' britches, Ol' Scratch's stovepipe hat, Ol' Scratch's infernal pitchfork, Ol' Scratch's manacles, Ol' Scratch's stove door, Frosty's carrot, Frosty's nailbat, Frosty's old silk hat, Frosty's arm, Frosty's iceball, Frosty's snowball sack, Oscus's dumpster waders, Oscus's pelt, Wand of Oscus, Oscus's flypaper pants, Oscus's garbage can lid, Oscus's neverending soda, Zombo's grievous greaves, Zombo's shield, Zombo's skullcap, Zombo's empty eye, Zombo's shoulder blade, Zombo's skull ring, Chester's bag of candy, Chester's cutoffs, Chester's moustache, Chester's Aquarius medallion, Chester's muscle shirt, Chester's sunglasses, Hodgman's bow tie, Hodgman's porkpie hat, Hodgman's lobsterskin pants, Hodgman's almanac, Hodgman's lucky sock, Hodgman's metal detector, Hodgman's varcolac paw, Hodgman's harmonica, Hodgman's garbage sticker, Hodgman's cane, Hodgman's whackin' stick, Hodgman's disgusting technicolor overcoat, Hodgman's imaginary hamster"]))), "cleansewer", "floodsewer", 1000000, "opengrate.gif", "sewergrate.gif");
-var SlimeTube = new Dungeon("The Slime Tube", $items(_templateObject3$d || (_templateObject3$d = _taggedTemplateLiteral(["slime-soaked brain, slime-soaked hypophysis, slime-soaked sweat gland, squirming Slime larva, caustic slime nodule, caustic slime nodule, hardened slime belt, hardened slime hat, hardened slime pants"]))), "cleanspot", "sealtube", 250000, "slimehole.gif", "greasespot.gif");
+var Dreadsylvania = new Dungeon("Dreadsylvania", $items(_templateObject$l || (_templateObject$l = _taggedTemplateLiteral(["Great Wolf's headband, Great Wolf's right paw, Great Wolf's left paw, Great Wolf's lice, Great Wolf's rocket launcher, Great Wolf's beastly trousers, Drapes-You-Regally, Warms-Your-Tush, Covers-Your-Head, Protects-Your-Junk, Quiets-Your-Steps, Helps-You-Sleep, Mayor Ghost's khakis, Mayor Ghost's cloak, Mayor Ghost's toupee, Mayor Ghost's scissors, Mayor Ghost's sash, Mayor Ghost's gavel, zombie mariachi hat, zombie accordion, zombie mariachi pants, HOA regulation book, HOA zombie eyes, HOA citation pad, Unkillable Skeleton's skullcap, Unkillable Skeleton's shinguards, Unkillable Skeleton's breastplate, Unkillable Skeleton's shield, Unkillable Skeleton's sawsword, Unkillable Skeleton's restless leg, skull capacitor, Thunkula's drinking cap, Drunkula's silky pants, Drunkula's cape, Drunkula's ring of haze, Drunkula's wineglass, Drunkula's bell, bottle of Bloodweiser, bottle of Bloodweiser, bottle of Bloodweiser, bottle of Bloodweiser, electric Kool-Aid, electric Kool-Aid, electric Kool-Aid, electric Kool-Aid, ghost pepper, ghost pepper, ghost pepper, ghost pepper, Gets-You-Drunk, Gets-You-Drunk, Gets-You-Drunk, Gets-You-Drunk, wriggling severed nose, wriggling severed nose, wriggling severed nose, wriggling severed nose, Hunger\u2122 Sauce, Hunger\u2122 Sauce, Hunger\u2122 Sauce, Hunger\u2122 Sauce"]))), "translatemap", "foldmap", 1000000, "dvmap.gif", "foldmap.gif");
+var Hobopolis = new Dungeon("Hobopolis", $items(_templateObject2$g || (_templateObject2$g = _taggedTemplateLiteral(["Ol' Scratch's ash can, Ol' Scratch's ol' britches, Ol' Scratch's stovepipe hat, Ol' Scratch's infernal pitchfork, Ol' Scratch's manacles, Ol' Scratch's stove door, Frosty's carrot, Frosty's nailbat, Frosty's old silk hat, Frosty's arm, Frosty's iceball, Frosty's snowball sack, Oscus's dumpster waders, Oscus's pelt, Wand of Oscus, Oscus's flypaper pants, Oscus's garbage can lid, Oscus's neverending soda, Zombo's grievous greaves, Zombo's shield, Zombo's skullcap, Zombo's empty eye, Zombo's shoulder blade, Zombo's skull ring, Chester's bag of candy, Chester's cutoffs, Chester's moustache, Chester's Aquarius medallion, Chester's muscle shirt, Chester's sunglasses, Hodgman's bow tie, Hodgman's porkpie hat, Hodgman's lobsterskin pants, Hodgman's almanac, Hodgman's lucky sock, Hodgman's metal detector, Hodgman's varcolac paw, Hodgman's harmonica, Hodgman's garbage sticker, Hodgman's cane, Hodgman's whackin' stick, Hodgman's disgusting technicolor overcoat, Hodgman's imaginary hamster"]))), "cleansewer", "floodsewer", 1000000, "opengrate.gif", "sewergrate.gif");
+var SlimeTube = new Dungeon("The Slime Tube", $items(_templateObject3$e || (_templateObject3$e = _taggedTemplateLiteral(["slime-soaked brain, slime-soaked hypophysis, slime-soaked sweat gland, squirming Slime larva, caustic slime nodule, caustic slime nodule, hardened slime belt, hardened slime hat, hardened slime pants"]))), "cleanspot", "sealtube", 250000, "slimehole.gif", "greasespot.gif");
 
 function fetchPricegunItem(item) {
   try {
@@ -20468,7 +20468,7 @@ var PriceGun = /*#__PURE__*/Object.freeze({
   pricegunPrice: pricegunPrice
 });
 
-var _templateObject$j, _templateObject2$d, _templateObject3$c, _templateObject4$a, _templateObject5$9, _templateObject6$8, _templateObject7$6, _templateObject8$6;
+var _templateObject$k, _templateObject2$f, _templateObject3$d, _templateObject4$b, _templateObject5$a, _templateObject6$9, _templateObject7$7, _templateObject8$7;
 /**
  * Mines in the Kingdom of Loathing
  */
@@ -20505,8 +20505,8 @@ var isValidCoordinate = coord => {
  */
 function hasObjectDetection() {
   var mine = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : Mine.ITZNOTYERZITZ;
-  if (mine === Mine.CRIMBONIUM && have$1g($effect(_templateObject$j || (_templateObject$j = _taggedTemplateLiteral(["Crimbonar"]))))) return true;
-  return require$$0.haveEffect($effect(_templateObject2$d || (_templateObject2$d = _taggedTemplateLiteral(["Object Detection"])))) !== 0 || require$$0.isWearingOutfit("Dwarvish War Uniform");
+  if (mine === Mine.CRIMBONIUM && have$1g($effect(_templateObject$k || (_templateObject$k = _taggedTemplateLiteral(["Crimbonar"]))))) return true;
+  return require$$0.haveEffect($effect(_templateObject2$f || (_templateObject2$f = _taggedTemplateLiteral(["Object Detection"])))) !== 0 || require$$0.isWearingOutfit("Dwarvish War Uniform");
 }
 /**
  * @param mine Which mine
@@ -20517,13 +20517,13 @@ function caveInCost(mine) {
     case Mine.ITZNOTYERZITZ:
     case Mine.GUMMI:
     case Mine.CRIMBONIUM:
-      return require$$0.myBuffedstat($stat(_templateObject3$c || (_templateObject3$c = _taggedTemplateLiteral(["muscle"])))) * 1.5;
+      return require$$0.myBuffedstat($stat(_templateObject3$d || (_templateObject3$d = _taggedTemplateLiteral(["muscle"])))) * 1.5;
     case Mine.KNOB:
-      return require$$0.myBuffedstat($stat(_templateObject4$a || (_templateObject4$a = _taggedTemplateLiteral(["muscle"])))) * 0.5;
+      return require$$0.myBuffedstat($stat(_templateObject4$b || (_templateObject4$b = _taggedTemplateLiteral(["muscle"])))) * 0.5;
     case Mine.ANEMONE:
-      return require$$0.myBuffedstat($stat(_templateObject5$9 || (_templateObject5$9 = _taggedTemplateLiteral(["muscle"])))) * 2.5;
+      return require$$0.myBuffedstat($stat(_templateObject5$a || (_templateObject5$a = _taggedTemplateLiteral(["muscle"])))) * 2.5;
     case Mine.VOLCANO:
-      return damageTakenByElement(75, $element(_templateObject6$8 || (_templateObject6$8 = _taggedTemplateLiteral(["hot"]))));
+      return damageTakenByElement(75, $element(_templateObject6$9 || (_templateObject6$9 = _taggedTemplateLiteral(["hot"]))));
     default:
       return 0;
   }
@@ -20630,7 +20630,7 @@ function getAsMatrix(mine) {
  * @returns Number of unconditionally free mines (minin' dynamite is not counted as it only works with non-sparkly spots)
  */
 function countFreeMines() {
-  return (have$1g($skill(_templateObject7$6 || (_templateObject7$6 = _taggedTemplateLiteral(["Unaccompanied Miner"])))) ? 5 - get$2("_unaccompaniedMinerUsed") : 0) + require$$0.haveEffect($effect(_templateObject8$6 || (_templateObject8$6 = _taggedTemplateLiteral(["Loded"]))));
+  return (have$1g($skill(_templateObject7$7 || (_templateObject7$7 = _taggedTemplateLiteral(["Unaccompanied Miner"])))) ? 5 - get$2("_unaccompaniedMinerUsed") : 0) + require$$0.haveEffect($effect(_templateObject8$7 || (_templateObject8$7 = _taggedTemplateLiteral(["Loded"]))));
 }
 
 var mining = /*#__PURE__*/Object.freeze({
@@ -20650,8 +20650,8 @@ var mining = /*#__PURE__*/Object.freeze({
   visit: visit
 });
 
-var _templateObject$i, _templateObject2$c, _templateObject3$b, _templateObject4$9, _templateObject5$8, _templateObject6$7, _templateObject7$5, _templateObject8$5, _templateObject9$5, _templateObject0$5, _templateObject1$5, _templateObject10$5, _templateObject11$5, _templateObject12$5, _templateObject13$5, _templateObject14$5, _templateObject15$5, _templateObject16$5, _templateObject17$5, _templateObject18$5, _templateObject19$5, _templateObject20$5, _templateObject21$5, _templateObject22$5, _templateObject23$5, _templateObject24$5, _templateObject25$5, _templateObject26$5, _OscusSoda, _templateObject27$5, _templateObject28$5, _MagicalSausages, _templateObject29$5, _templateObject30$5, _templateObject31$5, _templateObject32$4, _templateObject33$4, _BatWingsRest, _templateObject34$4, _templateObject35$4, _templateObject36$4, _templateObject37$4, _templateObject38$4, _templateObject39$4, _templateObject40$4, _templateObject41$3, _templateObject42$3, _templateObject43$3, _templateObject44$3, _templateObject45$3;
-var aprilShieldEffects = new Map([[$skill(_templateObject$i || (_templateObject$i = _taggedTemplateLiteral(["Empathy of the Newt"]))), $effect(_templateObject2$c || (_templateObject2$c = _taggedTemplateLiteral(["Thoughtful Empathy"])))], [$skill(_templateObject3$b || (_templateObject3$b = _taggedTemplateLiteral(["Sauce Contemplation"]))), $effect(_templateObject4$9 || (_templateObject4$9 = _taggedTemplateLiteral(["Lubricating Sauce"])))], [$skill(_templateObject5$8 || (_templateObject5$8 = _taggedTemplateLiteral(["Manicotti Meditation"]))), $effect(_templateObject6$7 || (_templateObject6$7 = _taggedTemplateLiteral(["Tubes of Universal Meat"])))], [$skill(_templateObject7$5 || (_templateObject7$5 = _taggedTemplateLiteral(["Seal Clubbing Frenzy"]))), $effect(_templateObject8$5 || (_templateObject8$5 = _taggedTemplateLiteral(["Slippery as a Seal"])))], [$skill(_templateObject9$5 || (_templateObject9$5 = _taggedTemplateLiteral(["Patience of the Tortoise"]))), $effect(_templateObject0$5 || (_templateObject0$5 = _taggedTemplateLiteral(["Strength of the Tortoise"])))], [$skill(_templateObject1$5 || (_templateObject1$5 = _taggedTemplateLiteral(["Disco Aerobics"]))), $effect(_templateObject10$5 || (_templateObject10$5 = _taggedTemplateLiteral(["Disco over Matter"])))], [$skill(_templateObject11$5 || (_templateObject11$5 = _taggedTemplateLiteral(["Moxie of the Mariachi"]))), $effect(_templateObject12$5 || (_templateObject12$5 = _taggedTemplateLiteral(["Mariachi Moisture"])))]]);
+var _templateObject$j, _templateObject2$e, _templateObject3$c, _templateObject4$a, _templateObject5$9, _templateObject6$8, _templateObject7$6, _templateObject8$6, _templateObject9$5, _templateObject0$5, _templateObject1$5, _templateObject10$5, _templateObject11$5, _templateObject12$5, _templateObject13$5, _templateObject14$5, _templateObject15$5, _templateObject16$5, _templateObject17$5, _templateObject18$5, _templateObject19$5, _templateObject20$5, _templateObject21$5, _templateObject22$5, _templateObject23$5, _templateObject24$5, _templateObject25$5, _templateObject26$5, _OscusSoda, _templateObject27$5, _templateObject28$5, _MagicalSausages, _templateObject29$5, _templateObject30$5, _templateObject31$5, _templateObject32$4, _templateObject33$4, _BatWingsRest, _templateObject34$4, _templateObject35$4, _templateObject36$4, _templateObject37$4, _templateObject38$4, _templateObject39$4, _templateObject40$4, _templateObject41$3, _templateObject42$3, _templateObject43$3, _templateObject44$3, _templateObject45$3;
+var aprilShieldEffects = new Map([[$skill(_templateObject$j || (_templateObject$j = _taggedTemplateLiteral(["Empathy of the Newt"]))), $effect(_templateObject2$e || (_templateObject2$e = _taggedTemplateLiteral(["Thoughtful Empathy"])))], [$skill(_templateObject3$c || (_templateObject3$c = _taggedTemplateLiteral(["Sauce Contemplation"]))), $effect(_templateObject4$a || (_templateObject4$a = _taggedTemplateLiteral(["Lubricating Sauce"])))], [$skill(_templateObject5$9 || (_templateObject5$9 = _taggedTemplateLiteral(["Manicotti Meditation"]))), $effect(_templateObject6$8 || (_templateObject6$8 = _taggedTemplateLiteral(["Tubes of Universal Meat"])))], [$skill(_templateObject7$6 || (_templateObject7$6 = _taggedTemplateLiteral(["Seal Clubbing Frenzy"]))), $effect(_templateObject8$6 || (_templateObject8$6 = _taggedTemplateLiteral(["Slippery as a Seal"])))], [$skill(_templateObject9$5 || (_templateObject9$5 = _taggedTemplateLiteral(["Patience of the Tortoise"]))), $effect(_templateObject0$5 || (_templateObject0$5 = _taggedTemplateLiteral(["Strength of the Tortoise"])))], [$skill(_templateObject1$5 || (_templateObject1$5 = _taggedTemplateLiteral(["Disco Aerobics"]))), $effect(_templateObject10$5 || (_templateObject10$5 = _taggedTemplateLiteral(["Disco over Matter"])))], [$skill(_templateObject11$5 || (_templateObject11$5 = _taggedTemplateLiteral(["Moxie of the Mariachi"]))), $effect(_templateObject12$5 || (_templateObject12$5 = _taggedTemplateLiteral(["Mariachi Moisture"])))]]);
 var pastaWandEffects = new Map([[$skill(_templateObject13$5 || (_templateObject13$5 = _taggedTemplateLiteral(["Bind Vampieroghi"]))), $effect(_templateObject14$5 || (_templateObject14$5 = _taggedTemplateLiteral(["Legendary Bloody Potato Bits"])))], [$skill(_templateObject15$5 || (_templateObject15$5 = _taggedTemplateLiteral(["Bind Vermincelli"]))), $effect(_templateObject16$5 || (_templateObject16$5 = _taggedTemplateLiteral(["Legendary Slinking Noodle Glob"])))], [$skill(_templateObject17$5 || (_templateObject17$5 = _taggedTemplateLiteral(["Bind Angel Hair Wisp"]))), $effect(_templateObject18$5 || (_templateObject18$5 = _taggedTemplateLiteral(["Legendary Whispering Strands"])))], [$skill(_templateObject19$5 || (_templateObject19$5 = _taggedTemplateLiteral(["Bind Undead Elbow Macaroni"]))), $effect(_templateObject20$5 || (_templateObject20$5 = _taggedTemplateLiteral(["Legendary Macaroni Coating"])))], [$skill(_templateObject21$5 || (_templateObject21$5 = _taggedTemplateLiteral(["Bind Penne Dreadful"]))), $effect(_templateObject22$5 || (_templateObject22$5 = _taggedTemplateLiteral(["Legendary Penne Fedora"])))], [$skill(_templateObject23$5 || (_templateObject23$5 = _taggedTemplateLiteral(["Bind Lasagmbie"]))), $effect(_templateObject24$5 || (_templateObject24$5 = _taggedTemplateLiteral(["Legendary Pasta Eyeball"])))], [$skill(_templateObject25$5 || (_templateObject25$5 = _taggedTemplateLiteral(["Bind Spice Ghost"]))), $effect(_templateObject26$5 || (_templateObject26$5 = _taggedTemplateLiteral(["Legendary Spice Haze"])))]]);
 var MpSource = /*#__PURE__*/function () {
   function MpSource() {
@@ -21746,7 +21746,7 @@ var console = /*#__PURE__*/Object.freeze({
   warn: warn
 });
 
-var _templateObject$h, _templateObject2$b, _templateObject3$a, _templateObject4$8, _templateObject5$7, _templateObject6$6, _templateObject7$4, _templateObject8$4, _templateObject9$4, _templateObject0$4, _templateObject1$4, _templateObject10$4, _templateObject11$4, _templateObject12$4, _templateObject13$4, _templateObject14$4, _templateObject15$4, _templateObject16$4, _templateObject17$4, _templateObject18$4, _templateObject19$4, _templateObject20$4, _templateObject21$4, _templateObject22$4, _templateObject23$4, _templateObject24$4, _templateObject25$4, _templateObject26$4, _templateObject27$4, _templateObject28$4, _templateObject29$4, _templateObject30$4, _templateObject31$4;
+var _templateObject$i, _templateObject2$d, _templateObject3$b, _templateObject4$9, _templateObject5$8, _templateObject6$7, _templateObject7$5, _templateObject8$5, _templateObject9$4, _templateObject0$4, _templateObject1$4, _templateObject10$4, _templateObject11$4, _templateObject12$4, _templateObject13$4, _templateObject14$4, _templateObject15$4, _templateObject16$4, _templateObject17$4, _templateObject18$4, _templateObject19$4, _templateObject20$4, _templateObject21$4, _templateObject22$4, _templateObject23$4, _templateObject24$4, _templateObject25$4, _templateObject26$4, _templateObject27$4, _templateObject28$4, _templateObject29$4, _templateObject30$4, _templateObject31$4;
 /**
  * Return a mapping of the session items, mapping foldable items to a single of their forms
  *
@@ -21757,7 +21757,7 @@ function mySessionItemsWrapper() {
   var sessionOnly = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : false;
   var manyToOne = (primary, mapped) => mapped.map(target => [target, primary]);
   var foldable = item => manyToOne(item, getFoldGroup(item));
-  var itemMappings = new Map([].concat(_toConsumableArray(foldable($item(_templateObject$h || (_templateObject$h = _taggedTemplateLiteral(["liar's pants"]))))), _toConsumableArray(foldable($item(_templateObject2$b || (_templateObject2$b = _taggedTemplateLiteral(["ice pick"]))))), _toConsumableArray(manyToOne($item(_templateObject3$a || (_templateObject3$a = _taggedTemplateLiteral(["Spooky Putty sheet"]))), [$item(_templateObject4$8 || (_templateObject4$8 = _taggedTemplateLiteral(["Spooky Putty monster"])))].concat(_toConsumableArray(getFoldGroup($item(_templateObject5$7 || (_templateObject5$7 = _taggedTemplateLiteral(["Spooky Putty sheet"])))))))), _toConsumableArray(foldable($item(_templateObject6$6 || (_templateObject6$6 = _taggedTemplateLiteral(["stinky cheese sword"]))))), _toConsumableArray(foldable($item(_templateObject7$4 || (_templateObject7$4 = _taggedTemplateLiteral(["naughty paper shuriken"]))))), _toConsumableArray(foldable($item(_templateObject8$4 || (_templateObject8$4 = _taggedTemplateLiteral(["Loathing Legion knife"]))))), _toConsumableArray(foldable($item(_templateObject9$4 || (_templateObject9$4 = _taggedTemplateLiteral(["deceased crimbo tree"]))))), _toConsumableArray(foldable($item(_templateObject0$4 || (_templateObject0$4 = _taggedTemplateLiteral(["makeshift turban"]))))), _toConsumableArray(foldable($item(_templateObject1$4 || (_templateObject1$4 = _taggedTemplateLiteral(["turtle wax shield"]))))), _toConsumableArray(foldable($item(_templateObject10$4 || (_templateObject10$4 = _taggedTemplateLiteral(["metallic foil bow"]))))), _toConsumableArray(foldable($item(_templateObject11$4 || (_templateObject11$4 = _taggedTemplateLiteral(["ironic moustache"]))))), _toConsumableArray(foldable($item(_templateObject12$4 || (_templateObject12$4 = _taggedTemplateLiteral(["bugged balaclava"]))))), _toConsumableArray(foldable($item(_templateObject13$4 || (_templateObject13$4 = _taggedTemplateLiteral(["toggle switch (Bartend)"]))))), _toConsumableArray(foldable($item(_templateObject14$4 || (_templateObject14$4 = _taggedTemplateLiteral(["mushroom cap"]))))), _toConsumableArray(manyToOne($item(_templateObject15$4 || (_templateObject15$4 = _taggedTemplateLiteral(["can of Rain-Doh"]))), $items(_templateObject16$4 || (_templateObject16$4 = _taggedTemplateLiteral(["empty Rain-Doh can"]))))), _toConsumableArray(manyToOne($item(_templateObject17$4 || (_templateObject17$4 = _taggedTemplateLiteral(["meteorite fragment"]))), $items(_templateObject18$4 || (_templateObject18$4 = _taggedTemplateLiteral(["meteorite earring, meteorite necklace, meteorite ring"]))))), _toConsumableArray(manyToOne($item(_templateObject19$4 || (_templateObject19$4 = _taggedTemplateLiteral(["Sneaky Pete's leather jacket"]))), $items(_templateObject20$4 || (_templateObject20$4 = _taggedTemplateLiteral(["Sneaky Pete's leather jacket (collar popped)"]))))), _toConsumableArray(manyToOne($item(_templateObject21$4 || (_templateObject21$4 = _taggedTemplateLiteral(["Boris's Helm"]))), $items(_templateObject22$4 || (_templateObject22$4 = _taggedTemplateLiteral(["Boris's Helm (askew)"]))))), _toConsumableArray(manyToOne($item(_templateObject23$4 || (_templateObject23$4 = _taggedTemplateLiteral(["Jarlsberg's pan"]))), $items(_templateObject24$4 || (_templateObject24$4 = _taggedTemplateLiteral(["Jarlsberg's pan (Cosmic portal mode)"]))))), _toConsumableArray(manyToOne($item(_templateObject25$4 || (_templateObject25$4 = _taggedTemplateLiteral(["tiny plastic sword"]))), $items(_templateObject26$4 || (_templateObject26$4 = _taggedTemplateLiteral(["grogtini, bodyslam, dirty martini, vesper, cherry bomb, sangria del diablo"]))))), _toConsumableArray(manyToOne($item(_templateObject27$4 || (_templateObject27$4 = _taggedTemplateLiteral(["earthenware muffin tin"]))), $items(_templateObject28$4 || (_templateObject28$4 = _taggedTemplateLiteral(["blueberry muffin, bran muffin, chocolate chip muffin"]))))), _toConsumableArray(manyToOne($item(_templateObject29$4 || (_templateObject29$4 = _taggedTemplateLiteral(["ChibiBuddy\u2122 (on)"]))), $items(_templateObject30$4 || (_templateObject30$4 = _taggedTemplateLiteral(["ChibiBuddy\u2122 (off)"])))))));
+  var itemMappings = new Map([].concat(_toConsumableArray(foldable($item(_templateObject$i || (_templateObject$i = _taggedTemplateLiteral(["liar's pants"]))))), _toConsumableArray(foldable($item(_templateObject2$d || (_templateObject2$d = _taggedTemplateLiteral(["ice pick"]))))), _toConsumableArray(manyToOne($item(_templateObject3$b || (_templateObject3$b = _taggedTemplateLiteral(["Spooky Putty sheet"]))), [$item(_templateObject4$9 || (_templateObject4$9 = _taggedTemplateLiteral(["Spooky Putty monster"])))].concat(_toConsumableArray(getFoldGroup($item(_templateObject5$8 || (_templateObject5$8 = _taggedTemplateLiteral(["Spooky Putty sheet"])))))))), _toConsumableArray(foldable($item(_templateObject6$7 || (_templateObject6$7 = _taggedTemplateLiteral(["stinky cheese sword"]))))), _toConsumableArray(foldable($item(_templateObject7$5 || (_templateObject7$5 = _taggedTemplateLiteral(["naughty paper shuriken"]))))), _toConsumableArray(foldable($item(_templateObject8$5 || (_templateObject8$5 = _taggedTemplateLiteral(["Loathing Legion knife"]))))), _toConsumableArray(foldable($item(_templateObject9$4 || (_templateObject9$4 = _taggedTemplateLiteral(["deceased crimbo tree"]))))), _toConsumableArray(foldable($item(_templateObject0$4 || (_templateObject0$4 = _taggedTemplateLiteral(["makeshift turban"]))))), _toConsumableArray(foldable($item(_templateObject1$4 || (_templateObject1$4 = _taggedTemplateLiteral(["turtle wax shield"]))))), _toConsumableArray(foldable($item(_templateObject10$4 || (_templateObject10$4 = _taggedTemplateLiteral(["metallic foil bow"]))))), _toConsumableArray(foldable($item(_templateObject11$4 || (_templateObject11$4 = _taggedTemplateLiteral(["ironic moustache"]))))), _toConsumableArray(foldable($item(_templateObject12$4 || (_templateObject12$4 = _taggedTemplateLiteral(["bugged balaclava"]))))), _toConsumableArray(foldable($item(_templateObject13$4 || (_templateObject13$4 = _taggedTemplateLiteral(["toggle switch (Bartend)"]))))), _toConsumableArray(foldable($item(_templateObject14$4 || (_templateObject14$4 = _taggedTemplateLiteral(["mushroom cap"]))))), _toConsumableArray(manyToOne($item(_templateObject15$4 || (_templateObject15$4 = _taggedTemplateLiteral(["can of Rain-Doh"]))), $items(_templateObject16$4 || (_templateObject16$4 = _taggedTemplateLiteral(["empty Rain-Doh can"]))))), _toConsumableArray(manyToOne($item(_templateObject17$4 || (_templateObject17$4 = _taggedTemplateLiteral(["meteorite fragment"]))), $items(_templateObject18$4 || (_templateObject18$4 = _taggedTemplateLiteral(["meteorite earring, meteorite necklace, meteorite ring"]))))), _toConsumableArray(manyToOne($item(_templateObject19$4 || (_templateObject19$4 = _taggedTemplateLiteral(["Sneaky Pete's leather jacket"]))), $items(_templateObject20$4 || (_templateObject20$4 = _taggedTemplateLiteral(["Sneaky Pete's leather jacket (collar popped)"]))))), _toConsumableArray(manyToOne($item(_templateObject21$4 || (_templateObject21$4 = _taggedTemplateLiteral(["Boris's Helm"]))), $items(_templateObject22$4 || (_templateObject22$4 = _taggedTemplateLiteral(["Boris's Helm (askew)"]))))), _toConsumableArray(manyToOne($item(_templateObject23$4 || (_templateObject23$4 = _taggedTemplateLiteral(["Jarlsberg's pan"]))), $items(_templateObject24$4 || (_templateObject24$4 = _taggedTemplateLiteral(["Jarlsberg's pan (Cosmic portal mode)"]))))), _toConsumableArray(manyToOne($item(_templateObject25$4 || (_templateObject25$4 = _taggedTemplateLiteral(["tiny plastic sword"]))), $items(_templateObject26$4 || (_templateObject26$4 = _taggedTemplateLiteral(["grogtini, bodyslam, dirty martini, vesper, cherry bomb, sangria del diablo"]))))), _toConsumableArray(manyToOne($item(_templateObject27$4 || (_templateObject27$4 = _taggedTemplateLiteral(["earthenware muffin tin"]))), $items(_templateObject28$4 || (_templateObject28$4 = _taggedTemplateLiteral(["blueberry muffin, bran muffin, chocolate chip muffin"]))))), _toConsumableArray(manyToOne($item(_templateObject29$4 || (_templateObject29$4 = _taggedTemplateLiteral(["ChibiBuddy\u2122 (on)"]))), $items(_templateObject30$4 || (_templateObject30$4 = _taggedTemplateLiteral(["ChibiBuddy\u2122 (off)"])))))));
   var inventory = new Map();
   var invLocations = sessionOnly ? [require$$0.mySessionItems] : [require$$0.mySessionItems, require$$0.getCloset, require$$0.getDisplay, require$$0.getStorage];
   if (!sessionOnly) {
@@ -22931,7 +22931,7 @@ var CombatResources = /*#__PURE__*/function () {
   }]);
 }();
 
-var _templateObject$g, _templateObject2$a, _templateObject3$9, _templateObject4$7, _templateObject5$6, _templateObject6$5, _templateObject7$3, _templateObject8$3, _templateObject9$3, _templateObject0$3, _templateObject1$3, _templateObject10$3, _templateObject11$3, _templateObject12$3, _templateObject13$3, _templateObject14$3, _templateObject15$3, _templateObject16$3, _templateObject17$3, _templateObject18$3, _templateObject19$3, _templateObject20$3, _templateObject21$3, _templateObject22$3, _templateObject23$3, _templateObject24$3, _templateObject25$3, _templateObject26$3, _templateObject27$3, _templateObject28$3, _templateObject29$3, _templateObject30$3, _templateObject31$3, _templateObject32$3, _templateObject33$3, _templateObject34$3, _templateObject35$3, _templateObject36$3, _templateObject37$3, _templateObject38$3, _templateObject39$3, _templateObject40$3, _templateObject41$2, _templateObject42$2, _templateObject43$2, _templateObject44$2, _templateObject45$2, _templateObject46$2, _templateObject47$2, _templateObject48$2, _templateObject49$1, _templateObject50$1, _templateObject51$1, _templateObject52$1, _templateObject53$1, _templateObject54$1, _templateObject55$1, _templateObject56$1, _templateObject57$1, _templateObject58$1, _templateObject59$1, _templateObject60$1, _templateObject61$1, _templateObject62$1, _templateObject63$1, _templateObject64$1, _templateObject65$1, _templateObject66$1, _templateObject67$1, _templateObject68$1, _templateObject69$1, _templateObject70$1, _templateObject71$1, _templateObject72$1, _templateObject73$1, _templateObject74, _templateObject75, _templateObject76, _templateObject77, _templateObject78, _templateObject79, _templateObject80, _templateObject81, _templateObject82;
+var _templateObject$h, _templateObject2$c, _templateObject3$a, _templateObject4$8, _templateObject5$7, _templateObject6$6, _templateObject7$4, _templateObject8$4, _templateObject9$3, _templateObject0$3, _templateObject1$3, _templateObject10$3, _templateObject11$3, _templateObject12$3, _templateObject13$3, _templateObject14$3, _templateObject15$3, _templateObject16$3, _templateObject17$3, _templateObject18$3, _templateObject19$3, _templateObject20$3, _templateObject21$3, _templateObject22$3, _templateObject23$3, _templateObject24$3, _templateObject25$3, _templateObject26$3, _templateObject27$3, _templateObject28$3, _templateObject29$3, _templateObject30$3, _templateObject31$3, _templateObject32$3, _templateObject33$3, _templateObject34$3, _templateObject35$3, _templateObject36$3, _templateObject37$3, _templateObject38$3, _templateObject39$3, _templateObject40$3, _templateObject41$2, _templateObject42$2, _templateObject43$2, _templateObject44$2, _templateObject45$2, _templateObject46$2, _templateObject47$2, _templateObject48$2, _templateObject49$1, _templateObject50$1, _templateObject51$1, _templateObject52$1, _templateObject53$1, _templateObject54$1, _templateObject55$1, _templateObject56$1, _templateObject57$1, _templateObject58$1, _templateObject59$1, _templateObject60$1, _templateObject61$1, _templateObject62$1, _templateObject63$1, _templateObject64$1, _templateObject65$1, _templateObject66$1, _templateObject67$1, _templateObject68$1, _templateObject69$1, _templateObject70$1, _templateObject71$1, _templateObject72$1, _templateObject73$1, _templateObject74, _templateObject75, _templateObject76, _templateObject77, _templateObject78, _templateObject79, _templateObject80, _templateObject81, _templateObject82;
 var FORCE_REFRESH_REQUIREMENT = new Requirement([], {
   forceUpdate: true
 });
@@ -22993,23 +22993,23 @@ var Outfit = /*#__PURE__*/function () {
   }, {
     key: "equipNonAccessory",
     value: function equipNonAccessory(item, slot) {
-      if ($slots(_templateObject$g || (_templateObject$g = _taggedTemplateLiteral(["acc1, acc2, acc3"]))).includes(require$$0.toSlot(item))) return false;
+      if ($slots(_templateObject$h || (_templateObject$h = _taggedTemplateLiteral(["acc1, acc2, acc3"]))).includes(require$$0.toSlot(item))) return false;
       if (slot !== undefined && slot !== require$$0.toSlot(item)) return false;
       if (this.equips.has(require$$0.toSlot(item))) return false;
       switch (require$$0.toSlot(item)) {
-        case $slot(_templateObject2$a || (_templateObject2$a = _taggedTemplateLiteral(["off-hand"]))):
-          if (this.equips.has($slot(_templateObject3$9 || (_templateObject3$9 = _taggedTemplateLiteral(["weapon"])))) && weaponHands(this.equips.get($slot(_templateObject4$7 || (_templateObject4$7 = _taggedTemplateLiteral(["weapon"]))))) !== 1) {
+        case $slot(_templateObject2$c || (_templateObject2$c = _taggedTemplateLiteral(["off-hand"]))):
+          if (this.equips.has($slot(_templateObject3$a || (_templateObject3$a = _taggedTemplateLiteral(["weapon"])))) && weaponHands(this.equips.get($slot(_templateObject4$8 || (_templateObject4$8 = _taggedTemplateLiteral(["weapon"]))))) !== 1) {
             return false;
           }
           break;
-        case $slot(_templateObject5$6 || (_templateObject5$6 = _taggedTemplateLiteral(["familiar"]))):
+        case $slot(_templateObject5$7 || (_templateObject5$7 = _taggedTemplateLiteral(["familiar"]))):
           if (this.familiar !== undefined && !require$$0.canEquip(this.familiar, item)) return false;
           break;
-        case $slot(_templateObject6$5 || (_templateObject6$5 = _taggedTemplateLiteral(["weapon"]))):
-          if (!weaponsCompatible(item, this.equips.get($slot(_templateObject7$3 || (_templateObject7$3 = _taggedTemplateLiteral(["off-hand"])))))) return false;
+        case $slot(_templateObject6$6 || (_templateObject6$6 = _taggedTemplateLiteral(["weapon"]))):
+          if (!weaponsCompatible(item, this.equips.get($slot(_templateObject7$4 || (_templateObject7$4 = _taggedTemplateLiteral(["off-hand"])))))) return false;
           break;
       }
-      if (require$$0.toSlot(item) !== $slot(_templateObject8$3 || (_templateObject8$3 = _taggedTemplateLiteral(["familiar"]))) && !require$$0.canEquip(item)) return false;
+      if (require$$0.toSlot(item) !== $slot(_templateObject8$4 || (_templateObject8$4 = _taggedTemplateLiteral(["familiar"]))) && !require$$0.canEquip(item)) return false;
       this.equips.set(require$$0.toSlot(item), item);
       return true;
     }
@@ -23818,7 +23818,7 @@ function weaponsCompatible(weapon, offhand) {
   return true;
 }
 
-var _templateObject$f;
+var _templateObject$g;
 var grimoireCCS = "grimoire_macro";
 /**
  * An Engine which allows for custom engine state. Most beginning users should
@@ -24293,7 +24293,7 @@ var Engine = /*#__PURE__*/function (_ContextualEngine) {
   }]);
 }(ContextualEngine);
 function maxSongs() {
-  return have$1g($skill(_templateObject$f || (_templateObject$f = _taggedTemplateLiteral(["Mariachi Memory"])))) ? 4 : 3;
+  return have$1g($skill(_templateObject$g || (_templateObject$g = _taggedTemplateLiteral(["Mariachi Memory"])))) ? 4 : 3;
 }
 var wanderingNCs = new Set([
 // Halloweener dog noncombats
@@ -24511,12 +24511,14 @@ var args = Args.create("loopsie", "gausie's full-day wrapper. Safe to rerun at a
 });
 var ascending = () => args.path !== "none";
 
-var _templateObject$e, _templateObject2$9, _templateObject3$8;
+var _templateObject$f, _templateObject2$b, _templateObject3$9;
 function cliExecuteThrow(command) {
   if (!require$$0.cliExecute(command)) throw "Failed to execute: ".concat(command);
 }
+
+// Not toLocaleString: mafia's Rhino throws "illegal radix 0" on it
 function numberWithCommas(x) {
-  return Math.round(x).toLocaleString("en-US");
+  return Math.round(x).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
 }
 
 // Flags live in one daily pref so they reset at rollover. Most are also keyed to the ascension
@@ -24541,7 +24543,7 @@ var kingLiberated = () => get$2("kingLiberated");
 function ascendedToday() {
   return require$$0.myDaycount() === 1;
 }
-var stooper = $familiar(_templateObject$e || (_templateObject$e = _taggedTemplateLiteral(["Stooper"])));
+var stooper = $familiar(_templateObject$f || (_templateObject$f = _taggedTemplateLiteral(["Stooper"])));
 
 /** Liver limit, counting the extra point Stooper gives even if it is not currently out */
 function stooperInebrietyLimit() {
@@ -24568,7 +24570,7 @@ function rolloverForecast() {
   var base = require$$0.myAdventures() + 40 + require$$0.numericModifier("Adventures") + clamp(2 * get$2("_resolutionAdv"), 0, 10) + get$2("_gibbererAdv") + get$2("_hareAdv");
   var capped = clamp(base, 0, 200);
   return {
-    start: capped + (have$1g($item(_templateObject2$9 || (_templateObject2$9 = _taggedTemplateLiteral(["potato alarm clock"])))) ? 5 : 0) + (have$1g($item(_templateObject3$8 || (_templateObject3$8 = _taggedTemplateLiteral(["etched hourglass"])))) ? 5 : 0),
+    start: capped + (have$1g($item(_templateObject2$b || (_templateObject2$b = _taggedTemplateLiteral(["potato alarm clock"])))) ? 5 : 0) + (have$1g($item(_templateObject3$9 || (_templateObject3$9 = _taggedTemplateLiteral(["etched hourglass"])))) ? 5 : 0),
     lost: base - capped
   };
 }
@@ -24579,7 +24581,7 @@ var value = {};
 
 var require$$2 = /*@__PURE__*/getAugmentedNamespace(dist$1);
 
-var _templateObject$d, _templateObject2$8, _templateObject3$7, _templateObject4$6, _templateObject5$5, _templateObject6$4, _templateObject7$2, _templateObject8$2, _templateObject9$2, _templateObject0$2, _templateObject1$2, _templateObject10$2, _templateObject11$2, _templateObject12$2, _templateObject13$2, _templateObject14$2, _templateObject15$2, _templateObject16$2, _templateObject17$2, _templateObject18$2, _templateObject19$2, _templateObject20$2, _templateObject21$2, _templateObject22$2, _templateObject23$2, _templateObject24$2, _templateObject25$2, _templateObject26$2, _templateObject27$2, _templateObject28$2, _templateObject29$2, _templateObject30$2, _templateObject31$2, _templateObject32$2, _templateObject33$2, _templateObject34$2, _templateObject35$2, _templateObject36$2, _templateObject37$2, _templateObject38$2, _templateObject39$2, _templateObject40$2, _templateObject41$1, _templateObject42$1, _templateObject43$1, _templateObject44$1, _templateObject45$1, _templateObject46$1, _templateObject47$1, _templateObject48$1, _templateObject49, _templateObject50, _templateObject51, _templateObject52, _templateObject53, _templateObject54, _templateObject55, _templateObject56, _templateObject57, _templateObject58, _templateObject59, _templateObject60, _templateObject61, _templateObject62, _templateObject63, _templateObject64, _templateObject65, _templateObject66, _templateObject67, _templateObject68, _templateObject69, _templateObject70, _templateObject71, _templateObject72, _templateObject73;
+var _templateObject$e, _templateObject2$a, _templateObject3$8, _templateObject4$7, _templateObject5$6, _templateObject6$5, _templateObject7$3, _templateObject8$3, _templateObject9$2, _templateObject0$2, _templateObject1$2, _templateObject10$2, _templateObject11$2, _templateObject12$2, _templateObject13$2, _templateObject14$2, _templateObject15$2, _templateObject16$2, _templateObject17$2, _templateObject18$2, _templateObject19$2, _templateObject20$2, _templateObject21$2, _templateObject22$2, _templateObject23$2, _templateObject24$2, _templateObject25$2, _templateObject26$2, _templateObject27$2, _templateObject28$2, _templateObject29$2, _templateObject30$2, _templateObject31$2, _templateObject32$2, _templateObject33$2, _templateObject34$2, _templateObject35$2, _templateObject36$2, _templateObject37$2, _templateObject38$2, _templateObject39$2, _templateObject40$2, _templateObject41$1, _templateObject42$1, _templateObject43$1, _templateObject44$1, _templateObject45$1, _templateObject46$1, _templateObject47$1, _templateObject48$1, _templateObject49, _templateObject50, _templateObject51, _templateObject52, _templateObject53, _templateObject54, _templateObject55, _templateObject56, _templateObject57, _templateObject58, _templateObject59, _templateObject60, _templateObject61, _templateObject62, _templateObject63, _templateObject64, _templateObject65, _templateObject66, _templateObject67, _templateObject68, _templateObject69, _templateObject70, _templateObject71, _templateObject72, _templateObject73;
 var hasRequiredValue;
 function requireValue() {
   if (hasRequiredValue) return value;
@@ -24600,7 +24602,7 @@ function requireValue() {
         val = _ref2[1];
       return [item, () => (0, libram_1.undelay)(val)];
     }) : [];
-    var specialValueLookup = new Map([[(0, libram_1.$item)(_templateObject$d || (_templateObject$d = _taggedTemplateLiteral(["Freddy Kruegerand"]))), _callSpread(currency, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject2$8 || (_templateObject2$8 = _taggedTemplateLiteral(["bottle of Bloodweiser, electric Kool-Aid, Dreadsylvanian skeleton key"])))))], [(0, libram_1.$item)(_templateObject3$7 || (_templateObject3$7 = _taggedTemplateLiteral(["Beach Buck"]))), currency((0, libram_1.$item)(_templateObject4$6 || (_templateObject4$6 = _taggedTemplateLiteral(["one-day ticket to Spring Break Beach"]))))], [(0, libram_1.$item)(_templateObject5$5 || (_templateObject5$5 = _taggedTemplateLiteral(["Coinspiracy"]))), _callSpread(currency, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject6$4 || (_templateObject6$4 = _taggedTemplateLiteral(["Merc Core deployment orders, karma shawarma"])))))], [(0, libram_1.$item)(_templateObject7$2 || (_templateObject7$2 = _taggedTemplateLiteral(["FunFunds\u2122"]))), currency((0, libram_1.$item)(_templateObject8$2 || (_templateObject8$2 = _taggedTemplateLiteral(["one-day ticket to Dinseylandfill"]))))], [(0, libram_1.$item)(_templateObject9$2 || (_templateObject9$2 = _taggedTemplateLiteral(["Volcoino"]))), currency((0, libram_1.$item)(_templateObject0$2 || (_templateObject0$2 = _taggedTemplateLiteral(["one-day ticket to That 70s Volcano"]))))], [(0, libram_1.$item)(_templateObject1$2 || (_templateObject1$2 = _taggedTemplateLiteral(["Wal-Mart gift certificate"]))), currency((0, libram_1.$item)(_templateObject10$2 || (_templateObject10$2 = _taggedTemplateLiteral(["one-day ticket to The Glaciest"]))))], [(0, libram_1.$item)(_templateObject11$2 || (_templateObject11$2 = _taggedTemplateLiteral(["cop dollar"]))), currency((0, libram_1.$item)(_templateObject12$2 || (_templateObject12$2 = _taggedTemplateLiteral(["shoe gum"]))))], [(0, libram_1.$item)(_templateObject13$2 || (_templateObject13$2 = _taggedTemplateLiteral(["Rubee\u2122"]))), currency((0, libram_1.$item)(_templateObject14$2 || (_templateObject14$2 = _taggedTemplateLiteral(["FantasyRealm guest pass"]))))], [(0, libram_1.$item)(_templateObject15$2 || (_templateObject15$2 = _taggedTemplateLiteral(["Guzzlrbuck"]))), currency((0, libram_1.$item)(_templateObject16$2 || (_templateObject16$2 = _taggedTemplateLiteral(["Never Don't Stop Not Striving"]))))]].concat(_toConsumableArray(complexCandy()), [[(0, libram_1.$item)(_templateObject17$2 || (_templateObject17$2 = _taggedTemplateLiteral(["Merc Core deployment orders"]))), () => value((0, libram_1.$item)(_templateObject18$2 || (_templateObject18$2 = _taggedTemplateLiteral(["one-day ticket to Conspiracy Island"]))))], [(0, libram_1.$item)(_templateObject19$2 || (_templateObject19$2 = _taggedTemplateLiteral(["free-range mushroom"]))), () => 3 * Math.max(value((0, libram_1.$item)(_templateObject20$2 || (_templateObject20$2 = _taggedTemplateLiteral(["mushroom tea"])))) - value((0, libram_1.$item)(_templateObject21$2 || (_templateObject21$2 = _taggedTemplateLiteral(["soda water"])))), value((0, libram_1.$item)(_templateObject22$2 || (_templateObject22$2 = _taggedTemplateLiteral(["mushroom whiskey"])))) - value((0, libram_1.$item)(_templateObject23$2 || (_templateObject23$2 = _taggedTemplateLiteral(["fermenting powder"])))), value((0, libram_1.$item)(_templateObject24$2 || (_templateObject24$2 = _taggedTemplateLiteral(["mushroom filet"])))))], [(0, libram_1.$item)(_templateObject25$2 || (_templateObject25$2 = _taggedTemplateLiteral(["little firkin"]))), () => _callSpread(averageValue, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject26$2 || (_templateObject26$2 = _taggedTemplateLiteral(["martini, screwdriver, strawberry daiquiri, margarita, vodka martini, tequila sunrise, bottle of Amontillado, barrel-aged martini, barrel gun"])))))], [(0, libram_1.$item)(_templateObject27$2 || (_templateObject27$2 = _taggedTemplateLiteral(["normal barrel"]))), () => _callSpread(averageValue, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject28$2 || (_templateObject28$2 = _taggedTemplateLiteral(["a little sump'm sump'm, pink pony, rockin' wagon, roll in the hay, slip 'n' slide, slap and tickle"])))))], [(0, libram_1.$item)(_templateObject29$2 || (_templateObject29$2 = _taggedTemplateLiteral(["big tun"]))), () => _callSpread(averageValue, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject30$2 || (_templateObject30$2 = _taggedTemplateLiteral(["gibson, gin and tonic, mimosette, tequila sunset, vodka and tonic, zmobie"])))))], [(0, libram_1.$item)(_templateObject31$2 || (_templateObject31$2 = _taggedTemplateLiteral(["weathered barrel"]))), () => _callSpread(averageValue, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject32$2 || (_templateObject32$2 = _taggedTemplateLiteral(["bean burrito, enchanted bean burrito, jumping bean burrito"])))))], [(0, libram_1.$item)(_templateObject33$2 || (_templateObject33$2 = _taggedTemplateLiteral(["dusty barrel"]))), () => _callSpread(averageValue, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject34$2 || (_templateObject34$2 = _taggedTemplateLiteral(["spicy bean burrito, spicy enchanted bean burrito, spicy jumping bean burrito"])))))], [(0, libram_1.$item)(_templateObject35$2 || (_templateObject35$2 = _taggedTemplateLiteral(["disintegrating barrel"]))), () => _callSpread(averageValue, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject36$2 || (_templateObject36$2 = _taggedTemplateLiteral(["insanely spicy bean burrito, insanely spicy enchanted bean burrito, insanely spicy jumping bean burrito"])))))], [(0, libram_1.$item)(_templateObject37$2 || (_templateObject37$2 = _taggedTemplateLiteral(["moist barrel"]))), () => _callSpread(averageValue, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject38$2 || (_templateObject38$2 = _taggedTemplateLiteral(["cast, concentrated magicalness pill, enchanted barbell, giant moxie weed, Mountain Stream soda"])))))], [(0, libram_1.$item)(_templateObject39$2 || (_templateObject39$2 = _taggedTemplateLiteral(["rotting barrel"]))), () => _callSpread(averageValue, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject40$2 || (_templateObject40$2 = _taggedTemplateLiteral(["Doc Galaktik's Ailment Ointment, extra-strength strongness elixir, jug-o-magicalness, Marquis de Poivre soda, suntan lotion of moxiousness"])))))], [(0, libram_1.$item)(_templateObject41$1 || (_templateObject41$1 = _taggedTemplateLiteral(["mouldering barrel"]))), () => _callSpread(averageValue, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject42$1 || (_templateObject42$1 = _taggedTemplateLiteral(["creepy ginger ale, haunted battery, scroll of drastic healing, synthetic marrow, the funk"])))))], [(0, libram_1.$item)(_templateObject43$1 || (_templateObject43$1 = _taggedTemplateLiteral(["barnacled barrel"]))), () => _callSpread(averageValue, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject44$1 || (_templateObject44$1 = _taggedTemplateLiteral(["Alewife\u2122 Ale, bazookafish bubble gum, beefy fish meat, eel battery, glistening fish meat, ink bladder, pufferfish spine, shark cartilage, slick fish meat, slug of rum, slug of shochu, slug of vodka, temporary teardrop tattoo"])))))], [(0, libram_1.$item)(_templateObject45$1 || (_templateObject45$1 = _taggedTemplateLiteral(["psychoanalytic jar"]))), () =>
+    var specialValueLookup = new Map([[(0, libram_1.$item)(_templateObject$e || (_templateObject$e = _taggedTemplateLiteral(["Freddy Kruegerand"]))), _callSpread(currency, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject2$a || (_templateObject2$a = _taggedTemplateLiteral(["bottle of Bloodweiser, electric Kool-Aid, Dreadsylvanian skeleton key"])))))], [(0, libram_1.$item)(_templateObject3$8 || (_templateObject3$8 = _taggedTemplateLiteral(["Beach Buck"]))), currency((0, libram_1.$item)(_templateObject4$7 || (_templateObject4$7 = _taggedTemplateLiteral(["one-day ticket to Spring Break Beach"]))))], [(0, libram_1.$item)(_templateObject5$6 || (_templateObject5$6 = _taggedTemplateLiteral(["Coinspiracy"]))), _callSpread(currency, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject6$5 || (_templateObject6$5 = _taggedTemplateLiteral(["Merc Core deployment orders, karma shawarma"])))))], [(0, libram_1.$item)(_templateObject7$3 || (_templateObject7$3 = _taggedTemplateLiteral(["FunFunds\u2122"]))), currency((0, libram_1.$item)(_templateObject8$3 || (_templateObject8$3 = _taggedTemplateLiteral(["one-day ticket to Dinseylandfill"]))))], [(0, libram_1.$item)(_templateObject9$2 || (_templateObject9$2 = _taggedTemplateLiteral(["Volcoino"]))), currency((0, libram_1.$item)(_templateObject0$2 || (_templateObject0$2 = _taggedTemplateLiteral(["one-day ticket to That 70s Volcano"]))))], [(0, libram_1.$item)(_templateObject1$2 || (_templateObject1$2 = _taggedTemplateLiteral(["Wal-Mart gift certificate"]))), currency((0, libram_1.$item)(_templateObject10$2 || (_templateObject10$2 = _taggedTemplateLiteral(["one-day ticket to The Glaciest"]))))], [(0, libram_1.$item)(_templateObject11$2 || (_templateObject11$2 = _taggedTemplateLiteral(["cop dollar"]))), currency((0, libram_1.$item)(_templateObject12$2 || (_templateObject12$2 = _taggedTemplateLiteral(["shoe gum"]))))], [(0, libram_1.$item)(_templateObject13$2 || (_templateObject13$2 = _taggedTemplateLiteral(["Rubee\u2122"]))), currency((0, libram_1.$item)(_templateObject14$2 || (_templateObject14$2 = _taggedTemplateLiteral(["FantasyRealm guest pass"]))))], [(0, libram_1.$item)(_templateObject15$2 || (_templateObject15$2 = _taggedTemplateLiteral(["Guzzlrbuck"]))), currency((0, libram_1.$item)(_templateObject16$2 || (_templateObject16$2 = _taggedTemplateLiteral(["Never Don't Stop Not Striving"]))))]].concat(_toConsumableArray(complexCandy()), [[(0, libram_1.$item)(_templateObject17$2 || (_templateObject17$2 = _taggedTemplateLiteral(["Merc Core deployment orders"]))), () => value((0, libram_1.$item)(_templateObject18$2 || (_templateObject18$2 = _taggedTemplateLiteral(["one-day ticket to Conspiracy Island"]))))], [(0, libram_1.$item)(_templateObject19$2 || (_templateObject19$2 = _taggedTemplateLiteral(["free-range mushroom"]))), () => 3 * Math.max(value((0, libram_1.$item)(_templateObject20$2 || (_templateObject20$2 = _taggedTemplateLiteral(["mushroom tea"])))) - value((0, libram_1.$item)(_templateObject21$2 || (_templateObject21$2 = _taggedTemplateLiteral(["soda water"])))), value((0, libram_1.$item)(_templateObject22$2 || (_templateObject22$2 = _taggedTemplateLiteral(["mushroom whiskey"])))) - value((0, libram_1.$item)(_templateObject23$2 || (_templateObject23$2 = _taggedTemplateLiteral(["fermenting powder"])))), value((0, libram_1.$item)(_templateObject24$2 || (_templateObject24$2 = _taggedTemplateLiteral(["mushroom filet"])))))], [(0, libram_1.$item)(_templateObject25$2 || (_templateObject25$2 = _taggedTemplateLiteral(["little firkin"]))), () => _callSpread(averageValue, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject26$2 || (_templateObject26$2 = _taggedTemplateLiteral(["martini, screwdriver, strawberry daiquiri, margarita, vodka martini, tequila sunrise, bottle of Amontillado, barrel-aged martini, barrel gun"])))))], [(0, libram_1.$item)(_templateObject27$2 || (_templateObject27$2 = _taggedTemplateLiteral(["normal barrel"]))), () => _callSpread(averageValue, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject28$2 || (_templateObject28$2 = _taggedTemplateLiteral(["a little sump'm sump'm, pink pony, rockin' wagon, roll in the hay, slip 'n' slide, slap and tickle"])))))], [(0, libram_1.$item)(_templateObject29$2 || (_templateObject29$2 = _taggedTemplateLiteral(["big tun"]))), () => _callSpread(averageValue, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject30$2 || (_templateObject30$2 = _taggedTemplateLiteral(["gibson, gin and tonic, mimosette, tequila sunset, vodka and tonic, zmobie"])))))], [(0, libram_1.$item)(_templateObject31$2 || (_templateObject31$2 = _taggedTemplateLiteral(["weathered barrel"]))), () => _callSpread(averageValue, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject32$2 || (_templateObject32$2 = _taggedTemplateLiteral(["bean burrito, enchanted bean burrito, jumping bean burrito"])))))], [(0, libram_1.$item)(_templateObject33$2 || (_templateObject33$2 = _taggedTemplateLiteral(["dusty barrel"]))), () => _callSpread(averageValue, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject34$2 || (_templateObject34$2 = _taggedTemplateLiteral(["spicy bean burrito, spicy enchanted bean burrito, spicy jumping bean burrito"])))))], [(0, libram_1.$item)(_templateObject35$2 || (_templateObject35$2 = _taggedTemplateLiteral(["disintegrating barrel"]))), () => _callSpread(averageValue, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject36$2 || (_templateObject36$2 = _taggedTemplateLiteral(["insanely spicy bean burrito, insanely spicy enchanted bean burrito, insanely spicy jumping bean burrito"])))))], [(0, libram_1.$item)(_templateObject37$2 || (_templateObject37$2 = _taggedTemplateLiteral(["moist barrel"]))), () => _callSpread(averageValue, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject38$2 || (_templateObject38$2 = _taggedTemplateLiteral(["cast, concentrated magicalness pill, enchanted barbell, giant moxie weed, Mountain Stream soda"])))))], [(0, libram_1.$item)(_templateObject39$2 || (_templateObject39$2 = _taggedTemplateLiteral(["rotting barrel"]))), () => _callSpread(averageValue, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject40$2 || (_templateObject40$2 = _taggedTemplateLiteral(["Doc Galaktik's Ailment Ointment, extra-strength strongness elixir, jug-o-magicalness, Marquis de Poivre soda, suntan lotion of moxiousness"])))))], [(0, libram_1.$item)(_templateObject41$1 || (_templateObject41$1 = _taggedTemplateLiteral(["mouldering barrel"]))), () => _callSpread(averageValue, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject42$1 || (_templateObject42$1 = _taggedTemplateLiteral(["creepy ginger ale, haunted battery, scroll of drastic healing, synthetic marrow, the funk"])))))], [(0, libram_1.$item)(_templateObject43$1 || (_templateObject43$1 = _taggedTemplateLiteral(["barnacled barrel"]))), () => _callSpread(averageValue, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject44$1 || (_templateObject44$1 = _taggedTemplateLiteral(["Alewife\u2122 Ale, bazookafish bubble gum, beefy fish meat, eel battery, glistening fish meat, ink bladder, pufferfish spine, shark cartilage, slick fish meat, slug of rum, slug of shochu, slug of vodka, temporary teardrop tattoo"])))))], [(0, libram_1.$item)(_templateObject45$1 || (_templateObject45$1 = _taggedTemplateLiteral(["psychoanalytic jar"]))), () =>
     // Exclude jick because he's rate-limited
     _callSpread(Math.max, Math, _toConsumableArray((0, libram_1.$items)(_templateObject46$1 || (_templateObject46$1 = _taggedTemplateLiteral(["jar of psychoses (The Meatsmith), jar of psychoses (The Captain of the Gourd), jar of psychoses (The Crackpot Mystic), jar of psychoses (The Pretentious Artist), jar of psychoses (The Old Man), jar of psychoses (The Suspicious-Looking Guy)"]))).map(jar => value(jar))))], [(0, libram_1.$item)(_templateObject47$1 || (_templateObject47$1 = _taggedTemplateLiteral(["warbear whosit"]))), () => (0.35 * _callSpread(averageValue, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject48$1 || (_templateObject48$1 = _taggedTemplateLiteral(["warbear auto-anvil, warbear chemistry lab, warbear high-efficiency still, warbear induction oven, warbear jackhammer drill press, warbear LP-ROM burner, warbear energy bracers, warbear exhaust manifold, warbear exo-arm, warbear foil hat, warbear laser beacon, warbear oil pan"]))))) + 0.65 * _callSpread(averageValue, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject49 || (_templateObject49 = _taggedTemplateLiteral(["warbear metalworking primer, warbear beeping telegram, warbear gyrocopter, warbear procedural hilarity drone, warbear robo-camouflage unit, warbear sequential gaiety distribution system"])))))) / 100]], _toConsumableArray((0, libram_1.$items)(_templateObject50 || (_templateObject50 = _taggedTemplateLiteral(["worthless gewgaw, worthless knick-knack, worthless trinket"]))).map(i => [i, _callSpread(currency, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject51 || (_templateObject51 = _taggedTemplateLiteral(["seal tooth, chisel, petrified noodles, jaba\xF1ero pepper, banjo strings, hot buttered roll, wooden figurine, ketchup, catsup, volleyball"])))).concat(_toConsumableArray((0, kolmafia_1.myClass)() === (0, libram_1.$class)(_templateObject52 || (_templateObject52 = _taggedTemplateLiteral(["Seal Clubber"]))) ? (0, libram_1.$items)(_templateObject53 || (_templateObject53 = _taggedTemplateLiteral(["figurine of an ancient seal"]))) : [])))])), [[(0, libram_1.$item)(_templateObject54 || (_templateObject54 = _taggedTemplateLiteral(["Boris's key"]))), () => value((0, libram_1.$item)(_templateObject55 || (_templateObject55 = _taggedTemplateLiteral(["Boris's key lime"])))) - value((0, libram_1.$item)(_templateObject56 || (_templateObject56 = _taggedTemplateLiteral(["lime"]))))], [(0, libram_1.$item)(_templateObject57 || (_templateObject57 = _taggedTemplateLiteral(["Jarlsberg's key"]))), () => value((0, libram_1.$item)(_templateObject58 || (_templateObject58 = _taggedTemplateLiteral(["Jarlsberg's key lime"])))) - value((0, libram_1.$item)(_templateObject59 || (_templateObject59 = _taggedTemplateLiteral(["lime"]))))], [(0, libram_1.$item)(_templateObject60 || (_templateObject60 = _taggedTemplateLiteral(["Sneaky Pete's key"]))), () => value((0, libram_1.$item)(_templateObject61 || (_templateObject61 = _taggedTemplateLiteral(["Sneaky Pete's key lime"])))) - value((0, libram_1.$item)(_templateObject62 || (_templateObject62 = _taggedTemplateLiteral(["lime"]))))], [(0, libram_1.$item)(_templateObject63 || (_templateObject63 = _taggedTemplateLiteral(["fat loot token"]))), _callSpread(currency, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject64 || (_templateObject64 = _taggedTemplateLiteral(["Boris's key, Jarlsberg's key, Sneaky Pete's key, Boris's ring, Jarlsberg's earring, Sneaky Pete's breath spray, potato sprout, sewing kit, Spellbook: Singer's Faithful Ocelot, Spellbook: Drescher's Annoying Noise, Spellbook: Walberg's Dim Bulb, dried gelatinous cube"])))))], [(0, libram_1.$item)(_templateObject65 || (_templateObject65 = _taggedTemplateLiteral(["inflammable leaf"]))), inflammableLeafCurrency()], [(0, libram_1.$item)(_templateObject66 || (_templateObject66 = _taggedTemplateLiteral(["envelope full of Meat"]))), () => 50_000], [(0, libram_1.$item)(_templateObject67 || (_templateObject67 = _taggedTemplateLiteral(["crystalline cheer"]))), _callSpread(currency, void 0, _toConsumableArray((0, libram_1.$items)(_templateObject68 || (_templateObject68 = _taggedTemplateLiteral(["stale cheer wine, stale Cheer-E-Os, Cheer-Up soda, cheer-o-gram, cheerful antler hat, cheerful Crimbo sweater, cheerful pajama pants"])))))], [(0, libram_1.$item)(_templateObject69 || (_templateObject69 = _taggedTemplateLiteral(["knucklebone"]))), () => value((0, libram_1.$item)(_templateObject70 || (_templateObject70 = _taggedTemplateLiteral(["tiny plastic sword"])))) / 2927]], _toConsumableArray(kolmafia_1.Familiar.all().map(f => (0, kolmafia_1.familiarEquipment)(f)).filter(i => i !== libram_1.$item.none && i.tradeable && i.discardable).map(i => [i, () => Math.min(saleValue(i, false), value((0, libram_1.$item)(_templateObject71 || (_templateObject71 = _taggedTemplateLiteral(["box of Familiar Jacks"])))))])), _toConsumableArray(inputValues)));
     var exclusions = new Set([// For tradeable items which can be "consumed" infinitely
@@ -24703,7 +24705,7 @@ var guzzlr = {};
 
 var lib$1 = {};
 
-var _templateObject$c, _templateObject2$7, _templateObject3$6, _templateObject4$5, _templateObject5$4, _templateObject6$3, _templateObject7$1, _templateObject8$1, _templateObject9$1, _templateObject0$1, _templateObject1$1, _templateObject10$1, _templateObject11$1, _templateObject12$1, _templateObject13$1, _templateObject14$1, _templateObject15$1, _templateObject16$1, _templateObject17$1, _templateObject18$1, _templateObject19$1, _templateObject20$1, _templateObject21$1, _templateObject22$1, _templateObject23$1, _templateObject24$1, _templateObject25$1, _templateObject26$1, _templateObject27$1, _templateObject28$1, _templateObject29$1, _templateObject30$1, _templateObject31$1, _templateObject32$1, _templateObject33$1, _templateObject34$1, _templateObject35$1, _templateObject36$1, _templateObject37$1, _templateObject38$1, _templateObject39$1, _templateObject40$1, _templateObject41, _templateObject42, _templateObject43, _templateObject44, _templateObject45, _templateObject46, _templateObject47, _templateObject48;
+var _templateObject$d, _templateObject2$9, _templateObject3$7, _templateObject4$6, _templateObject5$5, _templateObject6$4, _templateObject7$2, _templateObject8$2, _templateObject9$1, _templateObject0$1, _templateObject1$1, _templateObject10$1, _templateObject11$1, _templateObject12$1, _templateObject13$1, _templateObject14$1, _templateObject15$1, _templateObject16$1, _templateObject17$1, _templateObject18$1, _templateObject19$1, _templateObject20$1, _templateObject21$1, _templateObject22$1, _templateObject23$1, _templateObject24$1, _templateObject25$1, _templateObject26$1, _templateObject27$1, _templateObject28$1, _templateObject29$1, _templateObject30$1, _templateObject31$1, _templateObject32$1, _templateObject33$1, _templateObject34$1, _templateObject35$1, _templateObject36$1, _templateObject37$1, _templateObject38$1, _templateObject39$1, _templateObject40$1, _templateObject41, _templateObject42, _templateObject43, _templateObject44, _templateObject45, _templateObject46, _templateObject47, _templateObject48;
 var hasRequiredLib$1;
 function requireLib$1() {
   if (hasRequiredLib$1) return lib$1;
@@ -24735,28 +24737,28 @@ function requireLib$1() {
     }
     exports.UnlockableZones = [{
       zone: "Spaaace",
-      available: () => (0, libram_1.have)((0, libram_1.$effect)(_templateObject$c || (_templateObject$c = _taggedTemplateLiteral(["Transpondent"])))),
-      unlocker: (0, libram_1.$item)(_templateObject2$7 || (_templateObject2$7 = _taggedTemplateLiteral(["transporter transponder"]))),
+      available: () => (0, libram_1.have)((0, libram_1.$effect)(_templateObject$d || (_templateObject$d = _taggedTemplateLiteral(["Transpondent"])))),
+      unlocker: (0, libram_1.$item)(_templateObject2$9 || (_templateObject2$9 = _taggedTemplateLiteral(["transporter transponder"]))),
       noInv: false
     }, {
       zone: "Wormwood",
-      available: () => (0, libram_1.have)((0, libram_1.$effect)(_templateObject3$6 || (_templateObject3$6 = _taggedTemplateLiteral(["Absinthe-Minded"])))),
-      unlocker: (0, libram_1.$item)(_templateObject4$5 || (_templateObject4$5 = _taggedTemplateLiteral(["tiny bottle of absinthe"]))),
+      available: () => (0, libram_1.have)((0, libram_1.$effect)(_templateObject3$7 || (_templateObject3$7 = _taggedTemplateLiteral(["Absinthe-Minded"])))),
+      unlocker: (0, libram_1.$item)(_templateObject4$6 || (_templateObject4$6 = _taggedTemplateLiteral(["tiny bottle of absinthe"]))),
       noInv: false
     }, {
       zone: "Rabbit Hole",
-      available: () => (0, libram_1.have)((0, libram_1.$effect)(_templateObject5$4 || (_templateObject5$4 = _taggedTemplateLiteral(["Down the Rabbit Hole"])))),
-      unlocker: (0, libram_1.$item)(_templateObject6$3 || (_templateObject6$3 = _taggedTemplateLiteral(["\"DRINK ME\" potion"]))),
+      available: () => (0, libram_1.have)((0, libram_1.$effect)(_templateObject5$5 || (_templateObject5$5 = _taggedTemplateLiteral(["Down the Rabbit Hole"])))),
+      unlocker: (0, libram_1.$item)(_templateObject6$4 || (_templateObject6$4 = _taggedTemplateLiteral(["\"DRINK ME\" potion"]))),
       noInv: false
     }, {
       zone: "Conspiracy Island",
       available: () => (0, libram_1.realmAvailable)("spooky"),
-      unlocker: (0, libram_1.$item)(_templateObject7$1 || (_templateObject7$1 = _taggedTemplateLiteral(["one-day ticket to Conspiracy Island"]))),
+      unlocker: (0, libram_1.$item)(_templateObject7$2 || (_templateObject7$2 = _taggedTemplateLiteral(["one-day ticket to Conspiracy Island"]))),
       noInv: true
     }, {
       zone: "Dinseylandfill",
       available: () => (0, libram_1.realmAvailable)("stench"),
-      unlocker: (0, libram_1.$item)(_templateObject8$1 || (_templateObject8$1 = _taggedTemplateLiteral(["one-day ticket to Dinseylandfill"]))),
+      unlocker: (0, libram_1.$item)(_templateObject8$2 || (_templateObject8$2 = _taggedTemplateLiteral(["one-day ticket to Dinseylandfill"]))),
       noInv: true
     }, {
       zone: "The Glaciest",
@@ -25040,7 +25042,7 @@ function requireLib$1() {
   return lib$1;
 }
 
-var _templateObject$b;
+var _templateObject$c;
 var hasRequiredGuzzlr;
 function requireGuzzlr() {
   if (hasRequiredGuzzlr) return guzzlr;
@@ -25100,7 +25102,7 @@ function requireGuzzlr() {
   }
   function guzzlrFactory(type, locationSkiplist, options) {
     if (libram_1.Guzzlr.have() && type !== "freerun") {
-      var buckValue = options.itemValue((0, libram_1.$item)(_templateObject$b || (_templateObject$b = _taggedTemplateLiteral(["Guzzlrbuck"]))));
+      var buckValue = options.itemValue((0, libram_1.$item)(_templateObject$c || (_templateObject$c = _taggedTemplateLiteral(["Guzzlrbuck"]))));
       acceptGuzzlrQuest(options, locationSkiplist);
       var location = libram_1.Guzzlr.getLocation();
       if (location !== null) {
@@ -25129,7 +25131,7 @@ function requireGuzzlr() {
 
 var lovebugs = {};
 
-var _templateObject$a, _templateObject2$6, _templateObject3$5, _templateObject4$4, _templateObject5$3, _templateObject6$2;
+var _templateObject$b, _templateObject2$8, _templateObject3$6, _templateObject4$5, _templateObject5$4, _templateObject6$3;
 var hasRequiredLovebugs;
 function requireLovebugs() {
   if (hasRequiredLovebugs) return lovebugs;
@@ -25144,16 +25146,16 @@ function requireLovebugs() {
   // exclude barf mountain because we spend most of our turns there anyway
   {
     element: "cold",
-    location: (0, libram_1.$location)(_templateObject$a || (_templateObject$a = _taggedTemplateLiteral(["VYKEA"]))),
-    currency: (0, libram_1.$item)(_templateObject2$6 || (_templateObject2$6 = _taggedTemplateLiteral(["Wal-Mart gift certificate"])))
+    location: (0, libram_1.$location)(_templateObject$b || (_templateObject$b = _taggedTemplateLiteral(["VYKEA"]))),
+    currency: (0, libram_1.$item)(_templateObject2$8 || (_templateObject2$8 = _taggedTemplateLiteral(["Wal-Mart gift certificate"])))
   }, {
     element: "sleaze",
-    location: (0, libram_1.$location)(_templateObject3$5 || (_templateObject3$5 = _taggedTemplateLiteral(["The Fun-Guy Mansion"]))),
-    currency: (0, libram_1.$item)(_templateObject4$4 || (_templateObject4$4 = _taggedTemplateLiteral(["Beach Buck"])))
+    location: (0, libram_1.$location)(_templateObject3$6 || (_templateObject3$6 = _taggedTemplateLiteral(["The Fun-Guy Mansion"]))),
+    currency: (0, libram_1.$item)(_templateObject4$5 || (_templateObject4$5 = _taggedTemplateLiteral(["Beach Buck"])))
   }, {
     element: "spooky",
-    location: (0, libram_1.$location)(_templateObject5$3 || (_templateObject5$3 = _taggedTemplateLiteral(["The Deep Dark Jungle"]))),
-    currency: (0, libram_1.$item)(_templateObject6$2 || (_templateObject6$2 = _taggedTemplateLiteral(["Coinspiracy"])))
+    location: (0, libram_1.$location)(_templateObject5$4 || (_templateObject5$4 = _taggedTemplateLiteral(["The Deep Dark Jungle"]))),
+    currency: (0, libram_1.$item)(_templateObject6$3 || (_templateObject6$3 = _taggedTemplateLiteral(["Coinspiracy"])))
   }];
   function lovebugsFactory(type, _locationSkiplist, options) {
     if ((0, libram_1.get)("lovebugsUnlocked") && type !== "freerun") {
@@ -25166,7 +25168,7 @@ function requireLovebugs() {
 
 var itemdrop = {};
 
-var _templateObject$9;
+var _templateObject$a;
 var hasRequiredItemdrop;
 function requireItemdrop() {
   if (hasRequiredItemdrop) return itemdrop;
@@ -25180,7 +25182,7 @@ function requireItemdrop() {
   var lib_1 = requireLib$1();
   function valueMonster(m, forceItemDrops, options) {
     var canDuplicate = libram_1.SourceTerminal.have() && libram_1.SourceTerminal.duplicateUsesRemaining() > 0;
-    var canMctwist = (0, libram_1.have)((0, libram_1.$item)(_templateObject$9 || (_templateObject$9 = _taggedTemplateLiteral(["pro skateboard"])))) && !(0, libram_1.get)("_epicMcTwistUsed");
+    var canMctwist = (0, libram_1.have)((0, libram_1.$item)(_templateObject$a || (_templateObject$a = _taggedTemplateLiteral(["pro skateboard"])))) && !(0, libram_1.get)("_epicMcTwistUsed");
     var possibleDuplicateFactor = 2 ** [canDuplicate, canMctwist].filter(Boolean).length;
     var items = (0, kolmafia_1.itemDropsArray)(m).filter(drop => ["", "n"].includes(drop.type));
     var duplicateFactor = !m.attributes.includes("NOCOPY") ? possibleDuplicateFactor : 1;
@@ -25217,7 +25219,7 @@ function requireItemdrop() {
 
 var eightbit = {};
 
-var _templateObject$8, _templateObject2$5, _templateObject3$4, _templateObject4$3, _templateObject5$2, _templateObject6$1;
+var _templateObject$9, _templateObject2$7, _templateObject3$5, _templateObject4$4, _templateObject5$3, _templateObject6$2;
 var hasRequiredEightbit;
 function requireEightbit() {
   if (hasRequiredEightbit) return eightbit;
@@ -25236,17 +25238,17 @@ function requireEightbit() {
     exports.TREASURE_HOUSE_FAT_LOOT_TOKEN_COST = 20000;
     // taken from tour guide, who took it from beldur
     var locationColor = {
-      black: (0, libram_1.$location)(_templateObject$8 || (_templateObject$8 = _taggedTemplateLiteral(["Vanya's Castle"]))),
-      blue: (0, libram_1.$location)(_templateObject2$5 || (_templateObject2$5 = _taggedTemplateLiteral(["Megalo-City"]))),
-      green: (0, libram_1.$location)(_templateObject3$4 || (_templateObject3$4 = _taggedTemplateLiteral(["Hero's Field"]))),
-      red: (0, libram_1.$location)(_templateObject4$3 || (_templateObject4$3 = _taggedTemplateLiteral(["The Fungus Plains"])))
+      black: (0, libram_1.$location)(_templateObject$9 || (_templateObject$9 = _taggedTemplateLiteral(["Vanya's Castle"]))),
+      blue: (0, libram_1.$location)(_templateObject2$7 || (_templateObject2$7 = _taggedTemplateLiteral(["Megalo-City"]))),
+      green: (0, libram_1.$location)(_templateObject3$5 || (_templateObject3$5 = _taggedTemplateLiteral(["Hero's Field"]))),
+      red: (0, libram_1.$location)(_templateObject4$4 || (_templateObject4$4 = _taggedTemplateLiteral(["The Fungus Plains"])))
     };
     function value(color, options) {
       var denominator = options.ascend ? (0, libram_1.get)("8BitScore") - exports.TREASURE_HOUSE_FAT_LOOT_TOKEN_COST : exports.TREASURE_HOUSE_FAT_LOOT_TOKEN_COST;
-      return options.itemValue((0, libram_1.$item)(_templateObject5$2 || (_templateObject5$2 = _taggedTemplateLiteral(["fat loot token"])))) * (0, kolmafia_1.eightBitPoints)(locationColor[color]) / denominator;
+      return options.itemValue((0, libram_1.$item)(_templateObject5$3 || (_templateObject5$3 = _taggedTemplateLiteral(["fat loot token"])))) * (0, kolmafia_1.eightBitPoints)(locationColor[color]) / denominator;
     }
     function eightbitFactory(type, locationSkiplist, options) {
-      if ((0, libram_1.have)((0, libram_1.$item)(_templateObject6$1 || (_templateObject6$1 = _taggedTemplateLiteral(["continuum transfunctioner"])))) && !["backup", "freerun"].includes(type) && (0, libram_1.get)("8BitScore") < exports.TREASURE_HOUSE_FAT_LOOT_TOKEN_COST) {
+      if ((0, libram_1.have)((0, libram_1.$item)(_templateObject6$2 || (_templateObject6$2 = _taggedTemplateLiteral(["continuum transfunctioner"])))) && !["backup", "freerun"].includes(type) && (0, libram_1.get)("8BitScore") < exports.TREASURE_HOUSE_FAT_LOOT_TOKEN_COST) {
         return exports.bonusColor.map(color => new lib_1.WandererTarget("8-bit (".concat(color, ")"), locationColor[color], value(color, options))).filter(t => !locationSkiplist.includes(t.location));
       }
       return [];
@@ -25257,7 +25259,7 @@ function requireEightbit() {
 
 var gingerbreadcity = {};
 
-var _templateObject$7, _templateObject2$4, _templateObject3$3;
+var _templateObject$8, _templateObject2$6, _templateObject3$4;
 var hasRequiredGingerbreadcity;
 function requireGingerbreadcity() {
   if (hasRequiredGingerbreadcity) return gingerbreadcity;
@@ -25270,11 +25272,11 @@ function requireGingerbreadcity() {
   var lib_1 = requireLib$1();
   var libram_1 = require$$2;
   function gingerbreadFactory(type, _locationSkiplist, options) {
-    if (type !== "wanderer" && libram_1.GingerBread.available() && libram_1.GingerBread.minutesToMidnight() !== 0 && libram_1.GingerBread.minutesToNoon() !== 0 && (libram_1.GingerBread.minutesToMidnight() > 0 && ((0, kolmafia_1.availableAmount)((0, libram_1.$item)(_templateObject$7 || (_templateObject$7 = _taggedTemplateLiteral(["sprinkles"])))) > 5 || (0, kolmafia_1.haveOutfit)("gingerbread best")) || libram_1.GingerBread.minutesToNoon() > 0)) {
+    if (type !== "wanderer" && libram_1.GingerBread.available() && libram_1.GingerBread.minutesToMidnight() !== 0 && libram_1.GingerBread.minutesToNoon() !== 0 && (libram_1.GingerBread.minutesToMidnight() > 0 && ((0, kolmafia_1.availableAmount)((0, libram_1.$item)(_templateObject$8 || (_templateObject$8 = _taggedTemplateLiteral(["sprinkles"])))) > 5 || (0, kolmafia_1.haveOutfit)("gingerbread best")) || libram_1.GingerBread.minutesToNoon() > 0)) {
       var turnsUntilNextNC = libram_1.GingerBread.minutesToNoon() > 0 ? libram_1.GingerBread.minutesToNoon() : libram_1.GingerBread.minutesToMidnight();
-      return [new lib_1.WandererTarget("Gingerbread Minutes", (0, libram_1.$location)(_templateObject2$4 || (_templateObject2$4 = _taggedTemplateLiteral(["Gingerbread Civic Center"]))),
+      return [new lib_1.WandererTarget("Gingerbread Minutes", (0, libram_1.$location)(_templateObject2$6 || (_templateObject2$6 = _taggedTemplateLiteral(["Gingerbread Civic Center"]))),
       // 50 value is arbitrary until we have proper valuation of our options from Midnight and Noons NCs
-      (0, lib_1.wandererTurnsAvailableToday)(options, (0, libram_1.$location)(_templateObject3$3 || (_templateObject3$3 = _taggedTemplateLiteral(["Gingerbread Civic Center"]))), false) > turnsUntilNextNC ? 50 : 0)];
+      (0, lib_1.wandererTurnsAvailableToday)(options, (0, libram_1.$location)(_templateObject3$4 || (_templateObject3$4 = _taggedTemplateLiteral(["Gingerbread Civic Center"]))), false) > turnsUntilNextNC ? 50 : 0)];
     }
     return [];
   }
@@ -25306,7 +25308,7 @@ function requireUltrarare() {
 
 var cookbookbatquest = {};
 
-var _templateObject$6;
+var _templateObject$7;
 var hasRequiredCookbookbatquest;
 function requireCookbookbatquest() {
   if (hasRequiredCookbookbatquest) return cookbookbatquest;
@@ -25322,7 +25324,7 @@ function requireCookbookbatquest() {
     var questReward = (0, libram_1.get)("_cookbookbatQuestIngredient");
     var questMonster = (0, libram_1.get)("_cookbookbatQuestMonster");
     // TODO: These are fixed in mafia (we get the correct location), however we cannot use peridot to target them for cookbookbat specifically, because we cannot know which monster cookbookbat wants because of duplicate names
-    var blackListedLocations = (0, libram_1.$locations)(_templateObject$6 || (_templateObject$6 = _taggedTemplateLiteral(["The Orcish Frat House, The Orcish Frat House (Bombed Back to the Stone Age)"])));
+    var blackListedLocations = (0, libram_1.$locations)(_templateObject$7 || (_templateObject$7 = _taggedTemplateLiteral(["The Orcish Frat House, The Orcish Frat House (Bombed Back to the Stone Age)"])));
     if (["yellow ray", "freefight", "freerun"].includes(type) &&
     // Runs still get you the quest reward
     questLocation && questReward && questMonster && !locationSkiplist.includes(questLocation) && !blackListedLocations.includes(questLocation)) {
@@ -25363,7 +25365,7 @@ function requireBofa() {
   return bofa;
 }
 
-var _templateObject$5, _templateObject2$3, _templateObject3$2, _templateObject4$2, _templateObject5$1, _templateObject6, _templateObject7, _templateObject8, _templateObject9, _templateObject0, _templateObject1, _templateObject10, _templateObject11, _templateObject12, _templateObject13, _templateObject14, _templateObject15, _templateObject16, _templateObject17, _templateObject18, _templateObject19, _templateObject20, _templateObject21, _templateObject22, _templateObject23, _templateObject24, _templateObject25, _templateObject26, _templateObject27, _templateObject28, _templateObject29, _templateObject30, _templateObject31, _templateObject32, _templateObject33, _templateObject34, _templateObject35, _templateObject36, _templateObject37, _templateObject38, _templateObject39, _templateObject40;
+var _templateObject$6, _templateObject2$5, _templateObject3$3, _templateObject4$3, _templateObject5$2, _templateObject6$1, _templateObject7$1, _templateObject8$1, _templateObject9, _templateObject0, _templateObject1, _templateObject10, _templateObject11, _templateObject12, _templateObject13, _templateObject14, _templateObject15, _templateObject16, _templateObject17, _templateObject18, _templateObject19, _templateObject20, _templateObject21, _templateObject22, _templateObject23, _templateObject24, _templateObject25, _templateObject26, _templateObject27, _templateObject28, _templateObject29, _templateObject30, _templateObject31, _templateObject32, _templateObject33, _templateObject34, _templateObject35, _templateObject36, _templateObject37, _templateObject38, _templateObject39, _templateObject40;
 var hasRequiredWanderer;
 function requireWanderer() {
   if (hasRequiredWanderer) return wanderer;
@@ -25384,7 +25386,7 @@ function requireWanderer() {
   var cookbookbatquest_1 = requireCookbookbatquest();
   var bofa_1 = requireBofa();
   function sober() {
-    return (0, kolmafia_1.myInebriety)() <= (0, kolmafia_1.inebrietyLimit)() + ((0, kolmafia_1.myFamiliar)() === (0, libram_1.$familiar)(_templateObject$5 || (_templateObject$5 = _taggedTemplateLiteral(["Stooper"]))) ? -1 : 0);
+    return (0, kolmafia_1.myInebriety)() <= (0, kolmafia_1.inebrietyLimit)() + ((0, kolmafia_1.myFamiliar)() === (0, libram_1.$familiar)(_templateObject$6 || (_templateObject$6 = _taggedTemplateLiteral(["Stooper"]))) ? -1 : 0);
   }
   var wanderFactories = [lib_1.defaultFactory, itemdrop_1.itemDropFactory, lovebugs_1.lovebugsFactory, guzzlr_1.guzzlrFactory, eightbit_1.eightbitFactory, gingerbreadcity_1.gingerbreadFactory, ultrarare_1.ultraRareFactory, cookbookbatquest_1.cookbookbatQuestFactory, bofa_1.bofaFactory];
   function zoneAverageMonsterValue(location, monsterValues) {
@@ -25502,25 +25504,25 @@ function requireWanderer() {
       return {
         location: candidate.location,
         peridotMonster: candidate.peridotMonster,
-        familiar: candidate.targets.find(t => t.name.includes("Cookbookbat")) ? (0, libram_1.$familiar)(_templateObject2$3 || (_templateObject2$3 = _taggedTemplateLiteral(["Cookbookbat"]))) : (0, libram_1.$familiar)(_templateObject3$2 || (_templateObject3$2 = _taggedTemplateLiteral(["none"])))
+        familiar: candidate.targets.find(t => t.name.includes("Cookbookbat")) ? (0, libram_1.$familiar)(_templateObject2$5 || (_templateObject2$5 = _taggedTemplateLiteral(["Cookbookbat"]))) : (0, libram_1.$familiar)(_templateObject3$3 || (_templateObject3$3 = _taggedTemplateLiteral(["none"])))
       };
     }
   }
   var WandererManager = /*#__PURE__*/function () {
     function WandererManager(_options) {
       _classCallCheck(this, WandererManager);
-      _defineProperty(this, "unsupportedChoices", new Map([[(0, libram_1.$location)(_templateObject4$2 || (_templateObject4$2 = _taggedTemplateLiteral(["The Spooky Forest"]))), {
+      _defineProperty(this, "unsupportedChoices", new Map([[(0, libram_1.$location)(_templateObject4$3 || (_templateObject4$3 = _taggedTemplateLiteral(["The Spooky Forest"]))), {
         502: 2,
         505: 2
-      }], [(0, libram_1.$location)(_templateObject5$1 || (_templateObject5$1 = _taggedTemplateLiteral(["Guano Junction"]))), {
+      }], [(0, libram_1.$location)(_templateObject5$2 || (_templateObject5$2 = _taggedTemplateLiteral(["Guano Junction"]))), {
         1427: 1
-      }], [(0, libram_1.$location)(_templateObject6 || (_templateObject6 = _taggedTemplateLiteral(["The Hidden Apartment Building"]))), {
+      }], [(0, libram_1.$location)(_templateObject6$1 || (_templateObject6$1 = _taggedTemplateLiteral(["The Hidden Apartment Building"]))), {
         780: 6,
         1578: 6
-      }], [(0, libram_1.$location)(_templateObject7 || (_templateObject7 = _taggedTemplateLiteral(["The Black Forest"]))), {
+      }], [(0, libram_1.$location)(_templateObject7$1 || (_templateObject7$1 = _taggedTemplateLiteral(["The Black Forest"]))), {
         923: 1,
         924: 1
-      }], [(0, libram_1.$location)(_templateObject8 || (_templateObject8 = _taggedTemplateLiteral(["LavaCo\u2122 Lamp Factory"]))), {
+      }], [(0, libram_1.$location)(_templateObject8$1 || (_templateObject8$1 = _taggedTemplateLiteral(["LavaCo\u2122 Lamp Factory"]))), {
         1091: 9
       }], [(0, libram_1.$location)(_templateObject9 || (_templateObject9 = _taggedTemplateLiteral(["The Haunted Laboratory"]))), {
         884: 6
@@ -25727,7 +25729,7 @@ function requireLib() {
   return lib;
 }
 
-var _templateObject$4, _templateObject2$2, _templateObject3$1, _templateObject4$1, _templateObject5;
+var _templateObject$5, _templateObject2$4, _templateObject3$2, _templateObject4$2, _templateObject5$1;
 var hasRequiredAutumnaton;
 function requireAutumnaton() {
   if (hasRequiredAutumnaton) return autumnaton;
@@ -25761,9 +25763,9 @@ function requireAutumnaton() {
       value: function seasonalItemValue(location, seasonalOverride) {
         var _libram_1$AutumnAton$;
         // Find the value of the drops based on zone difficulty/type
-        var autumnItems = (0, libram_1.$items)(_templateObject$4 || (_templateObject$4 = _taggedTemplateLiteral(["autumn leaf, AutumnFest ale, autumn breeze, autumn dollar, autumn years wisdom"])));
+        var autumnItems = (0, libram_1.$items)(_templateObject$5 || (_templateObject$5 = _taggedTemplateLiteral(["autumn leaf, AutumnFest ale, autumn breeze, autumn dollar, autumn years wisdom"])));
         var avgValueOfRandomAutumnItem = this.averageItemValue.apply(this, _toConsumableArray(autumnItems));
-        var autumnMeltables = (0, libram_1.$items)(_templateObject2$2 || (_templateObject2$2 = _taggedTemplateLiteral(["autumn debris shield, autumn leaf pendant, autumn sweater-weather sweater"])));
+        var autumnMeltables = (0, libram_1.$items)(_templateObject2$4 || (_templateObject2$4 = _taggedTemplateLiteral(["autumn debris shield, autumn leaf pendant, autumn sweater-weather sweater"])));
         var autumnItem = (_libram_1$AutumnAton$ = libram_1.AutumnAton.getUniques(location)) === null || _libram_1$AutumnAton$ === void 0 ? void 0 : _libram_1$AutumnAton$.item;
         var seasonalItemDrops = seasonalOverride ?? libram_1.AutumnAton.seasonalItems();
         if (autumnItem) {
@@ -25778,8 +25780,8 @@ function requireAutumnaton() {
     }, {
       key: "averageValue",
       value: function averageValue(location, acuityOverride, slotOverride) {
-        if (location === (0, libram_1.$location)(_templateObject3$1 || (_templateObject3$1 = _taggedTemplateLiteral(["Shadow Rift"])))) {
-          (0, kolmafia_1.setLocation)((0, libram_1.$location)(_templateObject4$1 || (_templateObject4$1 = _taggedTemplateLiteral(["Shadow Rift"]))));
+        if (location === (0, libram_1.$location)(_templateObject3$2 || (_templateObject3$2 = _taggedTemplateLiteral(["Shadow Rift"])))) {
+          (0, kolmafia_1.setLocation)((0, libram_1.$location)(_templateObject4$2 || (_templateObject4$2 = _taggedTemplateLiteral(["Shadow Rift"]))));
         } // FIXME This bypasses a mafia bug where ingress is not updated
         var monsters = (0, lib_2.availableMonsters)(location);
         if (monsters.length === 0) {
@@ -25933,7 +25935,7 @@ function requireAutumnaton() {
       }
     }]);
   }();
-  _defineProperty(AutumnAtonManager, "locationBanlist", (0, libram_1.$locations)(_templateObject5 || (_templateObject5 = _taggedTemplateLiteral(["The Daily Dungeon"]))));
+  _defineProperty(AutumnAtonManager, "locationBanlist", (0, libram_1.$locations)(_templateObject5$1 || (_templateObject5$1 = _taggedTemplateLiteral(["The Daily Dungeon"]))));
   // The Daily Dungeon has no native monsters
   _defineProperty(AutumnAtonManager, "profitRelevantUpgrades", ["leftarm1", "leftleg1", "rightarm1", "rightleg1", "cowcatcher", "periscope", "radardish"]);
   autumnaton.AutumnAtonManager = AutumnAtonManager;
@@ -26037,12 +26039,25 @@ function requireDist() {
 var distExports = requireDist();
 
 var PROFIT_PREF = "_loopsieProfits";
-function load() {
+function loadProfits() {
   try {
     return JSON.parse(get$2(PROFIT_PREF, "") || "{}");
   } catch (_unused) {
     return {};
   }
+}
+function totalProfits(records) {
+  return Object.values(records).reduce((sum, r) => ({
+    meat: sum.meat + r.meat,
+    items: sum.items + r.items,
+    turns: sum.turns + r.turns,
+    minutes: sum.minutes + r.minutes
+  }), {
+    meat: 0,
+    items: 0,
+    turns: 0,
+    minutes: 0
+  });
 }
 
 /**
@@ -26054,7 +26069,7 @@ var ProfitTracker = /*#__PURE__*/function () {
 
   function ProfitTracker() {
     _classCallCheck(this, ProfitTracker);
-    _defineProperty(this, "records", load());
+    _defineProperty(this, "records", loadProfits());
     this.reset();
   }
   return _createClass(ProfitTracker, [{
@@ -26096,6 +26111,7 @@ var ProfitTracker = /*#__PURE__*/function () {
     value: function print() {
       var entries = Object.entries(this.records);
       if (entries.length === 0) return;
+      var total = totalProfits(this.records);
       require$$0.print("");
       require$$0.print("== loopsie today ==", "blue");
       for (var _i = 0, _entries = entries; _i < _entries.length; _i++) {
@@ -26104,27 +26120,12 @@ var ProfitTracker = /*#__PURE__*/function () {
           r = _entries$_i[1];
         require$$0.print("".concat(tag, ": ").concat(numberWithCommas(r.meat), " meat + ").concat(numberWithCommas(r.items), " items, ").concat(r.turns, " turns, ").concat(Math.round(r.minutes), " min"));
       }
-      var total = entries.reduce((sum, _ref) => {
-        var _ref2 = _slicedToArray(_ref, 2),
-          r = _ref2[1];
-        return {
-          meat: sum.meat + r.meat,
-          items: sum.items + r.items,
-          turns: sum.turns + r.turns,
-          minutes: sum.minutes + r.minutes
-        };
-      }, {
-        meat: 0,
-        items: 0,
-        turns: 0,
-        minutes: 0
-      });
       require$$0.print("Total: ".concat(numberWithCommas(total.meat + total.items), " (").concat(numberWithCommas(total.meat), " meat + ").concat(numberWithCommas(total.items), " items), ").concat(total.turns, " turns, ").concat(Math.round(total.minutes), " min"), "blue");
     }
   }]);
 }();
 
-var _templateObject$3, _templateObject2$1;
+var _templateObject$4, _templateObject2$3;
 var LoopsieEngine = /*#__PURE__*/function (_Engine) {
   function LoopsieEngine(tasks, completed) {
     var _this;
@@ -26177,7 +26178,7 @@ var LoopsieEngine = /*#__PURE__*/function (_Engine) {
     key: "prepare",
     value: function prepare(task) {
       // Garbo and friends refuse to start while Beaten Up, and it's always cheap to fix
-      if (have$1g($effect(_templateObject$3 || (_templateObject$3 = _taggedTemplateLiteral(["Beaten Up"]))))) uneffect($effect(_templateObject2$1 || (_templateObject2$1 = _taggedTemplateLiteral(["Beaten Up"]))));
+      if (have$1g($effect(_templateObject$4 || (_templateObject$4 = _taggedTemplateLiteral(["Beaten Up"]))))) uneffect($effect(_templateObject2$3 || (_templateObject2$3 = _taggedTemplateLiteral(["Beaten Up"]))));
       _superPropGet(LoopsieEngine, "prepare", this)([task]);
     }
   }, {
@@ -26265,7 +26266,7 @@ function once(name, command, scope) {
   }, extra);
 }
 
-var _templateObject$2;
+var _templateObject$3, _templateObject2$2;
 var clearKmails = () => once("Clear Kmails", "clearkmails", "day");
 
 /** One section per day from Dec 1st up to and including Crimbo */
@@ -26294,14 +26295,28 @@ function openAdventSections() {
 var adventCalendar = () => once("Advent Calendar", openAdventSections, "day", {
   ready: adventSeason
 });
-var displayToast = () => once("Display Toast", "GausieLeaderboard toast", "day");
+var toast = $item(_templateObject$3 || (_templateObject$3 = _taggedTemplateLiteral(["toast"])));
+
+/** Every toast belongs in the display case, where the museum leaderboard counts it */
+function displayToast() {
+  return {
+    name: "Display Toast",
+    ready: require$$0.haveDisplay,
+    completed: () => require$$0.closetAmount(toast) + require$$0.storageAmount(toast) + require$$0.itemAmount(toast) === 0,
+    do: () => {
+      require$$0.takeCloset(require$$0.closetAmount(toast), toast);
+      require$$0.takeStorage(require$$0.storageAmount(toast), toast);
+      require$$0.putDisplay(require$$0.itemAmount(toast), toast);
+    }
+  };
+}
 
 /** GausiePvP buys extra fights first if they're worth it, then hands over to pvp_mab */
 var pvp = () => once("PvP", "GausiePvP.js", "ascension", {
   ready: () => args.pvp,
   tracking: "PvP"
 });
-var aug13 = $skill(_templateObject$2 || (_templateObject$2 = _taggedTemplateLiteral(["Aug. 13th: Left/Off Hander's Day!"])));
+var aug13 = $skill(_templateObject2$2 || (_templateObject2$2 = _taggedTemplateLiteral(["Aug. 13th: Left/Off Hander's Day!"])));
 
 /** Offhand Remarkable doesn't survive ascending, so this only belongs in the last leg */
 function scepter() {
@@ -26315,6 +26330,8 @@ function scepter() {
 var pullAll = () => once("Pull All", "pull all", "ascension");
 var logout = () => once("GausieLogout", "GausieLogout", "ascension");
 var nightwear = () => once("Nightwear", "nightwear", "ascension");
+
+var _templateObject$2, _templateObject2$1, _templateObject3$1, _templateObject4$1, _templateObject5, _templateObject6, _templateObject7, _templateObject8;
 
 /**
  * Runs a turn-spending command. If it's meant to use up the turns it only counts as done once
@@ -26334,10 +26351,66 @@ function spendTask(name, command, spends) {
     tracking: name
   });
 }
+var pilsner = $item(_templateObject$2 || (_templateObject$2 = _taggedTemplateLiteral(["astral pilsner"])));
+var sixPack = $item(_templateObject2$1 || (_templateObject2$1 = _taggedTemplateLiteral(["astral six-pack"])));
+
+/**
+ * Turns garbo's nonOrganAdventures() will find before its PirateRealm check, mirroring its
+ * price rules for the sources that matter. Chocolates and Ancestral Recall are left out, so this
+ * can only undercount, which costs at most a pilsner garbo's diet would have drunk anyway.
+ */
+function garboFreeTurns() {
+  if (/\bnodiet\b/.test(args.garbo)) return 0;
+  var mpa = get$2("valueOfAdventure");
+  var turns = 0;
+  if (have$1g($item(_templateObject3$1 || (_templateObject3$1 = _taggedTemplateLiteral(["etched hourglass"])))) && !get$2("_etchedHourglassUsed")) turns += 5;
+  if (!get$2("_essentialTofuUsed") && require$$0.mallPrice($item(_templateObject4$1 || (_templateObject4$1 = _taggedTemplateLiteral(["essential tofu"])))) <= 5 * mpa) turns += 5;
+  if (preAscension() && !get$2("_borrowedTimeUsed") && require$$0.mallPrice($item(_templateObject5 || (_templateObject5 = _taggedTemplateLiteral(["borrowed time"])))) <= 20 * mpa) {
+    turns += 20;
+  }
+
+  // Each use is worth less than the last, and garbo stops at the first one that isn't worth it
+  var tiered = (gains, used, item) => {
+    var _iterator = _createForOfIteratorHelper(gains.slice(used)),
+      _step;
+    try {
+      for (_iterator.s(); !(_step = _iterator.n()).done;) {
+        var gain = _step.value;
+        if (gain * mpa <= require$$0.mallPrice(item)) break;
+        turns += gain;
+      }
+    } catch (err) {
+      _iterator.e(err);
+    } finally {
+      _iterator.f();
+    }
+  };
+  tiered([5, 3, 1], get$2("_extraTimeUsed", 3), $item(_templateObject6 || (_templateObject6 = _taggedTemplateLiteral(["extra time"]))));
+  tiered([3, 2], get$2("_clocksUsed", 2), $item(_templateObject7 || (_templateObject7 = _taggedTemplateLiteral(["clock"]))));
+  return turns;
+}
+var targetingCockroaches = () => /target\s*=\s*"?cockroach/i.test(args.garbo) || !/target\s*=/.test(args.garbo) && get$2("garbo_copyTarget") === "cockroach";
+
+/**
+ * Garbo won't start PirateRealm for its cockroach copies on 40 turns or fewer, which is where CS
+ * often leaves us, and stops to ask whether to switch targets. Drink just enough pilsners to clear
+ * it, counting what garbo will find on its own first.
+ */
+function topUpForPirateRealm() {
+  if (!targetingCockroaches()) return;
+  if (have$1g($item(_templateObject8 || (_templateObject8 = _taggedTemplateLiteral(["PirateRealm eyepatch"])))) || getStep("_questPirateRealm") > 4) return;
+  var expected = garboFreeTurns();
+  while (require$$0.myAdventures() + expected <= 40 && require$$0.myInebriety() < require$$0.inebrietyLimit()) {
+    if (!have$1g(pilsner) && have$1g(sixPack)) require$$0.use(sixPack);
+    if (!have$1g(pilsner) || !require$$0.drink(pilsner)) return;
+  }
+}
 var spenderCommand = () => strategy().spender ?? garboCommand();
 
 /** Garbo for the free fights and dailies, and the turns too unless there's a spender */
-var garbo = () => spendTask("Garbo", garboCommand, () => spendingTask() === "Garbo");
+var garbo = () => _objectSpread2(_objectSpread2({}, spendTask("Garbo", garboCommand, () => spendingTask() === "Garbo")), {}, {
+  prepare: topUpForPirateRealm
+});
 var spend = () => _objectSpread2(_objectSpread2({}, spendTask("Spend", spenderCommand, () => true)), {}, {
   ready: () => !!strategy().spender && isDone("Garbo")
 });
@@ -26502,6 +26575,10 @@ function nightcapQuest() {
     ready: () => kingLiberated() && legSpent(),
     tasks: [pvp(), stooperDistillate(), when(preAscension, vampOut()), when(preAscension, daycare()), when(preAscension, dayShortener()), coolerYeti(), when(preAscension, nightcapFill()), nightcap(), when(preAscension, mayday()), when(lastLeg, scepter()), when(lastLeg, _objectSpread2(_objectSpread2({}, pullAll()), {}, {
       after: ["Nightcap"]
+    })),
+    // After pull all, and late enough that the day's toast has all turned up
+    when(lastLeg, _objectSpread2(_objectSpread2({}, displayToast()), {}, {
+      after: ["Pull All"]
     })), when(lastLeg, _objectSpread2(_objectSpread2({}, logout()), {}, {
       after: ["Nightcap"]
     })), when(lastLeg, _objectSpread2(_objectSpread2({}, nightwear()), {}, {
@@ -26518,7 +26595,7 @@ function quests() {
   }, {
     name: "Aftercore",
     ready: kingLiberated,
-    tasks: [when(ascendedToday, kingFreed()), clearKmails(), displayToast(), garbo(), spend(), spendAgain()]
+    tasks: [when(ascendedToday, kingFreed()), clearKmails(), garbo(), spend(), spendAgain()]
   }, {
     name: "Run",
     // Not gated on daycount, so a run that spilled past rollover still gets finished
