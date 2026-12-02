@@ -38,9 +38,11 @@ loopsie help
 Nightcap serves both aftercore legs, picking its tasks by leg:
 
 - before ascending: PvP, Stooper, vamp out, daycare, day shortener, Cooler Yeti, CONSUME NIGHTCAP (fill), CONSUME NIGHTCAP, MayDay
-- last leg of the day: PvP, Stooper, Cooler Yeti, CONSUME NIGHTCAP, Aug 13th, pull all, toast from closet and storage into the display case, Pirate Bellow, cargo pocket, sausages, clip art, Incredible Self-Esteem, `protection`, swim sprints, hop to BAfH, nightwear
+- last leg of the day: PvP, Stooper, Cooler Yeti, CONSUME NIGHTCAP, Aug 13th, pull all, toast from closet and storage into the display case, Pirate Bellow, cargo pocket, sausages, clip art, Incredible Self-Esteem, closet anything worth stealing, swim sprints, hop to BAfH, nightwear
 
 The engine always takes the first available task, so the second garbo pass slots in after the fill and Ascend waits for the end of Nightcap. The final CONSUME NIGHTCAP waits until you're out of adventures, so `loopsie quest=nightcap` won't overdrink with turns left. It stops and says what it's waiting on.
+
+Breakfast and bedtime extras are optional: if one fails, loopsie says why and carries on with the day.
 
 Things that can't be read from game state (did pvp_mab finish? did CONSUME run?) set a flag in `_loopsieDone` only once the command succeeds. Most flags are keyed to the ascension number so the pre- and post-ascension legs each get their own garbo, PvP and nightcap.
 

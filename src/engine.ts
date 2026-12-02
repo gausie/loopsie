@@ -11,12 +11,15 @@ export type LoopsieTask = Task & {
   tracking?: string;
   /** If this is incomplete but not ready, the day is stuck rather than finished */
   blocking?: boolean;
+  /** Nice to have: if it fails, say so and get on with the day instead of stopping */
+  optional?: boolean;
 };
 export type LoopsieQuest = Quest<LoopsieTask>;
 
 export class LoopsieEngine extends Engine<never, LoopsieTask> {
   profits = args.list ? undefined : new ProfitTracker();
   confirmed = new Set<string>();
+  skipped = new Set<string>();
 
   constructor(tasks: LoopsieTask[], completed: string[]) {
     const skip = new Set(completed);
@@ -38,11 +41,19 @@ export class LoopsieEngine extends Engine<never, LoopsieTask> {
 
     try {
       super.execute(task);
+    } catch (error) {
+      if (!task.optional) throw error;
+      print(`Skipping ${task.name} for this run: ${error}`, "red");
+      this.skipped.add(task.name);
     } finally {
       // Anything can swap familiars, so put Stooper back rather than trusting every task to
       if (stooperHoldingLiver() && myFamiliar() !== stooper) useFamiliar(stooper);
       this.profits?.record(task.tracking ?? "Other");
     }
+  }
+
+  available(task: LoopsieTask): boolean {
+    return !this.skipped.has(task.name) && super.available(task);
   }
 
   prepare(task: LoopsieTask): void {

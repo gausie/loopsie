@@ -3,6 +3,7 @@ import {
   buy,
   canInteract,
   cliExecute,
+  closetAmount,
   displayAmount,
   equip,
   Familiar,
@@ -19,6 +20,7 @@ import {
   retrieveItem,
   runChoice,
   shopAmount,
+  takeCloset,
   takeDisplay,
   takeShop,
   use,
@@ -173,7 +175,11 @@ export const rainDoh = (): LoopsieTask => ({
   do: () => use($item`can of Rain-Doh`),
 });
 
-/** Familiar gear that ascending strips off */
+/**
+ * Familiar gear that ascending strips off. It can be in the closet (protection closets it at
+ * bedtime), and equipping a familiar won't fetch it from there. Gear on another familiar is in
+ * use, so it's left alone.
+ */
 export function familiarGear(): LoopsieTask[] {
   const gear: [Familiar, Item][] = [
     [$familiar`Shorter-Order Cook`, $item`blue plate`],
@@ -181,9 +187,12 @@ export function familiarGear(): LoopsieTask[] {
   ];
   return gear.map(([familiar, item]) => ({
     name: `${item}`,
-    ready: () => have(familiar) && have(item),
+    ready: () => have(familiar) && itemAmount(item) + closetAmount(item) > 0,
     completed: () => familiarEquippedEquipment(familiar) === item,
-    do: () => equip(familiar, item),
+    do: () => {
+      if (itemAmount(item) === 0) takeCloset(1, item);
+      if (!equip(familiar, item)) throw `Couldn't put ${item} on ${familiar}`;
+    },
   }));
 }
 

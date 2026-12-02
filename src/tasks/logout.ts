@@ -3,7 +3,9 @@ import {
   canInteract,
   cliExecute,
   create,
+  getInventory,
   hippyStoneBroken,
+  historicalPrice,
   Item,
   itemAmount,
   itemPockets,
@@ -13,12 +15,14 @@ import {
   pickPocket,
   pocketItems,
   pocketMeat,
+  putCloset,
+  retrieveItem,
   scrapPockets,
   Skill,
   toItem,
   useSkill,
 } from "kolmafia";
-import { $item, $skill, Clan, get, have } from "libram";
+import { $item, $items, $skill, Clan, get, have } from "libram";
 
 import { LoopsieTask } from "../engine";
 
@@ -99,9 +103,28 @@ export const clipArt = (): LoopsieTask => ({
   },
 });
 
-/** Closet anything worth stealing, toast included, so the night's PvP losses are cheap */
+const notWorthGuarding = $items`tenderizing hammer, Dramatic™ range, Queue Du Coq cocktailcrafting kit, anti-anti-antidote`;
+const alwaysGuard = $items`goth kid t-shirt, toast`;
+
+/**
+ * Closet anything a PvP win could steal that's worth 500 meat or more, plus anything we're
+ * collecting. Thieves take a random stealable item, so the cheap stuff left behind is topped up to
+ * 100 with hair spray to soak up the losses.
+ */
+function protect(): void {
+  let cheap = 0;
+  for (const [name, quantity] of Object.entries(getInventory())) {
+    const item = toItem(name);
+    const stealable = item === $item`Amulet of Yendor` || (item.tradeable && item.discardable);
+    if (!stealable || notWorthGuarding.includes(item)) continue;
+    if (historicalPrice(item) >= 500 || alwaysGuard.includes(item)) putCloset(quantity, item);
+    else cheap += quantity;
+  }
+  retrieveItem(Math.max(0, 100 - cheap), $item`hair spray`);
+}
+
 export const protection = (): LoopsieTask =>
-  once("Protection", "protection", "day", { ready: hippyStoneBroken });
+  once("Protection", protect, "day", { ready: () => hippyStoneBroken() && canInteract() });
 
 export const swimSprints = (): LoopsieTask =>
   once("Swim Sprints", "swim sprints", "day", { ready: hippyStoneBroken });

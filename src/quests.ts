@@ -48,6 +48,8 @@ import {
 import { pvp, shatter } from "./tasks/pvp";
 import { ascend, phccs } from "./tasks/run";
 
+const optional = (task: LoopsieTask): LoopsieTask => ({ ...task, optional: true });
+
 function when(condition: () => boolean, task: LoopsieTask): LoopsieTask {
   const ready = task.ready;
   return { ...task, ready: () => condition() && (ready?.() ?? true) };
@@ -85,7 +87,7 @@ function nightcapQuest(): LoopsieQuest {
         protection(),
         swimSprints(),
         homeClan(),
-      ].map((t) => when(lastLeg, { ...t, after: ["Nightcap"] })),
+      ].map((t) => when(lastLeg, optional({ ...t, after: ["Nightcap"] }))),
       when(lastLeg, { ...nightwear(), after: ["Nightcap", "Home Clan"] }),
     ],
   };
@@ -111,7 +113,7 @@ function breakfastQuest(): LoopsieQuest {
       ].map((t) => when(isMain, t)),
       mafiaBreakfast(),
       ...[raffle(), backupCamera(), universalSeasoning(), shatter()].map((t) => when(isMain, t)),
-    ],
+    ].map(optional),
   };
 }
 
