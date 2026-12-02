@@ -91,13 +91,8 @@ export function secondsUntilRollover(): number {
 }
 
 export function rolloverForecast(): { start: number; lost: number } {
-  const base =
-    myAdventures() +
-    40 +
-    numericModifier("Adventures") +
-    clamp(2 * get("_resolutionAdv"), 0, 10) +
-    get("_gibbererAdv") +
-    get("_hareAdv");
+  // Mafia's Adventures modifier already includes the base 40 and familiar/resolution extras
+  const base = myAdventures() + numericModifier("Adventures");
   const capped = clamp(base, 0, 200);
   return {
     start:
