@@ -23168,6 +23168,12 @@ function requireDist() {
 requireDist();
 
 var PROFIT_PREF = "_loopsieProfits";
+var emptyRecord = () => ({
+  meat: 0,
+  items: 0,
+  turns: 0,
+  minutes: 0
+});
 function loadProfits() {
   try {
     return JSON.parse(get$2(PROFIT_PREF, "") || "{}");
@@ -23181,12 +23187,7 @@ function totalProfits(records) {
     items: sum.items + r.items,
     turns: sum.turns + r.turns,
     minutes: sum.minutes + r.minutes
-  }), {
-    meat: 0,
-    items: 0,
-    turns: 0,
-    minutes: 0
-  });
+  }), emptyRecord());
 }
 
 var _templateObject;
@@ -23205,15 +23206,31 @@ function profitsSection() {
   });
   return "<h2>Today</h2>\n<table>\n<tr><th></th><th>Total</th><th>Meat</th><th>Items</th><th>Turns</th><th>Min</th></tr>\n".concat(rows.join("\n"), "\n<tr class=\"total\"><td>Total</td>").concat(profitCells(totalProfits(records)), "</tr>\n</table>");
 }
+var BOARD = "_loopsieToastBoard";
 
-/** The ten collectors either side of us, compared against our live count */
-function toastSection() {
-  var mine = require$$0.displayAmount(toast);
+/** The ten collectors either side of us. The museum snapshots daily, so so does this */
+function nearbyCollectors() {
+  try {
+    var cached = JSON.parse(get$2(BOARD, ""));
+    if (Array.isArray(cached)) return cached;
+  } catch (_unused) {
+    // Nothing cached yet today
+  }
   var leaderboard = museumLeaderboard(toast);
   var me = leaderboard.find(e => e.player.playerid === Number(require$$0.myId()));
+  var nearby = me ? leaderboard.filter(e => Math.abs(e.rank - me.rank) <= 10) : [];
+  if (leaderboard.length > 0) _set(BOARD, JSON.stringify(nearby));
+  return nearby;
+}
+
+/** Compared against our live count rather than the museum's */
+function toastSection() {
+  var mine = require$$0.displayAmount(toast);
+  var nearby = nearbyCollectors();
+  var me = nearby.find(e => e.player.playerid === Number(require$$0.myId()));
   var heading = "<h2>Toast</h2><p>".concat(numberWithCommas(mine), " in the display case.</p>");
   if (!me) return "".concat(heading, "<p>Not on the museum leaderboard yet.</p>");
-  var rows = leaderboard.filter(e => Math.abs(e.rank - me.rank) <= 10).map(e => {
+  var rows = nearby.map(e => {
     var isMe = e === me;
     var quantity = isMe ? mine : e.quantity;
     var diff = quantity - mine;
