@@ -69,7 +69,7 @@ function nightcapQuest(): LoopsieQuest {
       when(preAscension, daycare()),
       when(preAscension, dayShortener()),
       coolerYeti(),
-      when(preAscension, spendAgain()),
+      spendAgain(),
       nightcap(),
       when(preAscension, mayday()),
     ],

@@ -35,11 +35,11 @@ loopsie help
 | Crimbo    | Dec 1st to 25th              | open any unopened advent calendar sections                                                                                                                                                     |
 | Aftercore | king free                    | clearkmails, garbo (`garbo ascend` before ascending), the spender if the mode has one, the second pass after the nightcap fill                                                                 |
 | Run       | king not yet freed           | `phccs`                                                                                                                                                                                        |
-| Nightcap  | this leg's turns spent       | PvP, Stooper, Cooler Yeti, CONSUME NIGHTCAP; before ascending also vamp out, daycare, day shortener, the fill-up CONSUME and MayDay                                                            |
+| Nightcap  | this leg's turns spent       | PvP, Stooper, Cooler Yeti, a second spend for the turns those hand out, CONSUME NIGHTCAP; before ascending also vamp out, daycare, day shortener and MayDay                                    |
 | Bedtime   | last leg, nightcapped        | Aug 13th, pull all, toast into the display case, Pirate Bellow, cargo pocket, sausages, clip art, Incredible Self-Esteem, closet anything worth stealing, swim sprints, hop to BAfH, nightwear |
 | Ascend    | out of turns and nightcapped | `phccs_gash softcore class="Seal Clubber"`                                                                                                                                                     |
 
-The engine always takes the first available task, so the second garbo pass slots in after the fill and Ascend waits for the end of Nightcap. The final CONSUME NIGHTCAP waits until you're out of adventures, so `loopsie quest=nightcap` won't overdrink with turns left. It stops and says what it's waiting on.
+The engine always takes the first available task, so the second garbo pass slots in after Stooper and the Yeti and Ascend waits for the end of Nightcap. The final CONSUME NIGHTCAP waits until you're out of adventures, so `loopsie quest=nightcap` won't overdrink with turns left. It stops and says what it's waiting on.
 
 Dailies, errands and bedtime extras are optional: if one fails, loopsie says why and carries on with the day.
 
@@ -51,7 +51,7 @@ After every task, if Stooper is holding the last point of liver and something sw
 
 `mode=farm` (the default) spends turns with garbo, except on Halloween, where it switches by itself to `garbo nobarf` for the free fights and dailies and then `freecandy` for the turns. `mode=crimbo` does the same with `crimbo <crimbo=...>` instead of freecandy. `garbo=` extras are added to every garbo call in all modes.
 
-When something other than garbo spends the turns, it runs at both points garbo would: after the first garbo, and again after the pre-ascension fill. A spender that exits with turns left counts as a failure. On Halloween "out of turns" means fewer than five.
+When something other than garbo spends the turns, it runs at both points garbo would: after the first garbo, and again for the turns Stooper and the Yeti hand out before the nightcap. A spender that exits with turns left counts as a failure. On Halloween "out of turns" means fewer than five.
 
 ## Mafia setup
 
