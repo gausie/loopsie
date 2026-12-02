@@ -21679,6 +21679,23 @@ var dist$1 = /*#__PURE__*/Object.freeze({
   withProperty: withProperty
 });
 
+// Every outside service loopsie talks to, so their quirks live in one place
+
+function fetchJson(url) {
+  try {
+    return JSON.parse(require$$0.visitUrl(url));
+  } catch (_unused) {
+    return undefined;
+  }
+}
+
+/** One collector on museum.loathers.net, which snapshots everyone's display case once a day */
+
+function museumLeaderboard(item) {
+  var json = fetchJson("http://museum.loathers.net/api/item/".concat(item.id));
+  return (json === null || json === void 0 ? void 0 : json.collections) ?? [];
+}
+
 var _templateObject$b;
 
 // Not toLocaleString: mafia's Rhino throws "illegal radix 0" on it
@@ -21686,17 +21703,6 @@ function numberWithCommas(x) {
   return Math.round(x).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
 }
 $familiar(_templateObject$b || (_templateObject$b = _taggedTemplateLiteral(["Stooper"])));
-
-/** One collector on museum.loathers.net, which snapshots everyone's display case once a day */
-
-function museumLeaderboard(item) {
-  try {
-    var json = JSON.parse(require$$0.visitUrl("http://museum.loathers.net/api/item/".concat(item.id)));
-    return json.collections ?? [];
-  } catch (_unused) {
-    return [];
-  }
-}
 
 var dist = {};
 
@@ -23216,7 +23222,7 @@ function toastSection() {
   return "".concat(heading, "<table><tr><th>#</th><th>Player</th><th>Toast</th><th>vs me</th></tr>").concat(rows.join("\n"), "</table>");
 }
 function main() {
-  require$$0.write("<!doctype html>\n<html><head><title>loopsie</title><style>\nbody { font-family: Arial, sans-serif; font-size: 13px; margin: 16px; }\ntable { border-collapse: collapse; margin-bottom: 16px; }\nth, td { padding: 2px 8px; border-bottom: 1px solid #ddd; text-align: left; }\ntd.n { text-align: right; }\ntr.total td, tr.me td { font-weight: bold; }\n</style></head><body>\n".concat(profitsSection(), "\n").concat(toastSection(), "\n</body></html>"));
+  require$$0.write("<!doctype html>\n<html><head><title>loopsie</title><style>\nbody { font-family: Arial, sans-serif; font-size: 13px; margin: 16px; }\ntable { border-collapse: collapse; margin-bottom: 16px; }\nth, td { padding: 2px 8px; border-bottom: 1px solid #ddd; text-align: left; }\ntd.n { text-align: right; }\ntr.total td, tr.me td { font-weight: bold; }\nbutton { margin-bottom: 8px; }\n</style></head><body>\n<button onclick=\"location.reload()\">Refresh</button>\n".concat(profitsSection(), "\n").concat(toastSection(), "\n</body></html>"));
 }
 
 exports.main = main;
