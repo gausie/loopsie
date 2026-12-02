@@ -1,7 +1,7 @@
 import { displayAmount, myId, write } from "kolmafia";
-import { $item } from "libram";
+import { $item, get, set } from "libram";
 
-import { museumLeaderboard } from "./apis";
+import { MuseumEntry, museumLeaderboard } from "./apis";
 import { numberWithCommas } from "./lib";
 import { loadProfits, ProfitRecord, totalProfits } from "./profits";
 
@@ -29,22 +29,37 @@ ${rows.join("\n")}
 </table>`;
 }
 
-/** The ten collectors either side of us, compared against our live count */
-function toastSection(): string {
-  const mine = displayAmount(toast);
+const BOARD = "_loopsieToastBoard";
+
+/** The ten collectors either side of us. The museum snapshots daily, so so does this */
+function nearbyCollectors(): MuseumEntry[] {
+  try {
+    const cached = JSON.parse(get(BOARD, ""));
+    if (Array.isArray(cached)) return cached;
+  } catch {
+    // Nothing cached yet today
+  }
   const leaderboard = museumLeaderboard(toast);
   const me = leaderboard.find((e) => e.player.playerid === Number(myId()));
+  const nearby = me ? leaderboard.filter((e) => Math.abs(e.rank - me.rank) <= 10) : [];
+  if (leaderboard.length > 0) set(BOARD, JSON.stringify(nearby));
+  return nearby;
+}
+
+/** Compared against our live count rather than the museum's */
+function toastSection(): string {
+  const mine = displayAmount(toast);
+  const nearby = nearbyCollectors();
+  const me = nearby.find((e) => e.player.playerid === Number(myId()));
   const heading = `<h2>Toast</h2><p>${numberWithCommas(mine)} in the display case.</p>`;
   if (!me) return `${heading}<p>Not on the museum leaderboard yet.</p>`;
 
-  const rows = leaderboard
-    .filter((e) => Math.abs(e.rank - me.rank) <= 10)
-    .map((e) => {
-      const isMe = e === me;
-      const quantity = isMe ? mine : e.quantity;
-      const diff = quantity - mine;
-      return `<tr${isMe ? ' class="me"' : ""}><td class="n">${e.rank}</td><td><a href="showplayer.php?who=${e.player.playerid}">${escape(e.player.name)}</a></td><td class="n">${numberWithCommas(quantity)}</td><td class="n">${isMe ? "" : `${diff > 0 ? "+" : ""}${numberWithCommas(diff)}`}</td></tr>`;
-    });
+  const rows = nearby.map((e) => {
+    const isMe = e === me;
+    const quantity = isMe ? mine : e.quantity;
+    const diff = quantity - mine;
+    return `<tr${isMe ? ' class="me"' : ""}><td class="n">${e.rank}</td><td><a href="showplayer.php?who=${e.player.playerid}">${escape(e.player.name)}</a></td><td class="n">${numberWithCommas(quantity)}</td><td class="n">${isMe ? "" : `${diff > 0 ? "+" : ""}${numberWithCommas(diff)}`}</td></tr>`;
+  });
   return `${heading}<table><tr><th>#</th><th>Player</th><th>Toast</th><th>vs me</th></tr>${rows.join("\n")}</table>`;
 }
 

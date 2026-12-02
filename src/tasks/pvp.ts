@@ -15,7 +15,7 @@ import {
 } from "kolmafia";
 import { $coinmaster, $item, get, set } from "libram";
 
-import { pricegunValue } from "../apis";
+import { pricegunValues } from "../apis";
 import { args } from "../args";
 import { LoopsieTask } from "../engine";
 
@@ -23,15 +23,23 @@ import { once } from "./util";
 
 const swaggerShop = $coinmaster`The Swagger Shop`;
 
-/** A fight is worth the swagger it earns, valued at the best thing the Swagger Shop sells */
+const FIGHT_VALUE = "_loopsieFightValue";
+
+/**
+ * A fight is worth the swagger it earns, valued at the best thing the Swagger Shop sells. That's
+ * a price lookup per item, so it's worked out once a day.
+ */
 function fightValue(): number {
-  const values = Item.all()
-    .filter((item) => isCoinmasterItem(item) && item.seller === swaggerShop)
-    .map((item) => {
-      const cost = sellPrice(swaggerShop, item);
-      return cost > 0 ? pricegunValue(item) / cost : 0;
-    });
+  const cached = get(FIGHT_VALUE, 0);
+  if (cached > 0) return cached;
+  const goods = Item.all().filter((item) => item.seller === swaggerShop && isCoinmasterItem(item));
+  const prices = pricegunValues(goods);
+  const values = goods.map((item) => {
+    const cost = sellPrice(swaggerShop, item);
+    return cost > 0 ? (prices.get(item.id) ?? 0) / cost : 0;
+  });
   const value = Math.max(0, ...values);
+  set(FIGHT_VALUE, value);
   // CONSUME and garbo both weigh fight-granting items against this
   set("CONSUME.PVPVALUE", value);
   set("garbo_valueOfPvPFight", value);

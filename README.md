@@ -16,6 +16,7 @@ Every task decides whether it's done by looking at game state or prefs, never by
 loopsie                 # normal ascending day
 loopsie path=none       # stay in aftercore today
 loopsie quest=nightcap  # run just one quest
+loopsie quest=nightcap,bedtime  # or a few
 loopsie list            # show each task as done / available / not ready
 loopsie garbo='target="sausage goblin"'
 loopsie mode=crimbo crimbo="..."   # garbo nobarf, then crimbo with these args
@@ -26,23 +27,21 @@ loopsie help
 
 ## Quests
 
-| Quest     | When                         | Tasks                                                                                                                                                                                                                                                                     |
-| --------- | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Breakfast | always                       | random name caps, Rain-Doh, familiar gear, the aftercore dailies (pull all, safari, daycare, extrudes, birds, ping-pong, leaves, Jick jar, peridot and training manual, ...), fortune teller, control panel, mafia `breakfast`, raffle, backup camera, seasoning, shatter |
-| Crimbo    | Dec 1st to 25th              | open any unopened advent calendar sections                                                                                                                                                                                                                                |
-| Aftercore | king free                    | clearkmails, garbo (`garbo ascend` before ascending), the spender if the mode has one, the second pass after the nightcap fill                                                                                                                                            |
-| Run       | king not yet freed           | `phccs`                                                                                                                                                                                                                                                                   |
-| Nightcap  | garbo finished for this leg  | see below                                                                                                                                                                                                                                                                 |
-| Ascend    | out of turns and nightcapped | `phccs_gash softcore class="Seal Clubber"`                                                                                                                                                                                                                                |
-
-Nightcap serves both aftercore legs, picking its tasks by leg:
-
-- before ascending: PvP, Stooper, vamp out, daycare, day shortener, Cooler Yeti, CONSUME NIGHTCAP (fill), CONSUME NIGHTCAP, MayDay
-- last leg of the day: PvP, Stooper, Cooler Yeti, CONSUME NIGHTCAP, Aug 13th, pull all, toast from closet and storage into the display case, Pirate Bellow, cargo pocket, sausages, clip art, Incredible Self-Esteem, closet anything worth stealing, swim sprints, hop to BAfH, nightwear
+| Quest     | When                         | Tasks                                                                                                                                                                                          |
+| --------- | ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Breakfast | not the dev multi            | mafia `breakfast`                                                                                                                                                                              |
+| Dailies   | gausie                       | random name caps, Rain-Doh, familiar gear, fortune teller, control panel, fisherman's sacks, raffle, backup camera, seasoning, shatter                                                         |
+| Errands   | gausie, out of Ronin         | the dailies that need the mall or Hagnk's: pull all, safari, daycare, extrudes, birds, hourglass, lathe, pompeii, ping-pong, leaves, Jick jar, peridot, training manual, clover, ...           |
+| Crimbo    | Dec 1st to 25th              | open any unopened advent calendar sections                                                                                                                                                     |
+| Aftercore | king free                    | clearkmails, garbo (`garbo ascend` before ascending), the spender if the mode has one, the second pass after the nightcap fill                                                                 |
+| Run       | king not yet freed           | `phccs`                                                                                                                                                                                        |
+| Nightcap  | this leg's turns spent       | PvP, Stooper, Cooler Yeti, CONSUME NIGHTCAP; before ascending also vamp out, daycare, day shortener, the fill-up CONSUME and MayDay                                                            |
+| Bedtime   | last leg, nightcapped        | Aug 13th, pull all, toast into the display case, Pirate Bellow, cargo pocket, sausages, clip art, Incredible Self-Esteem, closet anything worth stealing, swim sprints, hop to BAfH, nightwear |
+| Ascend    | out of turns and nightcapped | `phccs_gash softcore class="Seal Clubber"`                                                                                                                                                     |
 
 The engine always takes the first available task, so the second garbo pass slots in after the fill and Ascend waits for the end of Nightcap. The final CONSUME NIGHTCAP waits until you're out of adventures, so `loopsie quest=nightcap` won't overdrink with turns left. It stops and says what it's waiting on.
 
-Breakfast and bedtime extras are optional: if one fails, loopsie says why and carries on with the day.
+Dailies, errands and bedtime extras are optional: if one fails, loopsie says why and carries on with the day.
 
 Things that can't be read from game state (did pvp_mab finish? did CONSUME run?) set a flag in `_loopsieDone` only once the command succeeds. Most flags are keyed to the ascension number so the pre- and post-ascension legs each get their own garbo, PvP and nightcap.
 
@@ -57,11 +56,11 @@ When something other than garbo spends the turns, it runs at both points garbo w
 ## Mafia setup
 
 ```
-set loginScript=loopsie quest=breakfast
+set loginScript=loopsie quest=breakfast,dailies,errands
 set kingLiberatedScript=
 ```
 
-Breakfast runs at login and again whenever loopsie runs, so the post-CS leg picks up what the king being freed opens up. Other characters only get mafia's `breakfast`, and devster gets nothing. If loopsie relogs part way through, the login run sees it's already going and leaves it alone.
+The morning quests run at login and again whenever loopsie runs, so the post-CS leg picks up what the king being freed opens up. Other characters only get mafia's `breakfast`, and devster gets nothing. If loopsie relogs part way through, the login run sees it's already going and leaves it alone.
 
 ## Relay page
 

@@ -6,6 +6,7 @@ import {
   myDaycount,
   myFamiliar,
   myInebriety,
+  myName,
   numericModifier,
   rollover,
 } from "kolmafia";
@@ -48,6 +49,14 @@ export function markDone(name: string, scope: Scope = "ascension"): void {
 }
 
 export const kingLiberated = (): boolean => get("kingLiberated");
+
+export const HOME_CLAN = "Bonus Adventures From Hell";
+
+/** The character all the personal dailies are for; anyone else just gets mafia's breakfast */
+export const isMain = (): boolean => myName().toLowerCase() === "gausie";
+
+/** The dev multi logs in to test things and wants nothing done for it */
+export const isDevMulti = (): boolean => myName().toLowerCase().startsWith("devster");
 
 export function ascendedToday(): boolean {
   return myDaycount() === 1;

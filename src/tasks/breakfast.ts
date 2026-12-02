@@ -8,6 +8,7 @@ import {
   equip,
   Familiar,
   familiarEquippedEquipment,
+  hippyStoneBroken,
   inBadMoon,
   isUnrestricted,
   Item,
@@ -15,10 +16,8 @@ import {
   mallPrice,
   myClass,
   myName,
-  myPath,
   numericModifier,
   retrieveItem,
-  runChoice,
   shopAmount,
   takeCloset,
   takeDisplay,
@@ -34,34 +33,33 @@ import {
   $familiar,
   $item,
   $items,
-  $path,
   $skill,
+  BoxingDaycare,
   Clan,
+  ConspiracyIsland,
   get,
   have,
+  JungMan,
+  Raffle,
   set,
+  SourceTerminal,
 } from "libram";
 
 import { reportJickJar, verifiedPlayerIds } from "../apis";
 import { LoopsieTask } from "../engine";
+import { HOME_CLAN } from "../lib";
 
 import { once } from "./util";
-
-export const isMain = (): boolean => myName().toLowerCase() === "gausie";
-
-/** The dev multi logs in to test things and wants nothing done for it */
-export const wantsBreakfast = (): boolean => !myName().toLowerCase().startsWith("devster");
 
 /** Mafia resets breakfastCompleted when the king is freed, so this runs again post-run */
 export const mafiaBreakfast = (): LoopsieTask => ({
   name: "Breakfast",
-  ready: wantsBreakfast,
   completed: () => get("breakfastCompleted"),
   do: () => cliExecute("breakfast"),
 });
 
 /** Just for fun: a fresh random capitalisation of my name each day */
-export const randomCaps = (): LoopsieTask =>
+const randomCaps = (): LoopsieTask =>
   once(
     "Random Caps",
     () => {
@@ -75,14 +73,14 @@ export const randomCaps = (): LoopsieTask =>
   );
 
 /** In run we want incompat, incompat, compat. Out of run we want profit */
-export const fortuneTeller = (): LoopsieTask => ({
+const fortuneTeller = (): LoopsieTask => ({
   name: "Fortune Teller",
   ready: () =>
     isUnrestricted($item`Clan Carnival Game`) && have($item`Clan VIP Lounge key`) && !inBadMoon(),
   completed: () => get("_clanFortuneConsultUses") >= 3,
   do: () => {
     const consult = canInteract() ? "pizza batman thick" : "fart fart thick";
-    Clan.with("Bonus Adventures From Hell", () => {
+    Clan.with(HOME_CLAN, () => {
       for (let i = 0; i < 10 && get("_clanFortuneConsultUses") < 3; i++) {
         cliExecute(`fortune ZLH ${consult}`);
         cliExecute("wait 1");
@@ -91,30 +89,15 @@ export const fortuneTeller = (): LoopsieTask => ({
   },
 });
 
-/**
- * Switch on the next Conspiracy Island control panel protocol each day. Once the omegometer is
- * full, protocol 10 fires it.
- */
-export const conspiracyPanel = (): LoopsieTask => ({
+const conspiracyPanel = (): LoopsieTask => ({
   name: "Control Panel",
   ready: () => get("spookyAirportAlways") || get("_spookyAirportToday"),
   completed: () => get("_controlPanelUsed"),
-  do: () => {
-    const activate = (protocol: number) => {
-      visitUrl("place.php?whichplace=airport_spooky_bunker&action=si_controlpanel");
-      runChoice(protocol);
-    };
-    const off = [1, 2, 3, 4, 5, 6, 7, 8, 9].find((i) => !get(`controlPanel${i}`, false));
-    if (off) activate(off);
-    if (get("controlPanelOmega") >= 99) {
-      activate(1);
-      activate(10);
-    }
-  },
+  do: () => ConspiracyIsland.activateOmega(),
 });
 
 /** The Accordion Thief nemesis hands out a daily sack once the quest is done */
-export const fishermansSacks = (): LoopsieTask =>
+const fishermansSacks = (): LoopsieTask =>
   once(
     "Fisherman's Sacks",
     () => {
@@ -127,39 +110,28 @@ export const fishermansSacks = (): LoopsieTask =>
     },
   );
 
-function descidItem(page: string, prize: string): Item {
-  const descid = page.match(
-    new RegExp(`${prize} Prize:</td><td><img class=hand onclick='descitem\\((\\d+)`),
-  )?.[1];
-  return Item.all().find((i) => i.descid === descid) ?? $item.none;
-}
-
 /** Spend a hundredth of the expected prize value on tickets, capped at 111 tickets */
-export const raffle = (): LoopsieTask =>
+const raffle = (): LoopsieTask =>
   once(
     "Raffle",
     () => {
-      if (!visitUrl("main.php").includes("desertbeach.png")) return;
-      if (myPath() === $path`Zombie Slayer`) return;
-      const page = visitUrl("raffle.php");
-      const first = mallPrice(descidItem(page, "First"));
-      const second = mallPrice(descidItem(page, "Second"));
-      const budget = Math.min((first + second * 3) / 4 / 100, 1_110_000);
-      const bought = Number(page.match(/You have purchased (\d+) tickets/)?.[1] ?? 0);
-      const toBuy = Math.ceil(budget / 10_000) - bought;
-      if (toBuy > 0) cliExecute(`raffle ${toBuy} ${canInteract() ? "inventory" : "storage"}`);
+      if (!Raffle.accessible()) return;
+      const [first, second] = Raffle.getRafflePrizes();
+      const budget = Math.min((mallPrice(first) + mallPrice(second) * 3) / 4 / 100, 1_110_000);
+      const tickets = Math.ceil(budget / 10_000);
+      if (tickets > Raffle.currentTickets()) Raffle.buyTicketsUpTo(tickets);
     },
     "day",
   );
 
-export const backupCamera = (): LoopsieTask => ({
+const backupCamera = (): LoopsieTask => ({
   name: "Backup Camera",
   ready: () => have($item`backup camera`),
   completed: () => get("backupCameraReverserEnabled"),
   do: () => cliExecute("backupcamera reverser on"),
 });
 
-export const universalSeasoning = (): LoopsieTask => {
+const universalSeasoning = (): LoopsieTask => {
   const seasoning = $item`Universal Seasoning`;
   const left = () => availableAmount(seasoning) - get("_universalSeasoningsUsed");
   return {
@@ -169,7 +141,7 @@ export const universalSeasoning = (): LoopsieTask => {
   };
 };
 
-export const rainDoh = (): LoopsieTask => ({
+const rainDoh = (): LoopsieTask => ({
   name: "Rain-Doh",
   completed: () => !have($item`can of Rain-Doh`),
   do: () => use($item`can of Rain-Doh`),
@@ -180,7 +152,7 @@ export const rainDoh = (): LoopsieTask => ({
  * bedtime), and equipping a familiar won't fetch it from there. Gear on another familiar is in
  * use, so it's left alone.
  */
-export function familiarGear(): LoopsieTask[] {
+function familiarGear(): LoopsieTask[] {
   const gear: [Familiar, Item][] = [
     [$familiar`Shorter-Order Cook`, $item`blue plate`],
     [$familiar`Grey Goose`, $item`grey down vest`],
@@ -196,136 +168,197 @@ export function familiarGear(): LoopsieTask[] {
   }));
 }
 
-function birdBuff(): void {
+/** Everything gausie does every day, in run or out */
+export function dailies(): LoopsieTask[] {
+  return [
+    randomCaps(),
+    rainDoh(),
+    ...familiarGear(),
+    fortuneTeller(),
+    conspiracyPanel(),
+    fishermansSacks(),
+    raffle(),
+    backupCamera(),
+    universalSeasoning(),
+  ];
+}
+
+/** A daily item use, done once its pref says so */
+const useDaily = (item: Item, pref: string): LoopsieTask => ({
+  name: `${item}`,
+  ready: () => have(item),
+  completed: () => get(pref, false),
+  do: () => use(item),
+});
+
+const birds = (): LoopsieTask => {
   const calendar = $item`Bird-a-Day calendar`;
   const seek = $skill`Seek out a Bird`;
-  if (!have(calendar) || have($effect`Blessing of the Bird`)) return;
-  if (!get("_canSeekBirds")) use(calendar);
-  if (get("_birdsSoughtToday") === 0) useSkill(seek);
-
   const favourite = $effect`Blessing of your favorite Bird`;
   const today = $effect`Blessing of the Bird`;
-  const item = (e: typeof today) => numericModifier(e, "Item Drop");
-  const combat = (e: typeof today) => numericModifier(e, "Combat Rate");
-  const better =
-    (item(favourite) === 0 && combat(favourite) === 0 && item(today) > 0) ||
-    (item(favourite) > 0 && item(today) > item(favourite)) ||
-    (combat(favourite) < 0 && combat(today) < combat(favourite));
-  // Choice 1399 decides whether today's bird becomes the favourite
-  set("choiceAdventure1399", better ? 1 : 2);
-  if (better) useSkill(seek, 7 - get("_birdsSoughtToday"));
+  return {
+    name: "Birds",
+    ready: () => have(calendar),
+    completed: () => have(today),
+    do: () => {
+      if (!get("_canSeekBirds")) use(calendar);
+      if (get("_birdsSoughtToday") === 0) useSkill(seek);
+      const item = (e: typeof today) => numericModifier(e, "Item Drop");
+      const combat = (e: typeof today) => numericModifier(e, "Combat Rate");
+      const better =
+        (item(favourite) === 0 && combat(favourite) === 0 && item(today) > 0) ||
+        (item(favourite) > 0 && item(today) > item(favourite)) ||
+        (combat(favourite) < 0 && combat(today) < combat(favourite));
+      // Choice 1399 decides whether today's bird becomes the favourite
+      set("choiceAdventure1399", better ? 1 : 2);
+      if (better) useSkill(seek, 7 - get("_birdsSoughtToday"));
+    },
+  };
+};
+
+const bangPotions = Array.from({ length: 9 }, (_, i) => Item.get(819 + i));
+
+const mallBotLeftovers = $items`burnt snowpants, Carpathian longsword, fleshy lump, frigid derringer, haunted bindle, Liam's mail, Mr. Screege's spectacles, smoldering bagel punch, Spookyraven signet, standards and practices guide, tie-dyed fannypack, Unfortunato's foolscap`;
+
+let verified: number[] | undefined;
+/** A random real person to throw a freebie at */
+function someone(): number {
+  verified ??= verifiedPlayerIds();
+  if (verified.length === 0) throw "No verified players to pick from";
+  return verified[Math.floor(Math.random() * verified.length)];
 }
 
-/** Free scavenge and the recruits, stopping before they get expensive */
-function daycare(): void {
-  visitUrl("place.php?whichplace=town_wrong&action=townwrong_boxingdaycare");
-  let page = runChoice(3);
-  if (get("_daycareGymScavenges") === 0) page = runChoice(2);
-  while (get("_daycareRecruits") < 3 && !page.includes("00,000")) page = runChoice(1);
-}
-
-function jickJar(): void {
-  if (get("_jickJarAvailable") === "unknown") visitUrl("showplayer.php?who=1");
-  if (get("_jickJarAvailable") !== "true" || get("_psychoJarFilled")) return;
-  reportJickJar();
-  visitUrl("showplayer.php?who=1&action=jung&whichperson=jick");
-}
-
-function printScreenButton(): void {
-  if (get("_internetPrintScreenButtonBought")) return;
-  const bacon = $item`BACON`;
-  cliExecute("refresh shop");
-  takeShop(Math.min(shopAmount(bacon), 111 - availableAmount(bacon)), bacon);
-  retrieveItem(111, bacon);
-  buy($coinmaster`Internet Meme Shop`, 1, $item`print screen button`);
-}
-
-function burningLeaves(): void {
+/** The dailies that need the mall or Hagnk's, so they wait for aftercore */
+export function errands(): LoopsieTask[] {
+  const safari = $skill`Experience Safari`;
+  const safarisLeft = () => get("skillLevel180") - safari.timescast;
   const leaves = () => itemAmount($item`inflammable leaf`);
-  const lassos = 3 - get("_leafLassosCrafted");
-  if (lassos > 0 && leaves() >= lassos * 69) cliExecute(`make ${lassos} lit leaf lasso`);
-  if (!get("_leafDayShortenerCrafted") && leaves() >= 222) cliExecute("make day shortener");
-}
 
-/** Throw the day's freebies at random real people */
-function freebies(): void {
-  const ids = verifiedPlayerIds();
-  if (ids.length === 0) return;
-  const someone = () => ids[Math.floor(Math.random() * ids.length)];
-  for (let i = 0; i < 10 && get("_perilsForeseen", 0) < 3; i++) {
-    cliExecute(`throw peridot of peril at ${someone()}`);
-  }
-  for (let i = 0; i < 30 && !get("_crimboTraining"); i++) {
-    cliExecute(`throw Crimbo training manual at ${someone()}`);
-  }
-}
-
-/**
- * Everything that needs the mall or Hagnk's. Each step guards itself, so it's run as one task
- * once per ascension: the pre-ascension leg, and again after the king is freed.
- */
-export const aftercoreBreakfast = (): LoopsieTask =>
-  once(
-    "Aftercore Breakfast",
-    () => {
-      // Some rewards go straight to Hagnk's (Bastille, for one)
-      visitUrl("inventory.php?action=pullall&pwd");
-
-      const safari = $skill`Experience Safari`;
-      const safaris = Math.max(get("skillLevel180") - safari.timescast, 0);
-      if (safaris > 0) useSkill(safari, safaris, "sweaty bill");
-
-      if (get("daycareOpen")) daycare();
-
-      while (get("_sourceTerminalExtrudes") < 3) {
+  return [
+    // Some rewards go straight to Hagnk's (Bastille, for one)
+    once("Empty Hagnk's", () => visitUrl("inventory.php?action=pullall&pwd"), "ascension"),
+    {
+      name: "Experience Safari",
+      completed: () => safarisLeft() <= 0,
+      do: () => useSkill(safari, safarisLeft(), "sweaty bill"),
+    },
+    {
+      name: "Daycare Recruits",
+      ready: BoxingDaycare.have,
+      completed: () => get("_daycareGymScavenges") > 0 && get("_daycareRecruits") >= 3,
+      do: () => {
+        if (get("_daycareGymScavenges") === 0) BoxingDaycare.scavenge();
+        // The fourth recruit costs 100k
+        for (let i = get("_daycareRecruits"); i < 3; i++) BoxingDaycare.recruit();
+      },
+    },
+    {
+      name: "Extrude",
+      ready: SourceTerminal.have,
+      completed: () => get("_sourceTerminalExtrudes") >= 3,
+      do: () => {
         retrieveItem(10, $item`Source essence`);
         cliExecute("terminal extrude booze");
-      }
-
-      birdBuff();
-      if (have($item`etched hourglass`) && !get("_etchedHourglassUsed"))
-        use($item`etched hourglass`);
-      if (have($item`SpinMaster™ lathe`) && !get("_spinmasterLatheVisited")) {
-        use($item`SpinMaster™ lathe`);
-      }
-      cliExecute("pompeii min=yesterday");
-
-      // Stocked for PvP and the bang potions auto-potion uses
-      if (!get("_affirmationHateUsed")) {
-        retrieveItem($item`Daily Affirmation: Keep Free Hate in your Heart`);
-      }
-      if (get("autoPotionID")) {
-        for (let id = 819; id <= 827; id++) {
-          if (!get(`lastBangPotion${id}`)) retrieveItem(Item.get(id));
-        }
-      }
-
-      jickJar();
-
-      // The old mall bot kept shelving these
-      for (const item of $items`burnt snowpants, Carpathian longsword, fleshy lump, frigid derringer, haunted bindle, Liam's mail, Mr. Screege's spectacles, smoldering bagel punch, Spookyraven signet, standards and practices guide, tie-dyed fannypack, Unfortunato's foolscap`) {
-        takeDisplay(displayAmount(item), item);
-      }
-
-      printScreenButton();
-
-      if (have($item`creepy voodoo doll`) && !get("_creepyVoodooDollUsed")) {
-        use($item`creepy voodoo doll`);
-      }
-      if (have($item`subscription cocoa dispenser`)) use($item`subscription cocoa dispenser`);
-      if (have($skill`Feel Disappointed`)) useSkill($skill`Feel Disappointed`, 3);
-
-      while (get("_chocolateCoveredPingPongBallsUsed") < 3) {
+      },
+      limit: { tries: 3 },
+    },
+    birds(),
+    useDaily($item`etched hourglass`, "_etchedHourglassUsed"),
+    useDaily($item`SpinMaster™ lathe`, "_spinmasterLatheVisited"),
+    useDaily($item`creepy voodoo doll`, "_creepyVoodooDollUsed"),
+    useDaily($item`subscription cocoa dispenser`, "_cocoaDispenserUsed"),
+    once("Pompeii", "pompeii min=yesterday", "day"),
+    {
+      name: "Hate Affirmation",
+      ready: hippyStoneBroken,
+      completed: () =>
+        get("_affirmationHateUsed") || have($item`Daily Affirmation: Keep Free Hate in your Heart`),
+      do: () => retrieveItem($item`Daily Affirmation: Keep Free Hate in your Heart`),
+    },
+    {
+      // Auto-potion needs one of each to identify them
+      name: "Bang Potions",
+      ready: () => get("autoPotionID"),
+      completed: () => bangPotions.every((p) => get(`lastBangPotion${p.id}`) || have(p)),
+      do: () => {
+        for (const p of bangPotions) if (!get(`lastBangPotion${p.id}`)) retrieveItem(p);
+      },
+    },
+    {
+      name: "Jick Jar",
+      ready: JungMan.canJickJar,
+      completed: () => get("_psychoJarFilled"),
+      do: () => {
+        reportJickJar();
+        JungMan.makeJar(JungMan.Jar.JICK);
+      },
+    },
+    {
+      name: "Mall Bot Leftovers",
+      completed: () => mallBotLeftovers.every((i) => displayAmount(i) === 0),
+      do: () => mallBotLeftovers.forEach((i) => takeDisplay(displayAmount(i), i)),
+    },
+    {
+      name: "Print Screen Button",
+      completed: () => get("_internetPrintScreenButtonBought"),
+      do: () => {
+        const bacon = $item`BACON`;
+        cliExecute("refresh shop");
+        takeShop(Math.min(shopAmount(bacon), 111 - availableAmount(bacon)), bacon);
+        retrieveItem(111, bacon);
+        buy($coinmaster`Internet Meme Shop`, 1, $item`print screen button`);
+      },
+    },
+    {
+      name: "Feel Disappointed",
+      ready: () => have($skill`Feel Disappointed`),
+      completed: () => get("_feelDisappointedUsed") >= 3,
+      do: () => useSkill($skill`Feel Disappointed`, 3 - get("_feelDisappointedUsed")),
+    },
+    {
+      name: "Ping-Pong",
+      completed: () => get("_chocolateCoveredPingPongBallsUsed") >= 3,
+      do: () => {
         retrieveItem($item`chocolate covered ping-pong ball`);
         use($item`chocolate covered ping-pong ball`);
-      }
-      if (!get("_milkOfMagnesiumUsed")) use($item`milk of magnesium`);
-
-      burningLeaves();
-      freebies();
-
-      if (itemAmount($item`ten-leaf clover`) < 1) buy($item`ten-leaf clover`, 1);
+      },
+      limit: { tries: 3 },
     },
-    "ascension",
-    { ready: canInteract },
-  );
+    {
+      name: "Milk of Magnesium",
+      completed: () => get("_milkOfMagnesiumUsed"),
+      do: () => use($item`milk of magnesium`),
+    },
+    {
+      name: "Leaf Lassos",
+      ready: () => leaves() >= (3 - get("_leafLassosCrafted")) * 69,
+      completed: () => get("_leafLassosCrafted") >= 3,
+      do: () => cliExecute(`make ${3 - get("_leafLassosCrafted")} lit leaf lasso`),
+    },
+    {
+      name: "Leaf Day Shortener",
+      ready: () => leaves() >= 222,
+      completed: () => get("_leafDayShortenerCrafted"),
+      do: () => cliExecute("make day shortener"),
+    },
+    {
+      name: "Peridot",
+      ready: () => have($item`Peridot of Peril`),
+      completed: () => get("_perilsForeseen", 0) >= 3,
+      do: () => cliExecute(`throw peridot of peril at ${someone()}`),
+      limit: { tries: 10 },
+    },
+    {
+      name: "Crimbo Training",
+      ready: () => have($item`Crimbo training manual`),
+      completed: () => get("_crimboTraining"),
+      do: () => cliExecute(`throw Crimbo training manual at ${someone()}`),
+      limit: { tries: 30 },
+    },
+    {
+      name: "Clover",
+      completed: () => itemAmount($item`ten-leaf clover`) > 0,
+      do: () => buy($item`ten-leaf clover`, 1),
+    },
+  ];
+}

@@ -2,7 +2,7 @@ import { Args, getTasks } from "grimoire-kolmafia";
 import { abort, print } from "kolmafia";
 import { get, set, sinceKolmafiaRevision } from "libram";
 
-import { args } from "./args";
+import { args, loginBreakfast, wantedQuests } from "./args";
 import { LoopsieEngine } from "./engine";
 import { rolloverForecast, secondsUntilRollover } from "./lib";
 import { quests } from "./quests";
@@ -54,31 +54,37 @@ export function main(command = ""): void {
     abort(`Only ${minutes} minutes until rollover; not starting.`);
   }
   const all = quests();
-  const wanted = args.quest?.toLowerCase();
-  const selected = wanted ? all.filter((q) => q.name.toLowerCase() === wanted) : all;
-  if (selected.length === 0) {
-    abort(`Unknown quest ${args.quest}; choose from ${all.map((q) => q.name).join(", ")}`);
+  const wanted = wantedQuests();
+  const unknown = wanted.filter((w) => !all.some((q) => q.name.toLowerCase() === w));
+  if (unknown.length > 0) {
+    abort(`Unknown quest ${unknown.join(", ")}; choose from ${all.map((q) => q.name).join(", ")}`);
   }
+  const selected =
+    wanted.length > 0 ? all.filter((q) => wanted.includes(q.name.toLowerCase())) : all;
 
-  if (wanted === "breakfast" && get(RUNNING, false)) {
+  if (loginBreakfast() && get(RUNNING, false)) {
     print("loopsie is mid-run; it'll do breakfast itself.");
     return;
   }
-  if (wanted !== "breakfast") print(`Spending turns with: ${strategy().name}`, "blue");
+  if (!loginBreakfast()) print(`Spending turns with: ${strategy().name}`, "blue");
 
   // The engine overrides a pile of prefs as soon as it's constructed, so always destruct it
   const engine = new LoopsieEngine(getTasks(selected), completed);
-  try {
-    if (args.list) {
+  if (args.list) {
+    try {
       listTasks(engine);
-    } else {
-      set(RUNNING, true);
-      engine.run(args.actions);
+    } finally {
+      engine.destruct();
     }
-  } finally {
-    if (!args.list) set(RUNNING, false);
-    engine.destruct();
+    return;
   }
 
-  if (!args.list) summarise(engine, wanted ? selected[0].name : "Day");
+  try {
+    set(RUNNING, true);
+    engine.run(args.actions);
+  } finally {
+    set(RUNNING, false);
+    engine.destruct();
+  }
+  summarise(engine, wanted.length > 0 ? selected.map((q) => q.name).join(" + ") : "Day");
 }

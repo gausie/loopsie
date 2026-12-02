@@ -25,6 +25,7 @@ import {
 import { $item, $items, $skill, Clan, get, have } from "libram";
 
 import { LoopsieTask } from "../engine";
+import { HOME_CLAN } from "../lib";
 
 import { once } from "./util";
 
@@ -42,32 +43,35 @@ export const pirateBellow = (): LoopsieTask =>
 export const selfEsteem = (): LoopsieTask =>
   dailySkill("Self-Esteem", $skill`Incredible Self-Esteem`, "_incredibleSelfEsteemCast");
 
-function pocketValue(pocket: number): number {
-  if (pocket in pickedPockets()) return 0;
-  let value = 0;
-  if (pocket in itemPockets()) {
-    for (const [item, quantity] of Object.entries(pocketItems(pocket))) {
-      value += mallPrice(toItem(item)) * quantity;
-    }
-  }
-  if (pocket in meatPockets()) {
-    for (const meat of Object.keys(pocketMeat(pocket))) value += Number(meat);
-  }
-  if (pocket in scrapPockets()) value += 200;
-  return value;
-}
-
-/** Cargo Cultist Shorts: empty whichever pocket is worth the most */
+/** Cargo Cultist Shorts: empty whichever pocket is worth the most, at cached prices */
 export const cargoPocket = (): LoopsieTask => ({
   name: "Cargo Pocket",
   ready: () => have($item`Cargo Cultist Shorts`),
   completed: () => get("_cargoPocketEmptied"),
   do: () => {
+    const picked = pickedPockets();
+    const items = itemPockets();
+    const meat = meatPockets();
+    const scrap = scrapPockets();
+    const value = (pocket: number) => {
+      if (pocket in picked) return 0;
+      let total = pocket in scrap ? 200 : 0;
+      if (pocket in items) {
+        for (const [item, quantity] of Object.entries(pocketItems(pocket))) {
+          total += historicalPrice(toItem(item)) * quantity;
+        }
+      }
+      if (pocket in meat) {
+        for (const amount of Object.keys(pocketMeat(pocket))) total += Number(amount);
+      }
+      return total;
+    };
+
     let best = 0;
     let bestValue = 0;
     for (let pocket = 1; pocket <= 666; pocket++) {
-      const value = pocketValue(pocket);
-      if (value > bestValue) [best, bestValue] = [pocket, value];
+      const v = value(pocket);
+      if (v > bestValue) [best, bestValue] = [pocket, v];
     }
     if (best > 0) pickPocket(best);
   },
@@ -96,10 +100,10 @@ export const clipArt = (): LoopsieTask => ({
   ready: () => have($skill`Summon Clip Art`),
   completed: () => get("_clipartSummons") >= 3 || get("tomeSummons") >= 3,
   do: () => {
-    const clips: Item[] = [];
-    for (let id = 5224; id <= 5283; id++) clips.push(Item.get(id));
-    clips.sort((a, b) => mallPrice(b) - mallPrice(a));
-    while (get("_clipartSummons") < 3 && get("tomeSummons") < 3) create(1, clips[1]);
+    const clips = Array.from({ length: 60 }, (_, i) => Item.get(5224 + i))
+      .map((item) => ({ item, price: mallPrice(item) }))
+      .sort((a, b) => b.price - a.price);
+    while (get("_clipartSummons") < 3 && get("tomeSummons") < 3) create(1, clips[1].item);
   },
 });
 
@@ -129,9 +133,8 @@ export const protection = (): LoopsieTask =>
 export const swimSprints = (): LoopsieTask =>
   once("Swim Sprints", "swim sprints", "day", { ready: hippyStoneBroken });
 
-/** Roll over in BAfH */
 export const homeClan = (): LoopsieTask => ({
   name: "Home Clan",
-  completed: () => Clan.get().name.toLowerCase() === "bonus adventures from hell",
-  do: () => Clan.join("Bonus Adventures From Hell"),
+  completed: () => Clan.get().name.toLowerCase() === HOME_CLAN.toLowerCase(),
+  do: () => Clan.join(HOME_CLAN),
 });

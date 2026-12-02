@@ -2,7 +2,7 @@ import { Engine, Quest, Task } from "grimoire-kolmafia";
 import { myFamiliar, print, userConfirm, useFamiliar } from "kolmafia";
 import { $effect, have, uneffect } from "libram";
 
-import { args } from "./args";
+import { args, loginBreakfast } from "./args";
 import { stooper, stooperHoldingLiver } from "./lib";
 import { ProfitTracker } from "./profits";
 
@@ -17,7 +17,8 @@ export type LoopsieTask = Task & {
 export type LoopsieQuest = Quest<LoopsieTask>;
 
 export class LoopsieEngine extends Engine<never, LoopsieTask> {
-  profits = args.list ? undefined : new ProfitTracker();
+  // Login breakfast runs on every login, and building the value table isn't worth it there
+  profits = args.list || loginBreakfast() ? undefined : new ProfitTracker();
   confirmed = new Set<string>();
   skipped = new Set<string>();
 

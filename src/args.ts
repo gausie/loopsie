@@ -2,7 +2,7 @@ import { Args } from "grimoire-kolmafia";
 
 export const args = Args.create(
   "loopsie",
-  "gausie's full-day wrapper. Safe to rerun at any point. Use quest=nightcap (or any other quest) to run just that part.",
+  "gausie's full-day wrapper. Safe to rerun at any point. Use quest=nightcap,bedtime (or any other quests) to run just those parts.",
   {
     path: Args.string({
       help: "What to do after the aftercore leg.",
@@ -40,8 +40,8 @@ export const args = Args.create(
       help: "Refuse to start this many minutes before rollover.",
       default: 5,
     }),
-    quest: Args.string({
-      help: "Only run this quest: Breakfast, Crimbo, Aftercore, Run, Nightcap or Ascend.",
+    quest: Args.strings({
+      help: "Only run these quests, comma-separated: Breakfast, Dailies, Errands, Crimbo, Aftercore, Run, Nightcap, Bedtime or Ascend.",
       setting: "",
     }),
     actions: Args.number({
@@ -67,3 +67,16 @@ export const args = Args.create(
 );
 
 export const ascending = (): boolean => args.path !== "none";
+
+/** Lower-cased quest names from quest=, empty meaning all of them */
+export const wantedQuests = (): string[] =>
+  (args.quest ?? []).map((q) => q.trim().toLowerCase()).filter((q) => q.length > 0);
+
+/** What loginScript runs: `loopsie quest=breakfast,dailies,errands` */
+const MORNING = ["breakfast", "dailies", "errands"];
+
+/** A morning-only run, i.e. the login script, which shouldn't get in the way of a real run */
+export const loginBreakfast = (): boolean => {
+  const wanted = wantedQuests();
+  return wanted.length > 0 && wanted.every((q) => MORNING.includes(q));
+};

@@ -23,13 +23,20 @@ export function museumLeaderboard(item: Item): MuseumEntry[] {
   return json?.collections ?? [];
 }
 
-/** Recent mall sale price from pricegun.loathers.net; 0 when it doesn't know */
-export function pricegunValue(item: Item): number {
-  if (!item.tradeable) return 0;
-  const json = fetchJson(`https://pricegun.loathers.net/api/${item.id}`) as
-    { value?: number | string | { __decimal__: number } } | undefined;
-  const value = json?.value;
-  return Number(typeof value === "object" ? value.__decimal__ : (value ?? 0)) || 0;
+type PricegunEntry = { itemId: number; value?: { __decimal__: string } };
+
+/**
+ * Recent mall sale prices from pricegun.loathers.net by item id, in one request. It answers one id
+ * with a bare object and several with an array, and leaves out ids it knows nothing about.
+ */
+export function pricegunValues(items: Item[]): Map<number, number> {
+  const ids = items.filter((i) => i.tradeable).map((i) => i.id);
+  const prices = new Map<number, number>();
+  if (ids.length === 0) return prices;
+  const json = fetchJson(`https://pricegun.loathers.net/api/${ids.join(",")}`);
+  const entries = (Array.isArray(json) ? json : json ? [json] : []) as PricegunEntry[];
+  for (const entry of entries) prices.set(entry.itemId, Number(entry.value?.__decimal__) || 0);
+  return prices;
 }
 
 /** Player ids that have verified with OAF, i.e. real people happy to be targeted by freebies */

@@ -6,10 +6,9 @@ import {
   retrieveItem,
   runChoice,
   use,
-  useFamiliar,
   visitUrl,
 } from "kolmafia";
-import { $familiar, $item, get, have, set, StillSuit } from "libram";
+import { $familiar, $item, BoxingDaycare, get, have, set, StillSuit } from "libram";
 
 import { LoopsieTask } from "../engine";
 import { isDone, overdrunk, stooper, stooperDrunk, stooperInebrietyLimit } from "../lib";
@@ -28,8 +27,8 @@ export function stooperDistillate(): LoopsieTask {
       myInebriety() === stooperInebrietyLimit() - 1 &&
       get("familiarSweat") > 130,
     completed: stooperDrunk,
+    outfit: { familiar: stooper },
     do: () => {
-      useFamiliar(stooper);
       if (!StillSuit.drinkDistillate()) throw "Failed to drink stillsuit distillate";
     },
     tracking: "Organs",
@@ -49,9 +48,8 @@ export function vampOut(): LoopsieTask {
 }
 
 /**
- * Aftercore Breakfast does the free scavenge and the recruits at login; this picks up the second
- * scavenge and the spar, which cost turns. Recruiting is deliberately left to breakfast: the cost
- * escalates tenfold each time and breakfast checks the page before paying.
+ * Breakfast does the free scavenge and the recruits; this picks up the second scavenge and the
+ * spar, which cost turns.
  */
 export function daycare(): LoopsieTask {
   const scavenged = () => get("_daycareGymScavenges") >= 2;
@@ -61,11 +59,13 @@ export function daycare(): LoopsieTask {
     ready: () => get("daycareOpen") && (scavenged() || myAdventures() > 0),
     completed: () => scavenged() && (get("_daycareFights") || !hippyStoneBroken()),
     do: () => {
-      visitUrl("place.php?whichplace=town_wrong&action=townwrong_boxingdaycare");
-      runChoice(3);
       // Capped in case the pref stops tracking; each scavenge costs turns
-      for (let i = 0; i < 2 && !scavenged() && myAdventures() > 0; i++) runChoice(2);
-      if (hippyStoneBroken() && !get("_daycareFights")) runChoice(4);
+      for (let i = 0; i < 2 && !scavenged() && myAdventures() > 0; i++) BoxingDaycare.scavenge();
+      if (hippyStoneBroken() && !get("_daycareFights")) {
+        visitUrl("place.php?whichplace=town_wrong&action=townwrong_boxingdaycare");
+        runChoice(3);
+        runChoice(4);
+      }
     },
   };
 }
@@ -84,8 +84,8 @@ export function coolerYeti(): LoopsieTask {
     name: "Cooler Yeti",
     ready: () => have(yeti) && yeti.experience >= 400,
     completed: () => get("_coolerYetiAdventures"),
+    outfit: { familiar: yeti },
     do: () => {
-      useFamiliar(yeti);
       visitUrl("main.php?talktoyeti=1", false);
       runChoice(2);
     },
@@ -110,7 +110,7 @@ export const nightcapped = (): boolean => isDone("Nightcap") || overdrunk();
 
 /** CONSUME will happily overdrink with turns left over, so this waits for garbo */
 export const nightcap = (): LoopsieTask =>
-  consumeNightcap("Nightcap", { ready: turnsSpent, completed: nightcapped, blocking: true });
+  consumeNightcap("Nightcap", { ready: turnsSpent, blocking: true });
 
 const maydayPackage = $item`MayDay™ supply package`;
 

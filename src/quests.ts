@@ -1,21 +1,20 @@
+import { canInteract } from "kolmafia";
+
 import { ascending } from "./args";
 import { LoopsieQuest, LoopsieTask } from "./engine";
-import { ascendedToday, kingLiberated } from "./lib";
+import { isDevMulti, isMain, kingLiberated } from "./lib";
 import { lastLeg, legSpent, preAscension } from "./strategy";
 import {
-  aftercoreBreakfast,
-  backupCamera,
-  conspiracyPanel,
-  familiarGear,
-  fishermansSacks,
-  fortuneTeller,
-  isMain,
-  mafiaBreakfast,
-  raffle,
-  rainDoh,
-  randomCaps,
-  universalSeasoning,
-} from "./tasks/breakfast";
+  cargoPocket,
+  clipArt,
+  homeClan,
+  pirateBellow,
+  protection,
+  sausages,
+  selfEsteem,
+  swimSprints,
+} from "./tasks/bedtime";
+import { dailies, errands, mafiaBreakfast } from "./tasks/breakfast";
 import {
   adventCalendar,
   clearKmails,
@@ -26,22 +25,13 @@ import {
 } from "./tasks/day";
 import { garbo, spend, spendAgain } from "./tasks/garbo";
 import {
-  cargoPocket,
-  clipArt,
-  homeClan,
-  pirateBellow,
-  protection,
-  sausages,
-  selfEsteem,
-  swimSprints,
-} from "./tasks/logout";
-import {
   coolerYeti,
   daycare,
   dayShortener,
   mayday,
   nightcap,
   nightcapFill,
+  nightcapped,
   stooperDistillate,
   vampOut,
 } from "./tasks/nightcap";
@@ -56,9 +46,19 @@ function when(condition: () => boolean, task: LoopsieTask): LoopsieTask {
 }
 
 /**
- * End-of-day tasks for whichever aftercore leg we're in. The engine takes the first available
- * task, so this sits after the garbo-running quests and before Ascend.
+ * The morning: run at login (see MORNING) and again by every full run, which picks up the
+ * post-CS leg where mafia resets breakfast and the mall opens up. Other characters only get
+ * mafia's breakfast, and the dev multi gets nothing.
  */
+function morningQuests(): LoopsieQuest[] {
+  return [
+    { name: "Breakfast", ready: () => !isDevMulti(), tasks: [optional(mafiaBreakfast())] },
+    { name: "Dailies", ready: isMain, tasks: [...dailies(), shatter()].map(optional) },
+    { name: "Errands", ready: () => isMain() && canInteract(), tasks: errands().map(optional) },
+  ];
+}
+
+/** Winding down whichever aftercore leg we're in, up to and including the nightcap */
 function nightcapQuest(): LoopsieQuest {
   return {
     name: "Nightcap",
@@ -73,10 +73,20 @@ function nightcapQuest(): LoopsieQuest {
       when(preAscension, nightcapFill()),
       nightcap(),
       when(preAscension, mayday()),
-      when(lastLeg, scepter()),
-      when(lastLeg, { ...pullAll(), after: ["Nightcap"] }),
+    ],
+  };
+}
+
+/** The last leg's bedtime, once the nightcap is down. List order is the order they run in */
+function bedtimeQuest(): LoopsieQuest {
+  return {
+    name: "Bedtime",
+    ready: () => lastLeg() && nightcapped(),
+    tasks: [
+      scepter(),
+      pullAll(),
       // After pull all, and late enough that the day's toast has all turned up
-      when(lastLeg, { ...displayToast(), after: ["Pull All"] }),
+      displayToast(),
       // Protection comes after anything that hands us items, and closets what's left to steal
       ...[
         pirateBellow(),
@@ -87,39 +97,15 @@ function nightcapQuest(): LoopsieQuest {
         protection(),
         swimSprints(),
         homeClan(),
-      ].map((t) => when(lastLeg, optional({ ...t, after: ["Nightcap"] }))),
-      when(lastLeg, { ...nightwear(), after: ["Nightcap", "Home Clan"] }),
+      ].map(optional),
+      nightwear(),
     ],
-  };
-}
-
-/**
- * Dailies, run at login (loginScript is `loopsie quest=breakfast`) and again after the king is
- * freed, since mafia resets breakfast then and aftercore opens up the mall. Other characters just
- * get mafia's breakfast.
- */
-function breakfastQuest(): LoopsieQuest {
-  return {
-    name: "Breakfast",
-    tasks: [
-      ...[
-        randomCaps(),
-        rainDoh(),
-        ...familiarGear(),
-        aftercoreBreakfast(),
-        fortuneTeller(),
-        conspiracyPanel(),
-        fishermansSacks(),
-      ].map((t) => when(isMain, t)),
-      mafiaBreakfast(),
-      ...[raffle(), backupCamera(), universalSeasoning(), shatter()].map((t) => when(isMain, t)),
-    ].map(optional),
   };
 }
 
 export function quests(): LoopsieQuest[] {
   return [
-    breakfastQuest(),
+    ...morningQuests(),
     // Only needs the campground, so it doesn't care which leg of the day we're in
     { name: "Crimbo", tasks: [adventCalendar()] },
     {
@@ -127,16 +113,11 @@ export function quests(): LoopsieQuest[] {
       ready: kingLiberated,
       tasks: [clearKmails(), garbo(), spend(), spendAgain()],
     },
-    {
-      name: "Run",
-      // Not gated on daycount, so a run that spilled past rollover still gets finished
-      ready: () => !kingLiberated(),
-      completed: kingLiberated,
-      tasks: [phccs()],
-    },
+    // phccs is done once the king is freed; not gated on daycount, so a run that spilled past
+    // rollover still gets finished
+    { name: "Run", tasks: [phccs()] },
     nightcapQuest(),
-    ...(ascending()
-      ? [{ name: "Ascend", ready: preAscension, completed: ascendedToday, tasks: [ascend()] }]
-      : []),
+    bedtimeQuest(),
+    ...(ascending() ? [{ name: "Ascend", ready: preAscension, tasks: [ascend()] }] : []),
   ];
 }

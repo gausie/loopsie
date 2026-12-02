@@ -7,6 +7,7 @@ import { numberWithCommas } from "./lib";
 const PROFIT_PREF = "_loopsieProfits";
 
 export type ProfitRecord = { meat: number; items: number; turns: number; minutes: number };
+const emptyRecord = (): ProfitRecord => ({ meat: 0, items: 0, turns: 0, minutes: 0 });
 type Records = Record<string, ProfitRecord>;
 
 export function loadProfits(): Records {
@@ -25,7 +26,7 @@ export function totalProfits(records: Records): ProfitRecord {
       turns: sum.turns + r.turns,
       minutes: sum.minutes + r.minutes,
     }),
-    { meat: 0, items: 0, turns: 0, minutes: 0 },
+    emptyRecord(),
   );
 }
 
@@ -63,7 +64,7 @@ export class ProfitTracker {
     const now = Session.current();
     // Historical prices up to a week old are fine here and spare a mall search per new item
     const diff = now.diff(this.session).value((item) => value(item, true));
-    const record = (this.records[tag] ??= { meat: 0, items: 0, turns: 0, minutes: 0 });
+    const record = (this.records[tag] ??= emptyRecord());
     record.meat += diff.meat;
     record.items += diff.items;
     record.turns += myTurncount() - this.turns;
