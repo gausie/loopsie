@@ -41,7 +41,7 @@ export const args = Args.create(
       default: 5,
     }),
     quest: Args.string({
-      help: "Only run this quest: Crimbo, Aftercore, Run, Nightcap or Ascend.",
+      help: "Only run this quest: Breakfast, Crimbo, Aftercore, Run, Nightcap or Ascend.",
       setting: "",
     }),
     actions: Args.number({

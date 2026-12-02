@@ -1,6 +1,6 @@
 import { Args, getTasks } from "grimoire-kolmafia";
 import { abort, print } from "kolmafia";
-import { sinceKolmafiaRevision } from "libram";
+import { get, set, sinceKolmafiaRevision } from "libram";
 
 import { args } from "./args";
 import { LoopsieEngine } from "./engine";
@@ -35,6 +35,10 @@ function summarise(engine: LoopsieEngine, scope: string): void {
   if (lost > 0) print(`Losing ${lost} turns to the rollover cap.`, "red");
 }
 
+// Set while the engine runs, so a relog part way through doesn't start a second loopsie from the
+// login script. A crash can leave it set, but the next full run does breakfast anyway.
+const RUNNING = "_loopsieRunning";
+
 export function main(command = ""): void {
   sinceKolmafiaRevision(29000);
 
@@ -56,14 +60,23 @@ export function main(command = ""): void {
     abort(`Unknown quest ${args.quest}; choose from ${all.map((q) => q.name).join(", ")}`);
   }
 
-  print(`Spending turns with: ${strategy().name}`, "blue");
+  if (wanted === "breakfast" && get(RUNNING, false)) {
+    print("loopsie is mid-run; it'll do breakfast itself.");
+    return;
+  }
+  if (wanted !== "breakfast") print(`Spending turns with: ${strategy().name}`, "blue");
 
   // The engine overrides a pile of prefs as soon as it's constructed, so always destruct it
   const engine = new LoopsieEngine(getTasks(selected), completed);
   try {
-    if (args.list) listTasks(engine);
-    else engine.run(args.actions);
+    if (args.list) {
+      listTasks(engine);
+    } else {
+      set(RUNNING, true);
+      engine.run(args.actions);
+    }
   } finally {
+    if (!args.list) set(RUNNING, false);
     engine.destruct();
   }
 

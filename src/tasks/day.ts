@@ -11,7 +11,6 @@ import {
 } from "kolmafia";
 import { $item, $skill, AugustScepter, gameDay } from "libram";
 
-import { args } from "../args";
 import { LoopsieTask } from "../engine";
 
 import { once } from "./util";
@@ -52,10 +51,6 @@ export function displayToast(): LoopsieTask {
   };
 }
 
-/** GausiePvP buys extra fights first if they're worth it, then hands over to pvp_mab */
-export const pvp = (): LoopsieTask =>
-  once("PvP", "GausiePvP.js", "ascension", { ready: () => args.pvp, tracking: "PvP" });
-
 const aug13 = $skill`Aug. 13th: Left/Off Hander's Day!`;
 
 /** Offhand Remarkable doesn't survive ascending, so this only belongs in the last leg */
@@ -69,7 +64,5 @@ export function scepter(): LoopsieTask {
 }
 
 export const pullAll = (): LoopsieTask => once("Pull All", "pull all", "ascension");
-
-export const logout = (): LoopsieTask => once("GausieLogout", "GausieLogout", "ascension");
 
 export const nightwear = (): LoopsieTask => once("Nightwear", "nightwear", "ascension");

@@ -1,8 +1,8 @@
 import { displayAmount, myId, write } from "kolmafia";
 import { $item } from "libram";
 
+import { museumLeaderboard } from "./apis";
 import { numberWithCommas } from "./lib";
-import { museumLeaderboard } from "./museum";
 import { loadProfits, ProfitRecord, totalProfits } from "./profits";
 
 const toast = $item`toast`;
@@ -56,7 +56,9 @@ table { border-collapse: collapse; margin-bottom: 16px; }
 th, td { padding: 2px 8px; border-bottom: 1px solid #ddd; text-align: left; }
 td.n { text-align: right; }
 tr.total td, tr.me td { font-weight: bold; }
+button { margin-bottom: 8px; }
 </style></head><body>
+<button onclick="location.reload()">Refresh</button>
 ${profitsSection()}
 ${toastSection()}
 </body></html>`);

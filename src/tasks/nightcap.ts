@@ -49,7 +49,7 @@ export function vampOut(): LoopsieTask {
 }
 
 /**
- * GausieBreakfast does the free scavenge and the recruits at login; this picks up the second
+ * Aftercore Breakfast does the free scavenge and the recruits at login; this picks up the second
  * scavenge and the spar, which cost turns. Recruiting is deliberately left to breakfast: the cost
  * escalates tenfold each time and breakfast checks the page before paying.
  */
