@@ -93,13 +93,11 @@ export const spend = (): LoopsieTask => ({
 });
 
 /**
- * Spend the turns from distillate, extra time and the pre-ascension fill-up. Nightcap is in
- * another quest, so this checks its flag rather than using `after`, which would break
- * quest=aftercore.
+ * Spend the turns that turn up after the first pass, like distillate and the Cooler Yeti. Sits in
+ * the nightcap quest so it runs after those and before the nightcap.
  */
 export const spendAgain = (): LoopsieTask => ({
   name: "Spend (again)",
-  ready: () => isDone("Nightcap (fill)"),
   completed: turnsSpent,
   do: () => run(spenderCommand(), true),
   limit: { tries: 2 },

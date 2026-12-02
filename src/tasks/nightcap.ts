@@ -97,24 +97,18 @@ export function coolerYeti(): LoopsieTask {
   };
 }
 
-function consumeNightcap(name: string, extra: Partial<LoopsieTask> = {}): LoopsieTask {
-  return once(name, "CONSUME NIGHTCAP", "ascension", {
-    completed: () => isDone(name) || overdrunk(),
-    // If garbo didn't melange, CONSUME certainly shouldn't for overdrunk turns
-    prepare: () => set("spiceMelangeUsed", true),
-    tracking: "Organs",
-    ...extra,
-  });
-}
-
-/** Before the second garbo pass when ascending; usually just fills the liver */
-export const nightcapFill = (): LoopsieTask => consumeNightcap("Nightcap (fill)");
-
 export const nightcapped = (): boolean => isDone("Nightcap") || overdrunk();
 
 /** CONSUME will happily overdrink with turns left over, so this waits for garbo */
 export const nightcap = (): LoopsieTask =>
-  consumeNightcap("Nightcap", { ready: turnsSpent, blocking: true });
+  once("Nightcap", "CONSUME NIGHTCAP", "ascension", {
+    ready: turnsSpent,
+    completed: nightcapped,
+    // If garbo didn't melange, CONSUME certainly shouldn't for overdrunk turns
+    prepare: () => set("spiceMelangeUsed", true),
+    blocking: true,
+    tracking: "Organs",
+  });
 
 const maydayPackage = $item`MayDay™ supply package`;
 

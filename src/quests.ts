@@ -30,7 +30,6 @@ import {
   dayShortener,
   mayday,
   nightcap,
-  nightcapFill,
   nightcapped,
   stooperDistillate,
   vampOut,
@@ -70,7 +69,7 @@ function nightcapQuest(): LoopsieQuest {
       when(preAscension, daycare()),
       when(preAscension, dayShortener()),
       coolerYeti(),
-      when(preAscension, nightcapFill()),
+      when(preAscension, spendAgain()),
       nightcap(),
       when(preAscension, mayday()),
     ],
@@ -111,7 +110,7 @@ export function quests(): LoopsieQuest[] {
     {
       name: "Aftercore",
       ready: kingLiberated,
-      tasks: [clearKmails(), garbo(), spend(), spendAgain()],
+      tasks: [clearKmails(), garbo(), spend()],
     },
     // phccs is done once the king is freed; not gated on daycount, so a run that spilled past
     // rollover still gets finished
