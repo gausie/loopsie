@@ -26867,13 +26867,11 @@ var spend = () => _objectSpread2(_objectSpread2({}, spendTask("Spend", spenderCo
 });
 
 /**
- * Spend the turns from distillate, extra time and the pre-ascension fill-up. Nightcap is in
- * another quest, so this checks its flag rather than using `after`, which would break
- * quest=aftercore.
+ * Spend the turns that turn up after the first pass, like distillate and the Cooler Yeti. Sits in
+ * the nightcap quest so it runs after those and before the nightcap.
  */
 var spendAgain = () => ({
   name: "Spend (again)",
-  ready: () => isDone("Nightcap (fill)"),
   completed: turnsSpent,
   do: () => run(spenderCommand(), true),
   limit: {
@@ -26958,24 +26956,16 @@ function coolerYeti() {
     tracking: "Organs"
   };
 }
-function consumeNightcap(name) {
-  var extra = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
-  return once(name, "CONSUME NIGHTCAP", "ascension", _objectSpread2({
-    completed: () => isDone(name) || overdrunk(),
-    // If garbo didn't melange, CONSUME certainly shouldn't for overdrunk turns
-    prepare: () => _set("spiceMelangeUsed", true),
-    tracking: "Organs"
-  }, extra));
-}
-
-/** Before the second garbo pass when ascending; usually just fills the liver */
-var nightcapFill = () => consumeNightcap("Nightcap (fill)");
 var nightcapped = () => isDone("Nightcap") || overdrunk();
 
 /** CONSUME will happily overdrink with turns left over, so this waits for garbo */
-var nightcap = () => consumeNightcap("Nightcap", {
+var nightcap = () => once("Nightcap", "CONSUME NIGHTCAP", "ascension", {
   ready: turnsSpent,
-  blocking: true
+  completed: nightcapped,
+  // If garbo didn't melange, CONSUME certainly shouldn't for overdrunk turns
+  prepare: () => _set("spiceMelangeUsed", true),
+  blocking: true,
+  tracking: "Organs"
 });
 var maydayPackage = $item(_templateObject5 || (_templateObject5 = _taggedTemplateLiteral(["MayDay\u2122 supply package"])));
 function mayday() {
@@ -27113,7 +27103,7 @@ function nightcapQuest() {
   return {
     name: "Nightcap",
     ready: () => kingLiberated() && legSpent(),
-    tasks: [pvp(), stooperDistillate(), when(preAscension, vampOut()), when(preAscension, daycare()), when(preAscension, dayShortener()), coolerYeti(), when(preAscension, nightcapFill()), nightcap(), when(preAscension, mayday())]
+    tasks: [pvp(), stooperDistillate(), when(preAscension, vampOut()), when(preAscension, daycare()), when(preAscension, dayShortener()), coolerYeti(), when(preAscension, spendAgain()), nightcap(), when(preAscension, mayday())]
   };
 }
 
@@ -27136,7 +27126,7 @@ function quests() {
   }, {
     name: "Aftercore",
     ready: kingLiberated,
-    tasks: [clearKmails(), garbo(), spend(), spendAgain()]
+    tasks: [clearKmails(), garbo(), spend()]
   },
   // phccs is done once the king is freed; not gated on daycount, so a run that spilled past
   // rollover still gets finished
