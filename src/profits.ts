@@ -6,10 +6,10 @@ import { numberWithCommas } from "./lib";
 
 const PROFIT_PREF = "_loopsieProfits";
 
-type ProfitRecord = { meat: number; items: number; turns: number; minutes: number };
+export type ProfitRecord = { meat: number; items: number; turns: number; minutes: number };
 type Records = Record<string, ProfitRecord>;
 
-function load(): Records {
+export function loadProfits(): Records {
   try {
     return JSON.parse(get(PROFIT_PREF, "") || "{}");
   } catch {
@@ -17,12 +17,24 @@ function load(): Records {
   }
 }
 
+export function totalProfits(records: Records): ProfitRecord {
+  return Object.values(records).reduce<ProfitRecord>(
+    (sum, r) => ({
+      meat: sum.meat + r.meat,
+      items: sum.items + r.items,
+      turns: sum.turns + r.turns,
+      minutes: sum.minutes + r.minutes,
+    }),
+    { meat: 0, items: 0, turns: 0, minutes: 0 },
+  );
+}
+
 /**
  * Attributes meat, item value, turns and wall time to whatever tag is passed to record().
  * Sessions don't survive ascending, so a record spanning one is reset instead of saved.
  */
 export class ProfitTracker {
-  records = load();
+  records = loadProfits();
   // Building the value table walks every item, so only pay for it once something is recorded
   value?: ReturnType<typeof makeValue>["value"];
   session!: Session;
@@ -64,6 +76,7 @@ export class ProfitTracker {
   print(): void {
     const entries = Object.entries(this.records);
     if (entries.length === 0) return;
+    const total = totalProfits(this.records);
 
     print("");
     print("== loopsie today ==", "blue");
@@ -72,15 +85,6 @@ export class ProfitTracker {
         `${tag}: ${numberWithCommas(r.meat)} meat + ${numberWithCommas(r.items)} items, ${r.turns} turns, ${Math.round(r.minutes)} min`,
       );
     }
-    const total = entries.reduce<ProfitRecord>(
-      (sum, [, r]) => ({
-        meat: sum.meat + r.meat,
-        items: sum.items + r.items,
-        turns: sum.turns + r.turns,
-        minutes: sum.minutes + r.minutes,
-      }),
-      { meat: 0, items: 0, turns: 0, minutes: 0 },
-    );
     print(
       `Total: ${numberWithCommas(total.meat + total.items)} (${numberWithCommas(total.meat)} meat + ${numberWithCommas(total.items)} items), ${total.turns} turns, ${Math.round(total.minutes)} min`,
       "blue",

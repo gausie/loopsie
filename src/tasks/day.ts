@@ -1,5 +1,15 @@
-import { useSkill, visitUrl } from "kolmafia";
-import { $skill, AugustScepter, gameDay } from "libram";
+import {
+  closetAmount,
+  haveDisplay,
+  itemAmount,
+  putDisplay,
+  storageAmount,
+  takeCloset,
+  takeStorage,
+  useSkill,
+  visitUrl,
+} from "kolmafia";
+import { $item, $skill, AugustScepter, gameDay } from "libram";
 
 import { args } from "../args";
 import { LoopsieTask } from "../engine";
@@ -26,8 +36,21 @@ function openAdventSections(): void {
 export const adventCalendar = (): LoopsieTask =>
   once("Advent Calendar", openAdventSections, "day", { ready: adventSeason });
 
-export const displayToast = (): LoopsieTask =>
-  once("Display Toast", "GausieLeaderboard toast", "day");
+const toast = $item`toast`;
+
+/** Every toast belongs in the display case, where the museum leaderboard counts it */
+export function displayToast(): LoopsieTask {
+  return {
+    name: "Display Toast",
+    ready: haveDisplay,
+    completed: () => closetAmount(toast) + storageAmount(toast) + itemAmount(toast) === 0,
+    do: () => {
+      takeCloset(closetAmount(toast), toast);
+      takeStorage(storageAmount(toast), toast);
+      putDisplay(itemAmount(toast), toast);
+    },
+  };
+}
 
 /** GausiePvP buys extra fights first if they're worth it, then hands over to pvp_mab */
 export const pvp = (): LoopsieTask =>

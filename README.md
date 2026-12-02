@@ -26,18 +26,18 @@ loopsie help
 
 ## Quests
 
-| Quest     | When                         | Tasks                                                                                                                                                                                                           |
-| --------- | ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Crimbo    | Dec 1st to 25th              | open any unopened advent calendar sections                                                                                                                                                                      |
-| Aftercore | king free                    | rerun kingLiberatedScript if it didn't finish (post-run only), clearkmails, toast to display, garbo (`garbo ascend` before ascending), the spender if the mode has one, the second pass after the nightcap fill |
-| Run       | king not yet freed           | shatter, `phccs`                                                                                                                                                                                                |
-| Nightcap  | garbo finished for this leg  | see below                                                                                                                                                                                                       |
-| Ascend    | out of turns and nightcapped | `phccs_gash softcore class="Seal Clubber"`                                                                                                                                                                      |
+| Quest     | When                         | Tasks                                                                                                                                                                                         |
+| --------- | ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Crimbo    | Dec 1st to 25th              | open any unopened advent calendar sections                                                                                                                                                    |
+| Aftercore | king free                    | rerun kingLiberatedScript if it didn't finish (post-run only), clearkmails, garbo (`garbo ascend` before ascending), the spender if the mode has one, the second pass after the nightcap fill |
+| Run       | king not yet freed           | shatter, `phccs`                                                                                                                                                                              |
+| Nightcap  | garbo finished for this leg  | see below                                                                                                                                                                                     |
+| Ascend    | out of turns and nightcapped | `phccs_gash softcore class="Seal Clubber"`                                                                                                                                                    |
 
 Nightcap serves both aftercore legs, picking its tasks by leg:
 
 - before ascending: PvP, Stooper, vamp out, daycare, day shortener, Cooler Yeti, CONSUME NIGHTCAP (fill), CONSUME NIGHTCAP, MayDay
-- last leg of the day: PvP, Stooper, Cooler Yeti, CONSUME NIGHTCAP, Aug 13th, pull all, GausieLogout, nightwear
+- last leg of the day: PvP, Stooper, Cooler Yeti, CONSUME NIGHTCAP, Aug 13th, pull all, toast from closet and storage into the display case, GausieLogout, nightwear
 
 The engine always takes the first available task, so the second garbo pass slots in after the fill and Ascend waits for the end of Nightcap. The final CONSUME NIGHTCAP waits until you're out of adventures, so `loopsie quest=nightcap` won't overdrink with turns left. It stops and says what it's waiting on.
 
@@ -51,7 +51,13 @@ After every task, if Stooper is holding the last point of liver and something sw
 
 When something other than garbo spends the turns, it runs at both points garbo would: after the first garbo, and again after the pre-ascension fill. A spender that exits with turns left counts as a failure. On Halloween "out of turns" means fewer than five.
 
+## Relay page
+
+`relay_loopsie` shows today's profit buckets and where the display case's toast sits on the [museum](https://museum.loathers.net) leaderboard, with the ten collectors either side. The museum snapshots once a day, so everyone else's counts can be a day old while yours is live.
+
 ## Differences from doing it by hand
+
+- When garbo is copying cockroaches it won't start PirateRealm on 40 turns or fewer (usually straight after CS) and stops to ask about switching targets. loopsie works out how many turns garbo will find on its own first (hourglass, extra time, clocks and so on, using garbo's own price rules) and drinks only as many astral pilsners as it takes to clear 40, opening the six-pack if needed.
 
 - Aug 13th, pull all, GausieLogout and nightwear only run in the last leg of the day. Before ascending they either waste a daily (Offhand Remarkable doesn't survive the gash) or just get repeated at bedtime.
 - Refuses to start within `rolloverbuffer` minutes of rollover.

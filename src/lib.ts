@@ -15,8 +15,11 @@ export function cliExecuteThrow(command: string): void {
   if (!cliExecute(command)) throw `Failed to execute: ${command}`;
 }
 
+// Not toLocaleString: mafia's Rhino throws "illegal radix 0" on it
 export function numberWithCommas(x: number): string {
-  return Math.round(x).toLocaleString("en-US");
+  return Math.round(x)
+    .toString()
+    .replace(/\B(?=(\d{3})+(?!\d))/g, ",");
 }
 
 // Flags live in one daily pref so they reset at rollover. Most are also keyed to the ascension

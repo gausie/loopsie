@@ -59,7 +59,10 @@ const baseSettings = {
     : undefined,
 };
 
-export default [{ "scripts/loopsie/loopsie": "src/main.ts" }].map((input) => ({
+export default [
+  { "scripts/loopsie/loopsie": "src/main.ts" },
+  { "relay/relay_loopsie": "src/relay.ts" },
+].map((input) => ({
   input,
   ...baseSettings,
 }));

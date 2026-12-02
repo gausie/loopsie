@@ -50,6 +50,8 @@ function nightcapQuest(): LoopsieQuest {
       when(preAscension, mayday()),
       when(lastLeg, scepter()),
       when(lastLeg, { ...pullAll(), after: ["Nightcap"] }),
+      // After pull all, and late enough that the day's toast has all turned up
+      when(lastLeg, { ...displayToast(), after: ["Pull All"] }),
       when(lastLeg, { ...logout(), after: ["Nightcap"] }),
       when(lastLeg, { ...nightwear(), after: ["Nightcap", "GausieLogout"] }),
     ],
@@ -63,14 +65,7 @@ export function quests(): LoopsieQuest[] {
     {
       name: "Aftercore",
       ready: kingLiberated,
-      tasks: [
-        when(ascendedToday, kingFreed()),
-        clearKmails(),
-        displayToast(),
-        garbo(),
-        spend(),
-        spendAgain(),
-      ],
+      tasks: [when(ascendedToday, kingFreed()), clearKmails(), garbo(), spend(), spendAgain()],
     },
     {
       name: "Run",
