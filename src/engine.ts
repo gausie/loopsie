@@ -1,0 +1,53 @@
+import { Engine, Quest, Task } from "grimoire-kolmafia";
+import { userConfirm } from "kolmafia";
+import { $effect, have, uneffect } from "libram";
+
+import { args } from "./args";
+import { debug } from "./lib";
+import { ProfitTracker } from "./profits";
+
+export type LoopsieTask = Task & {
+  /** Bucket for the profit summary; defaults to "Other" */
+  tracking?: string;
+  /** If this is incomplete but not ready, the day is stuck rather than finished */
+  blocking?: boolean;
+};
+export type LoopsieQuest = Quest<LoopsieTask>;
+
+export class LoopsieEngine extends Engine<never, LoopsieTask> {
+  profits = new ProfitTracker();
+  confirmed = new Set<string>();
+
+  constructor(tasks: LoopsieTask[], completed: string[]) {
+    const skip = new Set(completed);
+    super(tasks.map((t) => (skip.has(t.name) ? { ...t, completed: () => true } : t)));
+    for (const name of skip) {
+      if (!this.tasks_by_name.has(name)) debug(`Unknown task in completed=: ${name}`, "red");
+    }
+  }
+
+  execute(task: LoopsieTask): void {
+    if (args.abort === task.name) throw `Abort requested before ${task.name}`;
+    if (args.confirm && !this.confirmed.has(task.name)) {
+      if (!userConfirm(`Execute ${task.name}?`)) throw `User declined ${task.name}`;
+      this.confirmed.add(task.name);
+    }
+
+    try {
+      super.execute(task);
+    } finally {
+      this.profits.record(task.tracking ?? "Other");
+    }
+  }
+
+  prepare(task: LoopsieTask): void {
+    // Garbo and friends refuse to start while Beaten Up, and it's always cheap to fix
+    if (have($effect`Beaten Up`)) uneffect($effect`Beaten Up`);
+    super.prepare(task);
+  }
+
+  destruct(): void {
+    super.destruct();
+    this.profits.print();
+  }
+}
