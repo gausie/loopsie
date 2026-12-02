@@ -24586,7 +24586,8 @@ function secondsUntilRollover() {
   return require$$0.rollover() - Math.floor(Date.now() / 1000);
 }
 function rolloverForecast() {
-  var base = require$$0.myAdventures() + 40 + require$$0.numericModifier("Adventures") + clamp(2 * get$2("_resolutionAdv"), 0, 10) + get$2("_gibbererAdv") + get$2("_hareAdv");
+  // Mafia's Adventures modifier already includes the base 40 and familiar/resolution extras
+  var base = require$$0.myAdventures() + require$$0.numericModifier("Adventures");
   var capped = clamp(base, 0, 200);
   return {
     start: capped + (have$1g($item(_templateObject2$e || (_templateObject2$e = _taggedTemplateLiteral(["potato alarm clock"])))) ? 5 : 0) + (have$1g($item(_templateObject3$c || (_templateObject3$c = _taggedTemplateLiteral(["etched hourglass"])))) ? 5 : 0),
