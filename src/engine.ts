@@ -9,6 +9,8 @@ import { ProfitTracker } from "./profits";
 export type LoopsieTask = Task & {
   /** Bucket for the profit summary; defaults to "Other" */
   tracking?: string;
+  /** Moves things out of Hagnk's, which the profit tracker can't value (see ProfitTracker) */
+  pullsStorage?: boolean;
   /** If this is incomplete but not ready, the day is stuck rather than finished */
   blocking?: boolean;
   /** Nice to have: if it fails, say so and get on with the day instead of stopping */
@@ -49,7 +51,7 @@ export class LoopsieEngine extends Engine<never, LoopsieTask> {
     } finally {
       // Anything can swap familiars, so put Stooper back rather than trusting every task to
       if (stooperHoldingLiver() && myFamiliar() !== stooper) useFamiliar(stooper);
-      this.profits?.record(task.tracking ?? "Other");
+      this.profits?.record(task.tracking ?? "Other", !task.pullsStorage);
     }
   }
 

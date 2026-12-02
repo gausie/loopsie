@@ -63,6 +63,7 @@ export function scepter(): LoopsieTask {
   };
 }
 
-export const pullAll = (): LoopsieTask => once("Pull All", "pull all", "ascension");
+export const pullAll = (): LoopsieTask =>
+  once("Pull All", "pull all", "ascension", { pullsStorage: true });
 
 export const nightwear = (): LoopsieTask => once("Nightwear", "nightwear", "ascension");

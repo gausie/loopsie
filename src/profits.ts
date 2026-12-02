@@ -2,7 +2,7 @@ import { makeValue } from "garbo-lib";
 import { gametimeToInt, myAscensions, myTurncount, print } from "kolmafia";
 import { get, Session, set } from "libram";
 
-import { numberWithCommas } from "./lib";
+import { kingLiberated, numberWithCommas } from "./lib";
 
 const PROFIT_PREF = "_loopsieProfits";
 
@@ -33,6 +33,10 @@ export function totalProfits(records: Records): ProfitRecord {
 /**
  * Attributes meat, item value, turns and wall time to whatever tag is passed to record().
  * Sessions don't survive ascending, so a record spanning one is reset instead of saved.
+ *
+ * libram's Session adds mafia's per-login inventory tally to the absolute contents of Hagnk's, so
+ * pulling reads as losing everything pulled, and mafia relearning storage when the king is freed
+ * reads as gaining it all. Records spanning either keep their turns and time but not their value.
  */
 export class ProfitTracker {
   records = loadProfits();
@@ -42,6 +46,7 @@ export class ProfitTracker {
   turns!: number;
   time!: number;
   ascensions!: number;
+  liberated!: boolean;
 
   constructor() {
     this.reset();
@@ -52,21 +57,24 @@ export class ProfitTracker {
     this.turns = myTurncount();
     this.time = gametimeToInt();
     this.ascensions = myAscensions();
+    this.liberated = kingLiberated();
   }
 
-  record(tag: string): void {
+  record(tag: string, valued = true): void {
     if (this.ascensions !== myAscensions()) {
       this.reset();
       return;
     }
 
-    const value = (this.value ??= makeValue().value);
     const now = Session.current();
-    // Historical prices up to a week old are fine here and spare a mall search per new item
-    const diff = now.diff(this.session).value((item) => value(item, true));
     const record = (this.records[tag] ??= emptyRecord());
-    record.meat += diff.meat;
-    record.items += diff.items;
+    if (valued && this.liberated === kingLiberated()) {
+      const value = (this.value ??= makeValue().value);
+      // Historical prices up to a week old are fine here and spare a mall search per new item
+      const diff = now.diff(this.session).value((item) => value(item, true));
+      record.meat += diff.meat;
+      record.items += diff.items;
+    }
     record.turns += myTurncount() - this.turns;
     record.minutes += (gametimeToInt() - this.time) / 60_000;
 

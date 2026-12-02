@@ -236,7 +236,9 @@ export function errands(): LoopsieTask[] {
 
   return [
     // Some rewards go straight to Hagnk's (Bastille, for one)
-    once("Empty Hagnk's", () => visitUrl("inventory.php?action=pullall&pwd"), "ascension"),
+    once("Empty Hagnk's", () => visitUrl("inventory.php?action=pullall&pwd"), "ascension", {
+      pullsStorage: true,
+    }),
     {
       name: "Experience Safari",
       completed: () => safarisLeft() <= 0,
