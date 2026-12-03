@@ -45,7 +45,7 @@ export function vampOut(): LoopsieTask {
     outfit: { equip: [fangs] },
     choices: { 546: 13 },
     do: () => {
-      visitUrl("town.php?action=vampout");
+      visitUrl("place.php?whichplace=town&action=town_vampout");
       runChoice(-1);
     },
   };
