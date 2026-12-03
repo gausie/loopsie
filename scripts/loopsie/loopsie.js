@@ -26923,7 +26923,7 @@ function vampOut() {
       546: 13
     },
     do: () => {
-      require$$0.visitUrl("town.php?action=vampout");
+      require$$0.visitUrl("place.php?whichplace=town&action=town_vampout");
       require$$0.runChoice(-1);
     }
   };
