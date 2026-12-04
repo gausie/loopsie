@@ -21704,6 +21704,17 @@ function numberWithCommas(x) {
 }
 $familiar(_templateObject$b || (_templateObject$b = _taggedTemplateLiteral(["Stooper"])));
 
+var isMe = e => e.player.playerid === Number(require$$0.myId());
+
+/** Ten collectors either side of us, or null if the museum had nothing for this item */
+function nearbyCollectors(item) {
+  var range = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 10;
+  var leaderboard = museumLeaderboard(item);
+  if (leaderboard.length === 0) return null;
+  var me = leaderboard.find(isMe);
+  return me ? leaderboard.filter(e => Math.abs(e.rank - me.rank) <= range) : [];
+}
+
 var dist = {};
 
 var value = {};
@@ -23208,25 +23219,23 @@ function profitsSection() {
 }
 var BOARD = "_loopsieToastBoard";
 
-/** The ten collectors either side of us. The museum snapshots daily, so so does this */
-function nearbyCollectors() {
+/** The museum snapshots daily, so this is cached for the day */
+function nearbyToastCollectors() {
   try {
     var cached = JSON.parse(get$2(BOARD, ""));
     if (Array.isArray(cached)) return cached;
   } catch (_unused) {
     // Nothing cached yet today
   }
-  var leaderboard = museumLeaderboard(toast);
-  var me = leaderboard.find(e => e.player.playerid === Number(require$$0.myId()));
-  var nearby = me ? leaderboard.filter(e => Math.abs(e.rank - me.rank) <= 10) : [];
-  if (leaderboard.length > 0) _set(BOARD, JSON.stringify(nearby));
-  return nearby;
+  var nearby = nearbyCollectors(toast);
+  if (nearby !== null) _set(BOARD, JSON.stringify(nearby));
+  return nearby ?? [];
 }
 
 /** Compared against our live count rather than the museum's */
 function toastSection() {
   var mine = require$$0.displayAmount(toast);
-  var nearby = nearbyCollectors();
+  var nearby = nearbyToastCollectors();
   var me = nearby.find(e => e.player.playerid === Number(require$$0.myId()));
   var heading = "<h2>Toast</h2><p>".concat(numberWithCommas(mine), " in the display case.</p>");
   if (!me) return "".concat(heading, "<p>Not on the museum leaderboard yet.</p>");

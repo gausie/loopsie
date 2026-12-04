@@ -24492,6 +24492,10 @@ var args = Args.create("loopsie", "gausie's full-day wrapper. Safe to rerun at a
   actions: Args.number({
     help: "Stop after executing this many tasks."
   }),
+  leaderboard: Args.string({
+    help: "Print the museum leaderboard around us for this item (name or id) and exit.",
+    setting: ""
+  }),
   list: Args.flag({
     help: "Show the status of every task and exit.",
     setting: ""
@@ -26243,6 +26247,105 @@ var LoopsieEngine = /*#__PURE__*/function (_Engine) {
   }]);
 }(Engine);
 
+// Every outside service loopsie talks to, so their quirks live in one place
+
+function fetchJson(url) {
+  try {
+    return JSON.parse(require$$0.visitUrl(url));
+  } catch (_unused) {
+    return undefined;
+  }
+}
+
+/** One collector on museum.loathers.net, which snapshots everyone's display case once a day */
+
+function museumLeaderboard(item) {
+  var json = fetchJson("http://museum.loathers.net/api/item/".concat(item.id));
+  return (json === null || json === void 0 ? void 0 : json.collections) ?? [];
+}
+/**
+ * Recent mall sale prices from pricegun.loathers.net by item id, in one request. It answers one id
+ * with a bare object and several with an array, and leaves out ids it knows nothing about.
+ */
+function pricegunValues(items) {
+  var ids = items.filter(i => i.tradeable).map(i => i.id);
+  var prices = new Map();
+  if (ids.length === 0) return prices;
+  var json = fetchJson("https://pricegun.loathers.net/api/".concat(ids.join(",")));
+  var entries = Array.isArray(json) ? json : json ? [json] : [];
+  var _iterator = _createForOfIteratorHelper(entries),
+    _step;
+  try {
+    for (_iterator.s(); !(_step = _iterator.n()).done;) {
+      var _entry$value;
+      var entry = _step.value;
+      prices.set(entry.itemId, Number((_entry$value = entry.value) === null || _entry$value === void 0 ? void 0 : _entry$value.__decimal__) || 0);
+    }
+  } catch (err) {
+    _iterator.e(err);
+  } finally {
+    _iterator.f();
+  }
+  return prices;
+}
+
+/** Player ids that have verified with OAF, i.e. real people happy to be targeted by freebies */
+function verifiedPlayerIds() {
+  var json = fetchJson("https://oaf.loathers.net/verified.json");
+  return Array.isArray(json) ? json.map(Number) : [];
+}
+
+/** wooledge.org tracks who has Jick's jar on offer; tell it we've seen it */
+function reportJickJar() {
+  require$$0.visitUrl("http://wooledge.org/jickjar.php?pid=".concat(require$$0.myId()), true);
+}
+
+var isMe = e => e.player.playerid === Number(require$$0.myId());
+
+/** Ten collectors either side of us, or null if the museum had nothing for this item */
+function nearbyCollectors(item) {
+  var range = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 10;
+  var leaderboard = museumLeaderboard(item);
+  if (leaderboard.length === 0) return null;
+  var me = leaderboard.find(isMe);
+  return me ? leaderboard.filter(e => Math.abs(e.rank - me.rank) <= range) : [];
+}
+function parseItem(nameOrId) {
+  var item = /^\d+$/.test(nameOrId.trim()) ? require$$0.Item.get(Number(nameOrId)) : require$$0.toItem(nameOrId);
+  if (item === require$$0.Item.none) require$$0.abort("Unknown item: ".concat(nameOrId));
+  return item;
+}
+
+/** Our live display case count against the museum's last daily snapshot of everyone else */
+function printLeaderboard(item) {
+  var mine = require$$0.displayAmount(item);
+  require$$0.print("".concat(item, ": ").concat(numberWithCommas(mine), " in the display case"), "blue");
+  var nearby = nearbyCollectors(item);
+  if (nearby === null) {
+    require$$0.print("The museum has no collectors for this item.");
+    return;
+  }
+  if (nearby.length === 0) {
+    require$$0.print("Not on the museum leaderboard yet.");
+    return;
+  }
+  var _iterator = _createForOfIteratorHelper(nearby),
+    _step;
+  try {
+    for (_iterator.s(); !(_step = _iterator.n()).done;) {
+      var e = _step.value;
+      var quantity = isMe(e) ? mine : e.quantity;
+      var diff = quantity - mine;
+      var vs = isMe(e) ? "" : " (".concat(diff > 0 ? "+" : "").concat(numberWithCommas(diff), ")");
+      require$$0.print("".concat(e.rank, ". ").concat(e.player.name, ": ").concat(numberWithCommas(quantity)).concat(vs), isMe(e) ? "blue" : "black");
+    }
+  } catch (err) {
+    _iterator.e(err);
+  } finally {
+    _iterator.f();
+  }
+}
+
 /**
  * How the day's turns get spent. Farm is plain garbo. Otherwise garbo runs nobarf for the free
  * fights and dailies, and a spender script takes the turns.
@@ -26301,52 +26404,6 @@ function firstPassDone() {
 function legSpent() {
   if (preAscension()) return firstPassDone();
   return turnsSpent() || stooperDrunk();
-}
-
-// Every outside service loopsie talks to, so their quirks live in one place
-
-function fetchJson(url) {
-  try {
-    return JSON.parse(require$$0.visitUrl(url));
-  } catch (_unused) {
-    return undefined;
-  }
-}
-/**
- * Recent mall sale prices from pricegun.loathers.net by item id, in one request. It answers one id
- * with a bare object and several with an array, and leaves out ids it knows nothing about.
- */
-function pricegunValues(items) {
-  var ids = items.filter(i => i.tradeable).map(i => i.id);
-  var prices = new Map();
-  if (ids.length === 0) return prices;
-  var json = fetchJson("https://pricegun.loathers.net/api/".concat(ids.join(",")));
-  var entries = Array.isArray(json) ? json : json ? [json] : [];
-  var _iterator = _createForOfIteratorHelper(entries),
-    _step;
-  try {
-    for (_iterator.s(); !(_step = _iterator.n()).done;) {
-      var _entry$value;
-      var entry = _step.value;
-      prices.set(entry.itemId, Number((_entry$value = entry.value) === null || _entry$value === void 0 ? void 0 : _entry$value.__decimal__) || 0);
-    }
-  } catch (err) {
-    _iterator.e(err);
-  } finally {
-    _iterator.f();
-  }
-  return prices;
-}
-
-/** Player ids that have verified with OAF, i.e. real people happy to be targeted by freebies */
-function verifiedPlayerIds() {
-  var json = fetchJson("https://oaf.loathers.net/verified.json");
-  return Array.isArray(json) ? json.map(Number) : [];
-}
-
-/** wooledge.org tracks who has Jick's jar on offer; tell it we've seen it */
-function reportJickJar() {
-  require$$0.visitUrl("http://wooledge.org/jickjar.php?pid=".concat(require$$0.myId()), true);
 }
 
 /**
@@ -26684,7 +26741,8 @@ var birds = () => {
   return {
     name: "Birds",
     ready: () => have$1g(calendar),
-    completed: () => have$1g(today),
+    // The blessing can wear off during garbo, and seeking again on a rerun gains nothing
+    completed: () => have$1g(today) || get$2("_birdsSoughtToday") > 0,
     do: () => {
       if (!get$2("_canSeekBirds")) require$$0.use(calendar);
       if (get$2("_birdsSoughtToday") === 0) require$$0.useSkill(seek);
@@ -27353,6 +27411,10 @@ function main() {
   Args.fill(args, command);
   if (args.help) {
     Args.showHelp(args);
+    return;
+  }
+  if (args.leaderboard) {
+    printLeaderboard(parseItem(args.leaderboard));
     return;
   }
   var completed = (args.completed ?? []).filter(s => s.length > 0);
