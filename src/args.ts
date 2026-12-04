@@ -47,6 +47,10 @@ export const args = Args.create(
     actions: Args.number({
       help: "Stop after executing this many tasks.",
     }),
+    leaderboard: Args.string({
+      help: "Print the museum leaderboard around us for this item (name or id) and exit.",
+      setting: "",
+    }),
     list: Args.flag({
       help: "Show the status of every task and exit.",
       setting: "",

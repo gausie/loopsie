@@ -1,7 +1,8 @@
 import { displayAmount, myId, write } from "kolmafia";
 import { $item, get, set } from "libram";
 
-import { MuseumEntry, museumLeaderboard } from "./apis";
+import { MuseumEntry } from "./apis";
+import { nearbyCollectors } from "./leaderboard";
 import { numberWithCommas } from "./lib";
 import { loadProfits, ProfitRecord, totalProfits } from "./profits";
 
@@ -31,25 +32,23 @@ ${rows.join("\n")}
 
 const BOARD = "_loopsieToastBoard";
 
-/** The ten collectors either side of us. The museum snapshots daily, so so does this */
-function nearbyCollectors(): MuseumEntry[] {
+/** The museum snapshots daily, so this is cached for the day */
+function nearbyToastCollectors(): MuseumEntry[] {
   try {
     const cached = JSON.parse(get(BOARD, ""));
     if (Array.isArray(cached)) return cached;
   } catch {
     // Nothing cached yet today
   }
-  const leaderboard = museumLeaderboard(toast);
-  const me = leaderboard.find((e) => e.player.playerid === Number(myId()));
-  const nearby = me ? leaderboard.filter((e) => Math.abs(e.rank - me.rank) <= 10) : [];
-  if (leaderboard.length > 0) set(BOARD, JSON.stringify(nearby));
-  return nearby;
+  const nearby = nearbyCollectors(toast);
+  if (nearby !== null) set(BOARD, JSON.stringify(nearby));
+  return nearby ?? [];
 }
 
 /** Compared against our live count rather than the museum's */
 function toastSection(): string {
   const mine = displayAmount(toast);
-  const nearby = nearbyCollectors();
+  const nearby = nearbyToastCollectors();
   const me = nearby.find((e) => e.player.playerid === Number(myId()));
   const heading = `<h2>Toast</h2><p>${numberWithCommas(mine)} in the display case.</p>`;
   if (!me) return `${heading}<p>Not on the museum leaderboard yet.</p>`;

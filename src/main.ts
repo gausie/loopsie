@@ -4,6 +4,7 @@ import { get, set, sinceKolmafiaRevision } from "libram";
 
 import { args, loginBreakfast, wantedQuests } from "./args";
 import { LoopsieEngine } from "./engine";
+import { parseItem, printLeaderboard } from "./leaderboard";
 import { rolloverForecast, secondsUntilRollover } from "./lib";
 import { quests } from "./quests";
 import { strategy } from "./strategy";
@@ -45,6 +46,11 @@ export function main(command = ""): void {
   Args.fill(args, command);
   if (args.help) {
     Args.showHelp(args);
+    return;
+  }
+
+  if (args.leaderboard) {
+    printLeaderboard(parseItem(args.leaderboard));
     return;
   }
 

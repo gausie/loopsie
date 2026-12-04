@@ -17,6 +17,7 @@ loopsie                              # normal ascending day
 loopsie path=none                    # stay in aftercore
 loopsie quest=nightcap,bedtime       # run only these quests
 loopsie list                         # show each task's status
+loopsie leaderboard="toast"          # museum leaderboard around you for any item
 loopsie garbo='target="sausage goblin"'
 loopsie mode=crimbo crimbo="..."
 loopsie completed="Nightcap/PvP"     # skip a task this run
