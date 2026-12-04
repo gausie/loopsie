@@ -1,6 +1,6 @@
 import { Engine, Quest, Task } from "grimoire-kolmafia";
 import { myFamiliar, print, userConfirm, useFamiliar } from "kolmafia";
-import { $effect, have, uneffect } from "libram";
+import { $effects, have, uneffect } from "libram";
 
 import { args, loginBreakfast } from "./args";
 import { stooper, stooperHoldingLiver } from "./lib";
@@ -17,6 +17,9 @@ export type LoopsieTask = Task & {
   optional?: boolean;
 };
 export type LoopsieQuest = Quest<LoopsieTask>;
+
+// Garbo can finish with Feel Lost still running, and it lasts past rollover
+const effectsThatDerailGarbo = $effects`Beaten Up, Feeling Lost, Teleportitis`;
 
 export class LoopsieEngine extends Engine<never, LoopsieTask> {
   // Login breakfast runs on every login, and building the value table isn't worth it there
@@ -60,8 +63,9 @@ export class LoopsieEngine extends Engine<never, LoopsieTask> {
   }
 
   prepare(task: LoopsieTask): void {
-    // Garbo and friends refuse to start while Beaten Up, and it's always cheap to fix
-    if (have($effect`Beaten Up`)) uneffect($effect`Beaten Up`);
+    for (const effect of effectsThatDerailGarbo) {
+      if (have(effect)) uneffect(effect);
+    }
     super.prepare(task);
   }
 
