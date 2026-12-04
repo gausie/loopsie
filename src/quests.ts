@@ -14,6 +14,7 @@ import {
   sausages,
   selfEsteem,
   swimSprints,
+  thanksgarden,
 } from "./tasks/bedtime";
 import { dailies, errands, mafiaBreakfast } from "./tasks/breakfast";
 import {
@@ -94,6 +95,7 @@ function bedtimeQuest(): LoopsieQuest {
         sausages(),
         clipArt(),
         selfEsteem(),
+        thanksgarden(),
         protection(),
         swimSprints(),
         homeClan(),
