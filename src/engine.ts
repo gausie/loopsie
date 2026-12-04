@@ -18,8 +18,9 @@ export type LoopsieTask = Task & {
 };
 export type LoopsieQuest = Quest<LoopsieTask>;
 
-// Garbo can finish with Feel Lost still running, and it lasts past rollover
-const effectsThatDerailGarbo = $effects`Beaten Up, Feeling Lost, Teleportitis`;
+// Garbo can finish with Feel Lost still running, and it lasts past rollover. phccs leaves us
+// Cowrruption from the weapon damage test, which caps base muscle and moxie at 30
+const effectsThatDerailGarbo = $effects`Beaten Up, Feeling Lost, Teleportitis, Cowrruption`;
 
 export class LoopsieEngine extends Engine<never, LoopsieTask> {
   // Login breakfast runs on every login, and building the value table isn't worth it there
