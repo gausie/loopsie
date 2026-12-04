@@ -26,17 +26,17 @@ loopsie help
 
 ## Quests
 
-| Quest     | When                      | Does                                              |
-| --------- | ------------------------- | ------------------------------------------------- |
-| Breakfast | always                    | mafia `breakfast`                                 |
-| Dailies   | always                    | free dailies                                      |
-| Errands   | out of Ronin              | dailies that need the mall or Hagnk's             |
-| Crimbo    | Dec 1st to 25th           | advent calendar                                   |
-| Aftercore | king free                 | clearkmails, garbo, the mode's spender            |
-| Run       | king not yet freed        | `phccs`                                           |
-| Nightcap  | this leg's turns spent    | PvP, Stooper, Cooler Yeti, second spend, nightcap |
-| Bedtime   | last leg, nightcapped     | end-of-day dailies, display case toast, nightwear |
-| Ascend    | out of turns, nightcapped | `phccs_gash softcore class="Seal Clubber"`        |
+| Quest     | When                      | Does                                                                                                                                               |
+| --------- | ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Breakfast | always                    | mafia `breakfast`                                                                                                                                  |
+| Dailies   | always                    | free dailies                                                                                                                                       |
+| Errands   | out of Ronin              | dailies that need the mall or Hagnk's                                                                                                              |
+| Crimbo    | Dec 1st to 25th           | advent calendar                                                                                                                                    |
+| Aftercore | king free                 | clearkmails, garbo, the mode's spender                                                                                                             |
+| Run       | king not yet freed        | `phccs`                                                                                                                                            |
+| Nightcap  | this leg's turns spent    | PvP, Stooper, Cooler Yeti, second spend, nightcap                                                                                                  |
+| Bedtime   | last leg, nightcapped     | end-of-day dailies, display case toast, nightwear, then a Chateau skylight and the best-value maid for any turns gear couldn't reach under the cap |
+| Ascend    | out of turns, nightcapped | `phccs_gash softcore class="Seal Clubber"`                                                                                                         |
 
 loopsie always runs the first available task. If nothing is available it says what it's waiting on.
 

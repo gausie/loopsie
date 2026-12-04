@@ -9,7 +9,9 @@ import {
   Item,
   itemAmount,
   itemPockets,
+  mallPrice,
   meatPockets,
+  npcPrice,
   pickedPockets,
   pickPocket,
   pocketItems,
@@ -18,12 +20,23 @@ import {
   retrieveItem,
   scrapPockets,
   toItem,
+  use,
 } from "kolmafia";
-import { $item, $items, $skill, Clan, get, have } from "libram";
+import {
+  $item,
+  $items,
+  $skill,
+  ChateauMantegna,
+  Clan,
+  get,
+  have,
+  haveInCampground,
+  maxBy,
+} from "libram";
 
 import { pricegunValues } from "../apis";
 import { LoopsieTask } from "../engine";
-import { HOME_CLAN } from "../lib";
+import { cliExecuteThrow, HOME_CLAN, rolloverRoom } from "../lib";
 
 import { daily, once } from "./util";
 
@@ -129,3 +142,66 @@ export const homeClan = (): LoopsieTask => ({
   completed: () => Clan.get().name.toLowerCase() === HOME_CLAN.toLowerCase(),
   do: () => Clan.join(HOME_CLAN),
 });
+
+type RolloverBoost = { name: string; turns: number; price: () => number; install: () => boolean };
+
+/** Boosts that share a slot, so at most one of them can be in */
+type RolloverSlot = { available: () => boolean; filled: () => boolean; boosts: RolloverBoost[] };
+
+const maid = (item: Item, turns: number): RolloverBoost => ({
+  name: `${item}`,
+  turns,
+  price: () => mallPrice(item),
+  install: () => retrieveItem(item) && use(item) && haveInCampground(item),
+});
+
+const maidTurns = new Map([
+  [$item`clockwork maid`, 8],
+  [$item`Meat maid`, 4],
+  [$item`Meat Butler`, 4],
+]);
+
+// The skylight is far cheaper per turn, so it goes first and the maid covers what's left
+const rolloverSlots: RolloverSlot[] = [
+  {
+    available: ChateauMantegna.have,
+    filled: () => ChateauMantegna.getCeiling() === "artificial skylight",
+    boosts: [
+      {
+        name: "artificial skylight",
+        turns: 3,
+        price: () => npcPrice($item`artificial skylight`),
+        install: () => ChateauMantegna.changeCeiling("artificial skylight"),
+      },
+    ],
+  },
+  {
+    available: () => true,
+    filled: () => [...maidTurns.keys()].some(haveInCampground),
+    boosts: [...maidTurns].map(([item, turns]) => maid(item, turns)),
+  },
+];
+
+const profit = (boost: RolloverBoost, room: number): number =>
+  Math.min(boost.turns, room) * get("valueOfAdventure") - boost.price();
+
+/**
+ * These are all lost to the next ascension, so they only pay for the gap nightwear's gear
+ * couldn't close. Nightwear runs again after, so it can trade Adventures gear it no longer needs
+ * for fites.
+ */
+function topUpRollover(): void {
+  let added = false;
+  for (const slot of rolloverSlots) {
+    const room = rolloverRoom();
+    if (room === 0) break;
+    if (!slot.available() || slot.filled()) continue;
+    const best = maxBy(slot.boosts, (boost) => profit(boost, room));
+    if (profit(best, room) <= 0) continue;
+    if (!best.install()) throw `Couldn't install the ${best.name}`;
+    added = true;
+  }
+  if (added) cliExecuteThrow("nightwear");
+}
+
+export const rolloverTopUp = (): LoopsieTask => once("Rollover Top-up", topUpRollover, "ascension");

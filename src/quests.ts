@@ -10,6 +10,7 @@ import {
   homeClan,
   pirateBellow,
   protection,
+  rolloverTopUp,
   sausages,
   selfEsteem,
   swimSprints,
@@ -98,6 +99,7 @@ function bedtimeQuest(): LoopsieQuest {
         homeClan(),
       ].map(optional),
       nightwear(),
+      optional(rolloverTopUp()),
     ],
   };
 }
