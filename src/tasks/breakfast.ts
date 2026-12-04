@@ -47,16 +47,17 @@ import {
 
 import { reportJickJar, verifiedPlayerIds } from "../apis";
 import { LoopsieTask } from "../engine";
-import { HOME_CLAN } from "../lib";
+import { HOME_CLAN, isDone, kingLiberated } from "../lib";
 
 import { once } from "./util";
 
-/** Mafia resets breakfastCompleted when the king is freed, so this runs again post-run */
-export const mafiaBreakfast = (): LoopsieTask => ({
-  name: "Breakfast",
-  completed: () => get("breakfastCompleted"),
-  do: () => cliExecute("breakfast"),
-});
+// Mafia never sets breakfastCompleted in-run, and resets it when the king is freed
+const breakfastedInRun = (): boolean => !kingLiberated() && isDone("Breakfast");
+
+export const mafiaBreakfast = (): LoopsieTask =>
+  once("Breakfast", () => cliExecute("breakfast"), "ascension", {
+    completed: () => get("breakfastCompleted") || breakfastedInRun(),
+  });
 
 /** Just for fun: a fresh random capitalisation of my name each day */
 const randomCaps = (): LoopsieTask =>
