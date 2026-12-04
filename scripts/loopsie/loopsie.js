@@ -24554,11 +24554,8 @@ function markDone(name) {
 var kingLiberated = () => get$2("kingLiberated");
 var HOME_CLAN = "Bonus Adventures From Hell";
 
-/** The character all the personal dailies are for; anyone else just gets mafia's breakfast */
-var isMain = () => require$$0.myName().toLowerCase() === "gausie";
-
-/** The dev multi logs in to test things and wants nothing done for it */
-var isDevMulti = () => require$$0.myName().toLowerCase().startsWith("devster");
+/** Dev accounts have the lowest player ids and log in to test things, so leave them alone */
+var isDevster = () => Number(require$$0.myId()) <= 30;
 function ascendedToday() {
   return require$$0.myDaycount() === 1;
 }
@@ -26575,7 +26572,7 @@ function familiarGear() {
   });
 }
 
-/** Everything gausie does every day, in run or out */
+/** Every day, in run or out */
 function dailies() {
   return [randomCaps(), rainDoh()].concat(_toConsumableArray(familiarGear()), [fortuneTeller(), conspiracyPanel(), fishermansSacks(), raffle(), backupCamera(), universalSeasoning()]);
 }
@@ -27131,21 +27128,19 @@ function when(condition, task) {
 
 /**
  * The morning: run at login (see MORNING) and again by every full run, which picks up the
- * post-CS leg where mafia resets breakfast and the mall opens up. Other characters only get
- * mafia's breakfast, and the dev multi gets nothing.
+ * post-CS leg where mafia resets breakfast and the mall opens up.
  */
 function morningQuests() {
   return [{
     name: "Breakfast",
-    ready: () => !isDevMulti(),
+    ready: () => !isDevster(),
     tasks: [optional(mafiaBreakfast())]
   }, {
     name: "Dailies",
-    ready: isMain,
     tasks: [].concat(_toConsumableArray(dailies()), [shatter()]).map(optional)
   }, {
     name: "Errands",
-    ready: () => isMain() && require$$0.canInteract(),
+    ready: require$$0.canInteract,
     tasks: errands().map(optional)
   }];
 }
