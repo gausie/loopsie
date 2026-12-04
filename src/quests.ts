@@ -36,6 +36,7 @@ import {
 } from "./tasks/nightcap";
 import { pvp, shatter } from "./tasks/pvp";
 import { ascend, phccs } from "./tasks/run";
+import { trainSetForTheNight } from "./tasks/workshed";
 
 const optional = (task: LoopsieTask): LoopsieTask => ({ ...task, optional: true });
 
@@ -110,7 +111,7 @@ export function quests(): LoopsieQuest[] {
     {
       name: "Aftercore",
       ready: kingLiberated,
-      tasks: [clearKmails(), garbo(), spend()],
+      tasks: [clearKmails(), when(lastLeg, trainSetForTheNight()), garbo(), spend()],
     },
     // phccs is done once the king is freed; not gated on daycount, so a run that spilled past
     // rollover still gets finished

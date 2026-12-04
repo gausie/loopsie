@@ -27,17 +27,17 @@ loopsie help
 
 ## Quests
 
-| Quest     | When                         | Tasks                                                                                                                                                                                          |
-| --------- | ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Breakfast | not the dev multi            | mafia `breakfast`                                                                                                                                                                              |
-| Dailies   | gausie                       | random name caps, Rain-Doh, familiar gear, fortune teller, control panel, fisherman's sacks, raffle, backup camera, seasoning, shatter                                                         |
-| Errands   | gausie, out of Ronin         | the dailies that need the mall or Hagnk's: pull all, safari, daycare, extrudes, birds, hourglass, lathe, pompeii, ping-pong, leaves, Jick jar, peridot, training manual, clover, ...           |
-| Crimbo    | Dec 1st to 25th              | open any unopened advent calendar sections                                                                                                                                                     |
-| Aftercore | king free                    | clearkmails, garbo (`garbo ascend` before ascending), the spender if the mode has one, the second pass after the nightcap fill                                                                 |
-| Run       | king not yet freed           | `phccs`                                                                                                                                                                                        |
-| Nightcap  | this leg's turns spent       | PvP, Stooper, Cooler Yeti, a second spend for the turns those hand out, CONSUME NIGHTCAP; before ascending also vamp out, daycare, day shortener and MayDay                                    |
-| Bedtime   | last leg, nightcapped        | Aug 13th, pull all, toast into the display case, Pirate Bellow, cargo pocket, sausages, clip art, Incredible Self-Esteem, closet anything worth stealing, swim sprints, hop to BAfH, nightwear |
-| Ascend    | out of turns and nightcapped | `phccs_gash softcore class="Seal Clubber"`                                                                                                                                                     |
+| Quest     | When                         | Tasks                                                                                                                                                                                                     |
+| --------- | ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Breakfast | not the dev multi            | mafia `breakfast`                                                                                                                                                                                         |
+| Dailies   | gausie                       | random name caps, Rain-Doh, familiar gear, fortune teller, control panel, fisherman's sacks, raffle, backup camera, seasoning, shatter                                                                    |
+| Errands   | gausie, out of Ronin         | the dailies that need the mall or Hagnk's: pull all, safari, daycare, extrudes, birds, hourglass, lathe, pompeii, ping-pong, leaves, Jick jar, peridot, training manual, clover, ...                      |
+| Crimbo    | Dec 1st to 25th              | open any unopened advent calendar sections                                                                                                                                                                |
+| Aftercore | king free                    | clearkmails, in the last leg drive the Asdon Observantly and swap it for the train set, garbo (`garbo ascend` before ascending), the spender if the mode has one, the second pass after the nightcap fill |
+| Run       | king not yet freed           | `phccs`                                                                                                                                                                                                   |
+| Nightcap  | this leg's turns spent       | PvP, Stooper, Cooler Yeti, a second spend for the turns those hand out, CONSUME NIGHTCAP; before ascending also vamp out, daycare, day shortener and MayDay                                               |
+| Bedtime   | last leg, nightcapped        | Aug 13th, pull all, toast into the display case, Pirate Bellow, cargo pocket, sausages, clip art, Incredible Self-Esteem, closet anything worth stealing, swim sprints, hop to BAfH, nightwear            |
+| Ascend    | out of turns and nightcapped | `phccs_gash softcore class="Seal Clubber"`                                                                                                                                                                |
 
 The engine always takes the first available task, so the second garbo pass slots in after Stooper and the Yeti and Ascend waits for the end of Nightcap. The final CONSUME NIGHTCAP waits until you're out of adventures, so `loopsie quest=nightcap` won't overdrink with turns left. It stops and says what it's waiting on.
 
