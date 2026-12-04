@@ -33,6 +33,7 @@ import {
   mayday,
   nightcap,
   nightcapped,
+  spendStatsWithBcz,
   stooperDistillate,
   vampOut,
 } from "./tasks/nightcap";
@@ -74,6 +75,7 @@ function nightcapQuest(): LoopsieQuest {
       spendAgain(),
       nightcap(),
       when(preAscension, mayday()),
+      when(preAscension, spendStatsWithBcz()),
     ],
   };
 }
