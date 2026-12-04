@@ -13,7 +13,6 @@ import {
   isUnrestricted,
   Item,
   itemAmount,
-  mallPrice,
   myClass,
   myName,
   numericModifier,
@@ -45,7 +44,7 @@ import {
   SourceTerminal,
 } from "libram";
 
-import { reportJickJar, verifiedPlayerIds } from "../apis";
+import { pricegunValues, reportJickJar, verifiedPlayerIds } from "../apis";
 import { LoopsieTask } from "../engine";
 import { HOME_CLAN, isDone, kingLiberated } from "../lib";
 
@@ -118,7 +117,9 @@ const raffle = (): LoopsieTask =>
     () => {
       if (!Raffle.accessible()) return;
       const [first, second] = Raffle.getRafflePrizes();
-      const budget = Math.min((mallPrice(first) + mallPrice(second) * 3) / 4 / 100, 1_110_000);
+      const sells = pricegunValues([first, second]);
+      const value = (prize: Item) => sells.get(prize.id) ?? 0;
+      const budget = Math.min((value(first) + value(second) * 3) / 4 / 100, 1_110_000);
       const tickets = Math.ceil(budget / 10_000);
       if (tickets > Raffle.currentTickets()) Raffle.buyTicketsUpTo(tickets);
     },
