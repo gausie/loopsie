@@ -193,7 +193,8 @@ const birds = (): LoopsieTask => {
   return {
     name: "Birds",
     ready: () => have(calendar),
-    completed: () => have(today),
+    // The blessing can wear off during garbo, and seeking again on a rerun gains nothing
+    completed: () => have(today) || get("_birdsSoughtToday") > 0,
     do: () => {
       if (!get("_canSeekBirds")) use(calendar);
       if (get("_birdsSoughtToday") === 0) useSkill(seek);
