@@ -74,6 +74,17 @@ The morning quests run at login and again whenever loopsie runs, so the post-CS 
 - Refuses to start within `rolloverbuffer` minutes of rollover.
 - Prints a per-bucket meat/items/turns/minutes summary (from looper) and tomorrow's turn count.
 
+## Other wrappers
+
+For other cool wrapper scripts, see:
+
+- [halfloop](https://github.com/pstalcup/halfloop) by pstalcup
+- [candywrapper](https://github.com/Ignose/candywrapper) by Ignose
+- [looper](https://github.com/MrFizzyBubbs/looper) by MrFizzyBubbs
+- [allday](https://github.com/ajcoppa/allday) by ajcoppa
+- [loop](https://github.com/Kasekopf/loop) by Kasekopf
+- [dc6s](https://github.com/ktpolanski/dc6s) by ktpolanski
+
 ## Building
 
 ```
