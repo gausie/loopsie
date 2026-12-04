@@ -78,12 +78,12 @@ The morning quests run at login and again whenever loopsie runs, so the post-CS 
 
 For other cool wrapper scripts, see:
 
-- [halfloop](https://github.com/pstalcup/halfloop) by pstalcup
-- [candywrapper](https://github.com/Ignose/candywrapper) by Ignose
-- [looper](https://github.com/MrFizzyBubbs/looper) by MrFizzyBubbs
-- [allday](https://github.com/ajcoppa/allday) by ajcoppa
-- [loop](https://github.com/Kasekopf/loop) by Kasekopf
-- [dc6s](https://github.com/ktpolanski/dc6s) by ktpolanski
+- [halfloop](https://github.com/pstalcup/halfloop) by ReveRKiller (#892618)
+- [candywrapper](https://github.com/Ignose/candywrapper) by Seraphiii (#1829137)
+- [looper](https://github.com/MrFizzyBubbs/looper) by MrFizzyBubbs (#2460823)
+- [allday](https://github.com/ajcoppa/allday) by zincaito (#2125208)
+- [loop](https://github.com/Kasekopf/loop) by Kasekopf (#1210810)
+- [dc6s](https://github.com/ktpolanski/dc6s) by DanceCommander6 (#1892258)
 
 ## Building
 
