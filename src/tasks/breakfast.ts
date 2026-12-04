@@ -169,7 +169,7 @@ function familiarGear(): LoopsieTask[] {
   }));
 }
 
-/** Everything gausie does every day, in run or out */
+/** Every day, in run or out */
 export function dailies(): LoopsieTask[] {
   return [
     randomCaps(),

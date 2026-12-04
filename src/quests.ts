@@ -2,7 +2,7 @@ import { canInteract } from "kolmafia";
 
 import { ascending } from "./args";
 import { LoopsieQuest, LoopsieTask } from "./engine";
-import { isDevMulti, isMain, kingLiberated } from "./lib";
+import { isDevster, kingLiberated } from "./lib";
 import { lastLeg, legSpent, preAscension } from "./strategy";
 import {
   cargoPocket,
@@ -47,14 +47,13 @@ function when(condition: () => boolean, task: LoopsieTask): LoopsieTask {
 
 /**
  * The morning: run at login (see MORNING) and again by every full run, which picks up the
- * post-CS leg where mafia resets breakfast and the mall opens up. Other characters only get
- * mafia's breakfast, and the dev multi gets nothing.
+ * post-CS leg where mafia resets breakfast and the mall opens up.
  */
 function morningQuests(): LoopsieQuest[] {
   return [
-    { name: "Breakfast", ready: () => !isDevMulti(), tasks: [optional(mafiaBreakfast())] },
-    { name: "Dailies", ready: isMain, tasks: [...dailies(), shatter()].map(optional) },
-    { name: "Errands", ready: () => isMain() && canInteract(), tasks: errands().map(optional) },
+    { name: "Breakfast", ready: () => !isDevster(), tasks: [optional(mafiaBreakfast())] },
+    { name: "Dailies", tasks: [...dailies(), shatter()].map(optional) },
+    { name: "Errands", ready: canInteract, tasks: errands().map(optional) },
   ];
 }
 

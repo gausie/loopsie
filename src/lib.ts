@@ -6,7 +6,7 @@ import {
   myDaycount,
   myFamiliar,
   myInebriety,
-  myName,
+  myId,
   numericModifier,
   rollover,
 } from "kolmafia";
@@ -52,11 +52,8 @@ export const kingLiberated = (): boolean => get("kingLiberated");
 
 export const HOME_CLAN = "Bonus Adventures From Hell";
 
-/** The character all the personal dailies are for; anyone else just gets mafia's breakfast */
-export const isMain = (): boolean => myName().toLowerCase() === "gausie";
-
-/** The dev multi logs in to test things and wants nothing done for it */
-export const isDevMulti = (): boolean => myName().toLowerCase().startsWith("devster");
+/** Dev accounts have the lowest player ids and log in to test things, so leave them alone */
+export const isDevster = (): boolean => Number(myId()) <= 30;
 
 export function ascendedToday(): boolean {
   return myDaycount() === 1;
