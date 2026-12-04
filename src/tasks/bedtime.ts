@@ -9,7 +9,6 @@ import {
   Item,
   itemAmount,
   itemPockets,
-  mallPrice,
   meatPockets,
   pickedPockets,
   pickPocket,
@@ -18,30 +17,20 @@ import {
   putCloset,
   retrieveItem,
   scrapPockets,
-  Skill,
   toItem,
-  useSkill,
 } from "kolmafia";
 import { $item, $items, $skill, Clan, get, have } from "libram";
 
+import { pricegunValues } from "../apis";
 import { LoopsieTask } from "../engine";
 import { HOME_CLAN } from "../lib";
 
-import { once } from "./util";
+import { daily, once } from "./util";
 
-const dailySkill = (name: string, skill: Skill, pref: string) =>
-  ({
-    name,
-    ready: () => have(skill),
-    completed: () => get(pref, false),
-    do: () => useSkill(skill),
-  }) satisfies LoopsieTask;
-
-export const pirateBellow = (): LoopsieTask =>
-  dailySkill("Pirate Bellow", $skill`Pirate Bellow`, "_pirateBellowUsed");
+export const pirateBellow = (): LoopsieTask => daily($skill`Pirate Bellow`, "_pirateBellowUsed");
 
 export const selfEsteem = (): LoopsieTask =>
-  dailySkill("Self-Esteem", $skill`Incredible Self-Esteem`, "_incredibleSelfEsteemCast");
+  daily($skill`Incredible Self-Esteem`, "_incredibleSelfEsteemCast", "Self-Esteem");
 
 /** Cargo Cultist Shorts: empty whichever pocket is worth the most, at cached prices */
 export const cargoPocket = (): LoopsieTask => ({
@@ -94,14 +83,16 @@ export const sausages = (): LoopsieTask =>
     { ready: canInteract },
   );
 
-/** Clip art by mall price. GausieLogout took the second priciest rather than the first; kept as is */
+/** Clip art by recent sale price. GausieLogout took the second priciest rather than the first; kept as is */
 export const clipArt = (): LoopsieTask => ({
   name: "Clip Art",
   ready: () => have($skill`Summon Clip Art`),
   completed: () => get("_clipartSummons") >= 3 || get("tomeSummons") >= 3,
   do: () => {
-    const clips = Array.from({ length: 60 }, (_, i) => Item.get(5224 + i))
-      .map((item) => ({ item, price: mallPrice(item) }))
+    const items = Array.from({ length: 60 }, (_, i) => Item.get(5224 + i));
+    const prices = pricegunValues(items);
+    const clips = items
+      .map((item) => ({ item, price: prices.get(item.id) ?? 0 }))
       .sort((a, b) => b.price - a.price);
     while (get("_clipartSummons") < 3 && get("tomeSummons") < 3) create(1, clips[1].item);
   },

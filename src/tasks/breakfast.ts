@@ -49,7 +49,7 @@ import { reportJickJar, verifiedPlayerIds } from "../apis";
 import { LoopsieTask } from "../engine";
 import { HOME_CLAN, isDone, kingLiberated } from "../lib";
 
-import { once } from "./util";
+import { daily, once } from "./util";
 
 // Mafia never sets breakfastCompleted in-run, and resets it when the king is freed
 const breakfastedInRun = (): boolean => !kingLiberated() && isDone("Breakfast");
@@ -184,14 +184,6 @@ export function dailies(): LoopsieTask[] {
   ];
 }
 
-/** A daily item use, done once its pref says so */
-const useDaily = (item: Item, pref: string): LoopsieTask => ({
-  name: `${item}`,
-  ready: () => have(item),
-  completed: () => get(pref, false),
-  do: () => use(item),
-});
-
 const birds = (): LoopsieTask => {
   const calendar = $item`Bird-a-Day calendar`;
   const seek = $skill`Seek out a Bird`;
@@ -261,15 +253,15 @@ export function errands(): LoopsieTask[] {
       completed: () => get("_sourceTerminalExtrudes") >= 3,
       do: () => {
         retrieveItem(10, $item`Source essence`);
-        cliExecute("terminal extrude booze");
+        if (!SourceTerminal.extrude($item`hacked gibson`)) throw "Couldn't extrude";
       },
       limit: { tries: 3 },
     },
     birds(),
-    useDaily($item`etched hourglass`, "_etchedHourglassUsed"),
-    useDaily($item`SpinMaster™ lathe`, "_spinmasterLatheVisited"),
-    useDaily($item`creepy voodoo doll`, "_creepyVoodooDollUsed"),
-    useDaily($item`subscription cocoa dispenser`, "_cocoaDispenserUsed"),
+    daily($item`etched hourglass`, "_etchedHourglassUsed"),
+    daily($item`SpinMaster™ lathe`, "_spinmasterLatheVisited"),
+    daily($item`creepy voodoo doll`, "_creepyVoodooDollUsed"),
+    daily($item`subscription cocoa dispenser`, "_cocoaDispenserUsed"),
     once("Pompeii", "pompeii min=yesterday", "day"),
     {
       name: "Hate Affirmation",

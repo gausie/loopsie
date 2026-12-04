@@ -1,3 +1,6 @@
+import { Item, Skill, use, useSkill } from "kolmafia";
+import { get, have } from "libram";
+
 import { LoopsieTask } from "../engine";
 import { cliExecuteThrow, isDone, markDone, Scope } from "../lib";
 
@@ -17,5 +20,15 @@ export function once(
     do: typeof command === "string" ? () => cliExecuteThrow(command) : command,
     post: () => markDone(name, scope),
     ...extra,
+  };
+}
+
+/** Use an item or cast a skill once a day, going by the pref mafia keeps for it */
+export function daily(thing: Item | Skill, pref: string, name = `${thing}`): LoopsieTask {
+  return {
+    name,
+    ready: () => have(thing),
+    completed: () => get(pref, false),
+    do: () => (thing instanceof Item ? use(thing) : useSkill(thing)),
   };
 }

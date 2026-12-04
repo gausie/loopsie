@@ -3,8 +3,15 @@ import { $item, get, getStep, have } from "libram";
 
 import { args } from "../args";
 import { LoopsieTask } from "../engine";
-import { cliExecuteThrow, isDone } from "../lib";
-import { garboCommand, legSpent, preAscension, strategy, turnsSpent } from "../strategy";
+import { cliExecuteThrow, isDone, markDone } from "../lib";
+import {
+  garboCommand,
+  legSpent,
+  markFirstPassDone,
+  preAscension,
+  strategy,
+  turnsSpent,
+} from "../strategy";
 
 import { once } from "./util";
 
@@ -21,6 +28,10 @@ function run(command: string, spends: boolean): void {
 function spendTask(name: string, command: () => string, spends: boolean): LoopsieTask {
   return once(name, () => run(command(), spends), "ascension", {
     completed: () => isDone(name) || legSpent(),
+    post: () => {
+      markDone(name);
+      if (spends) markFirstPassDone();
+    },
     limit: { tries: 2 },
     tracking: name,
   });

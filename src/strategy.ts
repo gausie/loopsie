@@ -7,6 +7,7 @@ import {
   doneAdventuring,
   isDone,
   kingLiberated,
+  markDone,
   overdrunk,
   stooperDrunk,
 } from "./lib";
@@ -15,7 +16,7 @@ import {
  * How the day's turns get spent. Farm is plain garbo. Otherwise garbo runs nobarf for the free
  * fights and dailies, and a spender script takes the turns.
  */
-export type Strategy = {
+type Strategy = {
   name: string;
   spender?: string;
   turnsSpent: () => boolean;
@@ -56,15 +57,16 @@ export function garboCommand(): string {
     .join(" ");
 }
 
-/** The task that spends the leg's turns: the spender if there is one, otherwise garbo itself */
-export const spendingTask = (): string => (strategy().spender ? "Spend" : "Garbo");
+const FIRST_PASS = "First Pass";
+
+export const markFirstPassDone = (): void => markDone(FIRST_PASS);
 
 /**
  * Whether the first turn-spending pass before ascending has finished. Can't be keyed off turns,
  * because drinking stillsuit distillate afterwards hands us more that belong to the second pass.
  */
 function firstPassDone(): boolean {
-  if (overdrunk() || isDone(spendingTask())) return true;
+  if (overdrunk() || isDone(FIRST_PASS)) return true;
   // Garbo run by hand counts too
   return !strategy().spender && get("_garboCompleted", "") !== "";
 }
