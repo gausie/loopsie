@@ -10,8 +10,8 @@ import {
   itemAmount,
   itemPockets,
   mallPrice,
-  myGardenType,
   meatPockets,
+  myGardenType,
   npcPrice,
   pickedPockets,
   pickPocket,
@@ -36,7 +36,7 @@ import {
 } from "libram";
 
 import { pricegunValues } from "../apis";
-import { LoopsieTask } from "../engine";
+import type { LoopsieTask } from "../engine";
 import { cliExecuteThrow, HOME_CLAN, rolloverRoom } from "../lib";
 
 import { daily, once } from "./util";

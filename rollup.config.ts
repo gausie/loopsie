@@ -1,8 +1,9 @@
 import babel from "@rollup/plugin-babel";
 import commonjs from "@rollup/plugin-commonjs";
 import resolve from "@rollup/plugin-node-resolve";
-import { readFileSync } from "node:fs";
 import type { Plugin } from "rollup";
+
+import { readFileSync } from "node:fs";
 
 const watch = process.argv.includes("--watch") || process.argv.includes("-w");
 

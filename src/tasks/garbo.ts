@@ -1,8 +1,16 @@
-import { drink, inebrietyLimit, Item, mallPrice, myAdventures, myInebriety, use } from "kolmafia";
+import {
+  drink,
+  type Item,
+  inebrietyLimit,
+  mallPrice,
+  myAdventures,
+  myInebriety,
+  use,
+} from "kolmafia";
 import { $item, get, getStep, have } from "libram";
 
 import { args } from "../args";
-import { LoopsieTask } from "../engine";
+import type { LoopsieTask } from "../engine";
 import { cliExecuteThrow, isDone, markDone } from "../lib";
 import {
   garboCommand,

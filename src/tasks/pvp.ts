@@ -3,8 +3,8 @@ import {
   canInteract,
   cliExecute,
   hippyStoneBroken,
-  isCoinmasterItem,
   Item,
+  isCoinmasterItem,
   mallPrice,
   pvpAttacksLeft,
   retrieveItem,
@@ -17,7 +17,7 @@ import { $coinmaster, $item, get, set } from "libram";
 
 import { pricegunValues } from "../apis";
 import { args } from "../args";
-import { LoopsieTask } from "../engine";
+import type { LoopsieTask } from "../engine";
 
 import { once } from "./util";
 

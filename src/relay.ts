@@ -1,14 +1,14 @@
 import { displayAmount, myId, write } from "kolmafia";
 import { $item, get, set } from "libram";
 
-import { MuseumEntry } from "./apis";
+import type { MuseumEntry } from "./apis";
 import { nearbyCollectors } from "./leaderboard";
 import { numberWithCommas } from "./lib";
-import { loadProfits, ProfitRecord, totalProfits } from "./profits";
+import { loadProfits, type ProfitRecord, totalProfits } from "./profits";
 
 const toast = $item`toast`;
 
-const escape = (s: string): string =>
+const escapeHtml = (s: string): string =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 const profitCells = (r: ProfitRecord): string =>
@@ -21,7 +21,7 @@ function profitsSection(): string {
   const entries = Object.entries(records);
   if (entries.length === 0) return "<h2>Today</h2><p>Nothing recorded yet.</p>";
 
-  const rows = entries.map(([tag, r]) => `<tr><td>${escape(tag)}</td>${profitCells(r)}</tr>`);
+  const rows = entries.map(([tag, r]) => `<tr><td>${escapeHtml(tag)}</td>${profitCells(r)}</tr>`);
   return `<h2>Today</h2>
 <table>
 <tr><th></th><th>Total</th><th>Meat</th><th>Items</th><th>Turns</th><th>Min</th></tr>
@@ -57,7 +57,7 @@ function toastSection(): string {
     const isMe = e === me;
     const quantity = isMe ? mine : e.quantity;
     const diff = quantity - mine;
-    return `<tr${isMe ? ' class="me"' : ""}><td class="n">${e.rank}</td><td><a href="showplayer.php?who=${e.player.playerid}">${escape(e.player.name)}</a></td><td class="n">${numberWithCommas(quantity)}</td><td class="n">${isMe ? "" : `${diff > 0 ? "+" : ""}${numberWithCommas(diff)}`}</td></tr>`;
+    return `<tr${isMe ? ' class="me"' : ""}><td class="n">${e.rank}</td><td><a href="showplayer.php?who=${e.player.playerid}">${escapeHtml(e.player.name)}</a></td><td class="n">${numberWithCommas(quantity)}</td><td class="n">${isMe ? "" : `${diff > 0 ? "+" : ""}${numberWithCommas(diff)}`}</td></tr>`;
   });
   return `${heading}<table><tr><th>#</th><th>Player</th><th>Toast</th><th>vs me</th></tr>${rows.join("\n")}</table>`;
 }

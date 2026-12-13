@@ -2,7 +2,7 @@ import { myPath } from "kolmafia";
 import { $path } from "libram";
 
 import { args } from "../args";
-import { LoopsieTask } from "../engine";
+import type { LoopsieTask } from "../engine";
 import { ascendedToday, cliExecuteThrow, kingLiberated } from "../lib";
 import { turnsSpent } from "../strategy";
 

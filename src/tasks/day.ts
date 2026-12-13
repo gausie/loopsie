@@ -11,7 +11,7 @@ import {
 } from "kolmafia";
 import { $item, $skill, AugustScepter, gameDay } from "libram";
 
-import { LoopsieTask } from "../engine";
+import type { LoopsieTask } from "../engine";
 
 import { once } from "./util";
 

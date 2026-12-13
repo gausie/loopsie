@@ -1,5 +1,5 @@
-import { Engine, Quest, Task } from "grimoire-kolmafia";
-import { myFamiliar, print, userConfirm, useFamiliar } from "kolmafia";
+import { Engine, type Quest, type Task } from "grimoire-kolmafia";
+import { myFamiliar, print, useFamiliar, userConfirm } from "kolmafia";
 import { $effects, have, uneffect } from "libram";
 
 import { args, loginBreakfast } from "./args";

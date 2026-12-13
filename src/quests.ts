@@ -1,7 +1,7 @@
 import { canInteract } from "kolmafia";
 
 import { ascending } from "./args";
-import { LoopsieQuest, LoopsieTask } from "./engine";
+import type { LoopsieQuest, LoopsieTask } from "./engine";
 import { isDevster, kingLiberated } from "./lib";
 import { lastLeg, legSpent, preAscension } from "./strategy";
 import {

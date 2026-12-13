@@ -16,11 +16,11 @@ import {
   BoxingDaycare,
   get,
   have,
-  set,
   StillSuit,
+  set,
 } from "libram";
 
-import { LoopsieTask } from "../engine";
+import type { LoopsieTask } from "../engine";
 import { isDone, overdrunk, stooper, stooperDrunk, stooperInebrietyLimit } from "../lib";
 import { turnsSpent } from "../strategy";
 

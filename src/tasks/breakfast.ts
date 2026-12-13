@@ -6,12 +6,12 @@ import {
   closetAmount,
   displayAmount,
   equip,
-  Familiar,
+  type Familiar,
   familiarEquippedEquipment,
   hippyStoneBroken,
+  Item,
   inBadMoon,
   isUnrestricted,
-  Item,
   itemAmount,
   myClass,
   myName,
@@ -40,12 +40,12 @@ import {
   have,
   JungMan,
   Raffle,
-  set,
   SourceTerminal,
+  set,
 } from "libram";
 
 import { pricegunValues, reportJickJar, verifiedPlayerIds } from "../apis";
-import { LoopsieTask } from "../engine";
+import type { LoopsieTask } from "../engine";
 import { HOME_CLAN, isDone, kingLiberated } from "../lib";
 
 import { daily, once } from "./util";
@@ -293,7 +293,10 @@ export function errands(): LoopsieTask[] {
     {
       name: "Mall Bot Leftovers",
       completed: () => mallBotLeftovers.every((i) => displayAmount(i) === 0),
-      do: () => mallBotLeftovers.forEach((i) => takeDisplay(displayAmount(i), i)),
+      do: () =>
+        mallBotLeftovers.forEach((i) => {
+          takeDisplay(displayAmount(i), i);
+        }),
     },
     {
       name: "Print Screen Button",

@@ -1,4 +1,4 @@
-import { Item, myId, visitUrl } from "kolmafia";
+import { type Item, myId, visitUrl } from "kolmafia";
 
 // Every outside service loopsie talks to, so their quirks live in one place
 
@@ -19,7 +19,8 @@ export type MuseumEntry = {
 
 export function museumLeaderboard(item: Item): MuseumEntry[] {
   const json = fetchJson(`http://museum.loathers.net/api/item/${item.id}`) as
-    { collections?: MuseumEntry[] } | undefined;
+    | { collections?: MuseumEntry[] }
+    | undefined;
   return json?.collections ?? [];
 }
 

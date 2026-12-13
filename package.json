@@ -8,8 +8,8 @@
   "scripts": {
     "build": "rollup -c rollup.config.ts",
     "check": "tsc",
-    "format": "eslint src --fix && NODE_OPTIONS=\"--experimental-strip-types\" prettier --write .",
-    "lint": "eslint src && tsc && NODE_OPTIONS=\"--experimental-strip-types\" prettier --check .",
+    "format": "biome check --write",
+    "lint": "biome check && tsc",
     "watch": "rollup -c rollup.config.ts --watch",
     "install-mafia": "create-kolmafia-script --install"
   },
@@ -24,19 +24,13 @@
     "@babel/core": "^7.29.19",
     "@babel/preset-env": "^7.29.17",
     "@babel/preset-typescript": "^7.29.17",
-    "@eslint/js": "^10.0.1",
+    "@biomejs/biome": "^2.6.10",
     "@rollup/plugin-babel": "^7.2.1",
     "@rollup/plugin-commonjs": "^29.1.1",
     "@rollup/plugin-node-resolve": "^16.1.0",
-    "@trivago/prettier-plugin-sort-imports": "^7.0.0",
+    "biome-plugin-libram": "^0.2.0",
     "create-kolmafia-script": "^0.4.0",
-    "eslint": "^10.17.0",
-    "eslint-config-prettier": "^10.2.0",
-    "eslint-plugin-libram": "^0.6.0",
-    "jiti": "^2.7.0",
-    "prettier": "^3.10.2",
     "rollup": "^4.70.2",
-    "typescript": "^6.0.3",
-    "typescript-eslint": "^8.75.0"
+    "typescript": "^6.0.3"
   }
 }

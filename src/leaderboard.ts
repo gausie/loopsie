@@ -1,6 +1,6 @@
 import { abort, displayAmount, Item, myId, print, toItem } from "kolmafia";
 
-import { MuseumEntry, museumLeaderboard } from "./apis";
+import { type MuseumEntry, museumLeaderboard } from "./apis";
 import { numberWithCommas } from "./lib";
 
 const isMe = (e: MuseumEntry): boolean => e.player.playerid === Number(myId());

@@ -5,8 +5,8 @@ import {
   myAscensions,
   myDaycount,
   myFamiliar,
-  myInebriety,
   myId,
+  myInebriety,
   numericModifier,
   rollover,
 } from "kolmafia";
