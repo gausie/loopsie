@@ -1,7 +1,7 @@
 import { getWorkshed, use } from "kolmafia";
 import { $effect, $item, AsdonMartin, get, have } from "libram";
 
-import type { LoopsieTask } from "../engine";
+import type { LoopsieTask } from "../../engine";
 
 const asdon = $item`Asdon Martin keyfob (on ring)`;
 const trainSet = $item`model train set`;

@@ -1,41 +1,18 @@
 import {
-  availableAmount,
   canInteract,
-  cliExecute,
-  create,
   getInventory,
   hippyStoneBroken,
   historicalPrice,
-  Item,
-  itemAmount,
-  itemPockets,
+  type Item,
   mallPrice,
-  meatPockets,
-  myGardenType,
   npcPrice,
-  pickedPockets,
-  pickPocket,
-  pocketItems,
-  pocketMeat,
   putCloset,
   retrieveItem,
-  scrapPockets,
   toItem,
   use,
 } from "kolmafia";
-import {
-  $item,
-  $items,
-  $skill,
-  ChateauMantegna,
-  Clan,
-  get,
-  have,
-  haveInCampground,
-  maxBy,
-} from "libram";
+import { $item, $items, $skill, ChateauMantegna, Clan, get, haveInCampground, maxBy } from "libram";
 
-import { pricegunValues } from "../apis";
 import type { LoopsieTask } from "../engine";
 import { cliExecuteThrow, HOME_CLAN, rolloverRoom } from "../lib";
 
@@ -45,72 +22,6 @@ export const pirateBellow = (): LoopsieTask => daily($skill`Pirate Bellow`, "_pi
 
 export const selfEsteem = (): LoopsieTask =>
   daily($skill`Incredible Self-Esteem`, "_incredibleSelfEsteemCast", "Self-Esteem");
-
-/** Cargo Cultist Shorts: empty whichever pocket is worth the most, at cached prices */
-export const cargoPocket = (): LoopsieTask => ({
-  name: "Cargo Pocket",
-  ready: () => have($item`Cargo Cultist Shorts`),
-  completed: () => get("_cargoPocketEmptied"),
-  do: () => {
-    const picked = pickedPockets();
-    const items = itemPockets();
-    const meat = meatPockets();
-    const scrap = scrapPockets();
-    const value = (pocket: number) => {
-      if (pocket in picked) return 0;
-      let total = pocket in scrap ? 200 : 0;
-      if (pocket in items) {
-        for (const [item, quantity] of Object.entries(pocketItems(pocket))) {
-          total += historicalPrice(toItem(item)) * quantity;
-        }
-      }
-      if (pocket in meat) {
-        for (const amount of Object.keys(pocketMeat(pocket))) total += Number(amount);
-      }
-      return total;
-    };
-
-    let best = 0;
-    let bestValue = 0;
-    for (let pocket = 1; pocket <= 666; pocket++) {
-      const v = value(pocket);
-      if (v > bestValue) [best, bestValue] = [pocket, v];
-    }
-    if (best > 0) pickPocket(best);
-  },
-});
-
-/** 20 a day until there's half a month's supply, then 3 to keep it topped up */
-export const sausages = (): LoopsieTask =>
-  once(
-    "Sausages",
-    () => {
-      const sausage = $item`magical sausage`;
-      const goal = availableAmount(sausage) < 23 * 15 ? 20 : 3;
-      const count = Math.min(
-        goal - get("_sausagesMade"),
-        itemAmount($item`magical sausage casing`),
-      );
-      if (count > 0) cliExecute(`try; make ${count} magical sausage`);
-    },
-    "day",
-    { ready: canInteract },
-  );
-
-/** Clip art by recent sale price. GausieLogout took the second priciest rather than the first; kept as is */
-export const clipArt = (): LoopsieTask => ({
-  name: "Clip Art",
-  ready: () => have($skill`Summon Clip Art`),
-  completed: () => get("_clipartSummons") >= 3 || get("tomeSummons") >= 3,
-  do: () => {
-    const items = Array.from({ length: 60 }, (_, i) => Item.get(5224 + i));
-    const prices = pricegunValues(items);
-    const clips = items
-      .map((item) => ({ item, price: prices.get(item.id) ?? 0 }))
-      .sort((a, b) => b.price - a.price);
-    while (get("_clipartSummons") < 3 && get("tomeSummons") < 3) create(1, clips[1].item);
-  },
-});
 
 const notWorthGuarding = $items`tenderizing hammer, Dramatic™ range, Queue Du Coq cocktailcrafting kit, anti-anti-antidote`;
 const alwaysGuard = $items`goth kid t-shirt, toast`;
@@ -206,28 +117,3 @@ function topUpRollover(): void {
 }
 
 export const rolloverTopUp = (): LoopsieTask => once("Rollover Top-up", topUpRollover, "ascension");
-
-const thanksgardenSeeds = $item`packet of thanksgarden seeds`;
-const grassSeeds = $item`packet of tall grass seeds`;
-const fertilizer = $item`Poké-Gro fertilizer`;
-const cornucopia = $item`cornucopia`;
-
-/**
- * Overnight the thanksgarden grows one cornucopia, which tomorrow's garbo harvests. Fertilising
- * tall grass first and then switching primes it for three, which is worth it while the two extra
- * cornucopias sell for more than the fertilizer costs. phccs plants its own garden before the gash.
- */
-export const thanksgarden = (): LoopsieTask => ({
-  name: "Thanksgarden",
-  ready: () => have(thanksgardenSeeds),
-  completed: () => myGardenType() === "thanksgarden",
-  do: () => {
-    const primeable = myGardenType() === "grass" || have(grassSeeds);
-    const cornucopiaSells = pricegunValues([cornucopia]).get(cornucopia.id) ?? 0;
-    if (primeable && 2 * cornucopiaSells > mallPrice(fertilizer)) {
-      if (myGardenType() !== "grass") use(grassSeeds);
-      if (!retrieveItem(fertilizer) || !use(fertilizer)) throw "Couldn't fertilise the grass";
-    }
-    use(thanksgardenSeeds);
-  },
-});

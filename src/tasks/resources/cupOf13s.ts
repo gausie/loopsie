@@ -13,9 +13,9 @@ import {
 } from "kolmafia";
 import { $effect, CupOfThirteens, get, SongBoom, sum } from "libram";
 
-import type { LoopsieTask } from "../engine";
-import { isDone, markDone, numberWithCommas } from "../lib";
-import { preAscension } from "../strategy";
+import type { LoopsieTask } from "../../engine";
+import { isDone, markDone, numberWithCommas } from "../../lib";
+import { preAscension } from "../../strategy";
 
 const NAME = "Cup of 13s";
 

@@ -5,42 +5,32 @@ import type { LoopsieQuest, LoopsieTask } from "./engine";
 import { isDevster, kingLiberated } from "./lib";
 import { lastLeg, legSpent, preAscension } from "./strategy";
 import {
-  cargoPocket,
-  clipArt,
   homeClan,
   pirateBellow,
   protection,
   rolloverTopUp,
-  sausages,
   selfEsteem,
   swimSprints,
-  thanksgarden,
 } from "./tasks/bedtime";
 import { dailies, errands, mafiaBreakfast } from "./tasks/breakfast";
-import { cupOf13s } from "./tasks/cup";
-import {
-  adventCalendar,
-  clearKmails,
-  displayToast,
-  nightwear,
-  pullAll,
-  scepter,
-} from "./tasks/day";
+import { clearKmails, displayToast, nightwear, pullAll } from "./tasks/day";
 import { garbo, spend, spendAgain } from "./tasks/garbo";
-import {
-  coolerYeti,
-  daycare,
-  dayShortener,
-  mayday,
-  nightcap,
-  nightcapped,
-  spendStatsWithBcz,
-  stooperDistillate,
-  vampOut,
-} from "./tasks/nightcap";
+import { dayShortener, mayday, nightcap, nightcapped } from "./tasks/nightcap";
 import { pvp, shatter } from "./tasks/pvp";
+import { adventCalendar } from "./tasks/resources/adventCalendar";
+import { scepter } from "./tasks/resources/augustScepter";
+import { spendStatsWithBcz } from "./tasks/resources/bloodCubicZirconia";
+import { daycare } from "./tasks/resources/boxingDaycare";
+import { cargoPocket } from "./tasks/resources/cargoShorts";
+import { clipArt } from "./tasks/resources/clipArt";
+import { coolerYeti } from "./tasks/resources/coolerYeti";
+import { cupOf13s } from "./tasks/resources/cupOf13s";
+import { sausages } from "./tasks/resources/sausages";
+import { stooperDistillate } from "./tasks/resources/stooper";
+import { thanksgarden } from "./tasks/resources/thanksgarden";
+import { trainSetForTheNight } from "./tasks/resources/trainSet";
+import { vampOut } from "./tasks/resources/vampireFangs";
 import { ascend, phccs } from "./tasks/run";
-import { trainSetForTheNight } from "./tasks/workshed";
 
 const optional = (task: LoopsieTask): LoopsieTask => ({ ...task, optional: true });
 

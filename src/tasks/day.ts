@@ -6,34 +6,14 @@ import {
   storageAmount,
   takeCloset,
   takeStorage,
-  useSkill,
-  visitUrl,
 } from "kolmafia";
-import { $item, $skill, AugustScepter, gameDay } from "libram";
+import { $item } from "libram";
 
 import type { LoopsieTask } from "../engine";
 
 import { once } from "./util";
 
 export const clearKmails = (): LoopsieTask => once("Clear Kmails", "clearkmails", "day");
-
-/** One section per day from Dec 1st up to and including Crimbo */
-function adventSeason(): boolean {
-  const today = gameDay();
-  return today.getMonth() === 11 && today.getDate() <= 25;
-}
-
-/** Only unopened sections are links, so opening all of them also catches up on missed days */
-function openAdventSections(): void {
-  const page = visitUrl("campground.php?action=advent");
-  const days = (page.match(/whichadvent=\d+/g) ?? []).map((m) => m.split("=")[1]);
-  for (const day of new Set(days)) {
-    visitUrl(`campground.php?preaction=openadvent&whichadvent=${day}`);
-  }
-}
-
-export const adventCalendar = (): LoopsieTask =>
-  once("Advent Calendar", openAdventSections, "day", { ready: adventSeason });
 
 const toast = $item`toast`;
 
@@ -48,18 +28,6 @@ export function displayToast(): LoopsieTask {
       takeStorage(storageAmount(toast), toast);
       putDisplay(itemAmount(toast), toast);
     },
-  };
-}
-
-const aug13 = $skill`Aug. 13th: Left/Off Hander's Day!`;
-
-/** Offhand Remarkable doesn't survive ascending, so this only belongs in the last leg */
-export function scepter(): LoopsieTask {
-  return {
-    name: "Scepter",
-    ready: () => AugustScepter.canCast(13),
-    completed: () => AugustScepter.getAugustCast(13),
-    do: () => useSkill(aug13),
   };
 }
 
