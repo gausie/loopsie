@@ -1,7 +1,7 @@
-import { abort, displayAmount, Item, myId, print, toItem } from "kolmafia";
+import { displayAmount, type Item, myId, print } from "kolmafia";
 
 import { type MuseumEntry, museumLeaderboard } from "./apis";
-import { numberWithCommas } from "./lib";
+import { numberWithCommas, signedNumber } from "./lib";
 
 export const isMe = (e: MuseumEntry): boolean => e.player.playerid === Number(myId());
 
@@ -11,12 +11,6 @@ export function nearbyCollectors(item: Item, range = 10): MuseumEntry[] | null {
   if (leaderboard.length === 0) return null;
   const me = leaderboard.find(isMe);
   return me ? leaderboard.filter((e) => Math.abs(e.rank - me.rank) <= range) : [];
-}
-
-export function parseItem(nameOrId: string): Item {
-  const item = /^\d+$/.test(nameOrId.trim()) ? Item.get(Number(nameOrId)) : toItem(nameOrId);
-  if (item === Item.none) abort(`Unknown item: ${nameOrId}`);
-  return item;
 }
 
 /** Our live display case count against the museum's last daily snapshot of everyone else */
@@ -35,7 +29,7 @@ export function printLeaderboard(item: Item): void {
   for (const e of nearby) {
     const quantity = isMe(e) ? mine : e.quantity;
     const diff = quantity - mine;
-    const vs = isMe(e) ? "" : ` (${diff > 0 ? "+" : ""}${numberWithCommas(diff)})`;
+    const vs = isMe(e) ? "" : ` (${signedNumber(diff)})`;
     print(
       `${e.rank}. ${e.player.name}: ${numberWithCommas(quantity)}${vs}`,
       isMe(e) ? "blue" : "black",

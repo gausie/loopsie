@@ -1,8 +1,9 @@
-import { create, Item } from "kolmafia";
+import { create } from "kolmafia";
 import { $skill, get, have } from "libram";
 
 import { sellValues } from "../../apis";
 import type { LoopsieTask } from "../../engine";
+import { itemRange } from "../../lib";
 
 /** Clip art by recent sale price. GausieLogout took the second priciest rather than the first; kept as is */
 export const clipArt = (): LoopsieTask => ({
@@ -10,7 +11,7 @@ export const clipArt = (): LoopsieTask => ({
   ready: () => have($skill`Summon Clip Art`),
   completed: () => get("_clipartSummons") >= 3 || get("tomeSummons") >= 3,
   do: () => {
-    const items = Array.from({ length: 60 }, (_, i) => Item.get(5224 + i));
+    const items = itemRange(5224, 60);
     const price = sellValues(items);
     const clips = items
       .map((item) => ({ item, price: price(item) }))

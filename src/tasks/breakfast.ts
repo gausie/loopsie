@@ -8,7 +8,7 @@ import {
   type Familiar,
   familiarEquippedEquipment,
   hippyStoneBroken,
-  Item,
+  type Item,
   itemAmount,
   myClass,
   myName,
@@ -37,7 +37,7 @@ import {
 
 import { randomVerifiedPlayer, reportJickJar } from "../apis";
 import type { LoopsieTask } from "../engine";
-import { isDone, kingLiberated } from "../lib";
+import { isDone, itemRange, kingLiberated, randomCase } from "../lib";
 
 import { birds } from "./resources/birdADay";
 import { daycareRecruits } from "./resources/boxingDaycare";
@@ -59,10 +59,7 @@ const randomCaps = (): LoopsieTask =>
   once(
     "Random Caps",
     () => {
-      const name = myName()
-        .split("")
-        .map((l) => (Math.random() < 0.5 ? l.toUpperCase() : l.toLowerCase()))
-        .join("");
+      const name = randomCase(myName());
       visitUrl(`account.php?pwd&action=Save+Changes&actions[]=changecap&changecap=${name}`);
     },
     "day",
@@ -148,7 +145,7 @@ export function dailies(): LoopsieTask[] {
   ];
 }
 
-const bangPotions = Array.from({ length: 9 }, (_, i) => Item.get(819 + i));
+const bangPotions = itemRange(819, 9);
 
 const mallBotLeftovers = $items`burnt snowpants, Carpathian longsword, fleshy lump, frigid derringer, haunted bindle, Liam's mail, Mr. Screege's spectacles, smoldering bagel punch, Spookyraven signet, standards and practices guide, tie-dyed fannypack, Unfortunato's foolscap`;
 

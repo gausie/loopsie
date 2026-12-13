@@ -1,15 +1,12 @@
 import { displayAmount, write } from "kolmafia";
-import { $item, get, set } from "libram";
+import { $item, set } from "libram";
 
 import type { MuseumEntry } from "./apis";
 import { isMe, nearbyCollectors } from "./leaderboard";
-import { numberWithCommas } from "./lib";
+import { escapeHtml, getJson, numberWithCommas, signedNumber } from "./lib";
 import { loadProfits, type ProfitRecord, totalProfits } from "./profits";
 
 const toast = $item`toast`;
-
-const escapeHtml = (s: string): string =>
-  s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 const profitCells = (r: ProfitRecord): string =>
   [r.meat + r.items, r.meat, r.items, r.turns, Math.round(r.minutes)]
@@ -34,12 +31,8 @@ const BOARD = "_loopsieToastBoard";
 
 /** The museum snapshots daily, so this is cached for the day */
 function nearbyToastCollectors(): MuseumEntry[] {
-  try {
-    const cached = JSON.parse(get(BOARD, ""));
-    if (Array.isArray(cached)) return cached;
-  } catch {
-    // Nothing cached yet today
-  }
+  const cached = getJson(BOARD);
+  if (Array.isArray(cached)) return cached;
   const nearby = nearbyCollectors(toast);
   if (nearby !== null) set(BOARD, JSON.stringify(nearby));
   return nearby ?? [];
@@ -57,7 +50,7 @@ function toastSection(): string {
     const isMe = e === me;
     const quantity = isMe ? mine : e.quantity;
     const diff = quantity - mine;
-    return `<tr${isMe ? ' class="me"' : ""}><td class="n">${e.rank}</td><td><a href="showplayer.php?who=${e.player.playerid}">${escapeHtml(e.player.name)}</a></td><td class="n">${numberWithCommas(quantity)}</td><td class="n">${isMe ? "" : `${diff > 0 ? "+" : ""}${numberWithCommas(diff)}`}</td></tr>`;
+    return `<tr${isMe ? ' class="me"' : ""}><td class="n">${e.rank}</td><td><a href="showplayer.php?who=${e.player.playerid}">${escapeHtml(e.player.name)}</a></td><td class="n">${numberWithCommas(quantity)}</td><td class="n">${isMe ? "" : signedNumber(diff)}</td></tr>`;
   });
   return `${heading}<table><tr><th>#</th><th>Player</th><th>Toast</th><th>vs me</th></tr>${rows.join("\n")}</table>`;
 }

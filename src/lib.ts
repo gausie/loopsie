@@ -1,7 +1,8 @@
 import {
+  abort,
   cliExecute,
   holiday,
-  type Item,
+  Item,
   inebrietyLimit,
   mallPrice,
   myAdventures,
@@ -12,6 +13,7 @@ import {
   myInebriety,
   numericModifier,
   rollover,
+  toItem,
 } from "kolmafia";
 import { $familiar, $item, clamp, get, have, SongBoom, set } from "libram";
 
@@ -47,6 +49,39 @@ export function numberWithCommas(x: number): string {
     .toString()
     .replace(/\B(?=(\d{3})+(?!\d))/g, ",");
 }
+
+/** With a + in front when it's positive, for showing a difference */
+export const signedNumber = (x: number): string => `${x > 0 ? "+" : ""}${numberWithCommas(x)}`;
+
+export const escapeHtml = (s: string): string =>
+  s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+/** Each letter upper or lower case at random */
+export const randomCase = (s: string): string =>
+  s
+    .split("")
+    .map((l) => (Math.random() < 0.5 ? l.toUpperCase() : l.toLowerCase()))
+    .join("");
+
+/** A pref holding JSON, or undefined if it's empty or doesn't parse */
+export function getJson(pref: string): unknown {
+  try {
+    return JSON.parse(get(pref, ""));
+  } catch {
+    return undefined;
+  }
+}
+
+/** An item by name or id, aborting if mafia doesn't know it */
+export function parseItem(nameOrId: string): Item {
+  const item = /^\d+$/.test(nameOrId.trim()) ? Item.get(Number(nameOrId)) : toItem(nameOrId);
+  if (item === Item.none) abort(`Unknown item: ${nameOrId}`);
+  return item;
+}
+
+/** Items with consecutive ids, for sets mafia has no other way to list */
+export const itemRange = (first: number, count: number): Item[] =>
+  Array.from({ length: count }, (_, i) => Item.get(first + i));
 
 // Flags live in one daily pref so they reset at rollover. Most are also keyed to the ascension
 // number, because the pre-ascension and post-run legs each want to do things like PvP once.

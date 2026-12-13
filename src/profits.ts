@@ -1,8 +1,8 @@
 import { makeValue } from "garbo-lib";
 import { gametimeToInt, myAscensions, myTurncount, print } from "kolmafia";
-import { get, Session, set } from "libram";
+import { Session, set } from "libram";
 
-import { kingLiberated, numberWithCommas } from "./lib";
+import { getJson, kingLiberated, numberWithCommas } from "./lib";
 
 const PROFIT_PREF = "_loopsieProfits";
 
@@ -11,11 +11,8 @@ const emptyRecord = (): ProfitRecord => ({ meat: 0, items: 0, turns: 0, minutes:
 type Records = Record<string, ProfitRecord>;
 
 export function loadProfits(): Records {
-  try {
-    return JSON.parse(get(PROFIT_PREF, "") || "{}");
-  } catch {
-    return {};
-  }
+  const records = getJson(PROFIT_PREF);
+  return records && typeof records === "object" ? (records as Records) : {};
 }
 
 export function totalProfits(records: Records): ProfitRecord {
