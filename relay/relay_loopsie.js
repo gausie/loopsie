@@ -23242,7 +23242,7 @@ function nearbyToastCollectors() {
 function toastSection() {
   var mine = require$$0.displayAmount(toast);
   var nearby = nearbyToastCollectors();
-  var me = nearby.find(e => e.player.playerid === Number(require$$0.myId()));
+  var me = nearby.find(isMe);
   var heading = "<h2>Toast</h2><p>".concat(numberWithCommas(mine), " in the display case.</p>");
   if (!me) return "".concat(heading, "<p>Not on the museum leaderboard yet.</p>");
   var rows = nearby.map(e => {
