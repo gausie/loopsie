@@ -23209,7 +23209,7 @@ function totalProfits(records) {
 
 var _templateObject;
 var toast = $item(_templateObject || (_templateObject = _taggedTemplateLiteral(["toast"])));
-var escape = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+var escapeHtml = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 var profitCells = r => [r.meat + r.items, r.meat, r.items, r.turns, Math.round(r.minutes)].map(n => "<td class=\"n\">".concat(numberWithCommas(n), "</td>")).join("");
 function profitsSection() {
   var records = loadProfits();
@@ -23219,7 +23219,7 @@ function profitsSection() {
     var _ref2 = _slicedToArray(_ref, 2),
       tag = _ref2[0],
       r = _ref2[1];
-    return "<tr><td>".concat(escape(tag), "</td>").concat(profitCells(r), "</tr>");
+    return "<tr><td>".concat(escapeHtml(tag), "</td>").concat(profitCells(r), "</tr>");
   });
   return "<h2>Today</h2>\n<table>\n<tr><th></th><th>Total</th><th>Meat</th><th>Items</th><th>Turns</th><th>Min</th></tr>\n".concat(rows.join("\n"), "\n<tr class=\"total\"><td>Total</td>").concat(profitCells(totalProfits(records)), "</tr>\n</table>");
 }
@@ -23249,7 +23249,7 @@ function toastSection() {
     var isMe = e === me;
     var quantity = isMe ? mine : e.quantity;
     var diff = quantity - mine;
-    return "<tr".concat(isMe ? ' class="me"' : "", "><td class=\"n\">").concat(e.rank, "</td><td><a href=\"showplayer.php?who=").concat(e.player.playerid, "\">").concat(escape(e.player.name), "</a></td><td class=\"n\">").concat(numberWithCommas(quantity), "</td><td class=\"n\">").concat(isMe ? "" : "".concat(diff > 0 ? "+" : "").concat(numberWithCommas(diff)), "</td></tr>");
+    return "<tr".concat(isMe ? ' class="me"' : "", "><td class=\"n\">").concat(e.rank, "</td><td><a href=\"showplayer.php?who=").concat(e.player.playerid, "\">").concat(escapeHtml(e.player.name), "</a></td><td class=\"n\">").concat(numberWithCommas(quantity), "</td><td class=\"n\">").concat(isMe ? "" : "".concat(diff > 0 ? "+" : "").concat(numberWithCommas(diff)), "</td></tr>");
   });
   return "".concat(heading, "<table><tr><th>#</th><th>Player</th><th>Toast</th><th>vs me</th></tr>").concat(rows.join("\n"), "</table>");
 }

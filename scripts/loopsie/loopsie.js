@@ -26847,7 +26847,9 @@ function errands() {
   }, {
     name: "Mall Bot Leftovers",
     completed: () => mallBotLeftovers.every(i => require$$0.displayAmount(i) === 0),
-    do: () => mallBotLeftovers.forEach(i => require$$0.takeDisplay(require$$0.displayAmount(i), i))
+    do: () => mallBotLeftovers.forEach(i => {
+      require$$0.takeDisplay(require$$0.displayAmount(i), i);
+    })
   }, {
     name: "Print Screen Button",
     completed: () => get$2("_internetPrintScreenButtonBought"),
