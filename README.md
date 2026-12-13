@@ -47,7 +47,23 @@ Anything that can't be read from game state sets a flag in `_loopsieDone` once i
 
 ## Modes
 
-`mode=farm` is the default and spends turns with garbo. On Halloween it switches to `garbo nobarf` then `freecandy`. `mode=crimbo` does the same with `crimbo`. `garbo=` extras apply to every garbo call.
+`mode=farm` is the default and spends turns with garbo. On Halloween it switches to `garbo nobarf` then `freecandy`. `mode=crimbo` does the same with `crimbo`, and `crimbo=` passes it arguments:
+
+```
+loopsie mode=crimbo crimbo="shrub=true"
+```
+
+`garbo=` is added to the end of every garbo command loopsie runs, on both legs of the day. Loopsie adds `ascend` itself before the ascension, and `nobarf` in Halloween and crimbo modes. Use single quotes outside when the arguments contain double quotes:
+
+```
+loopsie garbo='target="sausage goblin"'   # runs garbo ascend target="sausage goblin", then garbo target="sausage goblin"
+```
+
+They combine, so in crimbo mode garbo's free fights can still have a target:
+
+```
+loopsie mode=crimbo crimbo="shrub=true" garbo='target="sausage goblin"'
+```
 
 ## Mafia setup
 
