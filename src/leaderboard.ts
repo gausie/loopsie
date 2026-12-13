@@ -3,7 +3,7 @@ import { abort, displayAmount, Item, myId, print, toItem } from "kolmafia";
 import { type MuseumEntry, museumLeaderboard } from "./apis";
 import { numberWithCommas } from "./lib";
 
-const isMe = (e: MuseumEntry): boolean => e.player.playerid === Number(myId());
+export const isMe = (e: MuseumEntry): boolean => e.player.playerid === Number(myId());
 
 /** Ten collectors either side of us, or null if the museum had nothing for this item */
 export function nearbyCollectors(item: Item, range = 10): MuseumEntry[] | null {

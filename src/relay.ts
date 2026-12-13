@@ -1,8 +1,8 @@
-import { displayAmount, myId, write } from "kolmafia";
+import { displayAmount, write } from "kolmafia";
 import { $item, get, set } from "libram";
 
 import type { MuseumEntry } from "./apis";
-import { nearbyCollectors } from "./leaderboard";
+import { isMe, nearbyCollectors } from "./leaderboard";
 import { numberWithCommas } from "./lib";
 import { loadProfits, type ProfitRecord, totalProfits } from "./profits";
 
@@ -49,7 +49,7 @@ function nearbyToastCollectors(): MuseumEntry[] {
 function toastSection(): string {
   const mine = displayAmount(toast);
   const nearby = nearbyToastCollectors();
-  const me = nearby.find((e) => e.player.playerid === Number(myId()));
+  const me = nearby.find(isMe);
   const heading = `<h2>Toast</h2><p>${numberWithCommas(mine)} in the display case.</p>`;
   if (!me) return `${heading}<p>Not on the museum leaderboard yet.</p>`;
 

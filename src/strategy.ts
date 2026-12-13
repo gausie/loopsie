@@ -1,11 +1,13 @@
-import { type Effect, haveEffect, holiday, myAdventures } from "kolmafia";
+import { type Effect, haveEffect, myAdventures } from "kolmafia";
 import { get } from "libram";
 
 import { args, ascending } from "./args";
 import {
   ascendedToday,
+  commandLine,
   doneAdventuring,
   isDone,
+  isHalloween,
   kingLiberated,
   markDone,
   overdrunk,
@@ -23,15 +25,11 @@ type Strategy = {
   turnsSpent: () => boolean;
 };
 
-const join = (...parts: string[]): string => parts.filter((s) => s.length > 0).join(" ");
-
-const isHalloween = (): boolean => holiday().split("/").includes("Halloween");
-
 function pickStrategy(): Strategy {
   if (args.mode === "crimbo") {
     return {
       name: "crimbo",
-      spender: () => join("crimbo", preAscension() ? "ascend" : "", args.crimbo),
+      spender: () => commandLine("crimbo", preAscension() ? "ascend" : "", args.crimbo),
       turnsSpent: doneAdventuring,
     };
   }
@@ -68,7 +66,7 @@ export function usableTurns(effect: Effect, adventuresGained = 0): number {
 }
 
 export function garboCommand(): string {
-  return join(
+  return commandLine(
     "garbo",
     strategy().spender ? "nobarf" : "",
     preAscension() ? "ascend" : "",

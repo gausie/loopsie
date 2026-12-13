@@ -1,7 +1,7 @@
 import { canInteract } from "kolmafia";
 
 import { ascending } from "./args";
-import type { LoopsieQuest, LoopsieTask } from "./engine";
+import type { LoopsieQuest } from "./engine";
 import { isDevster, kingLiberated } from "./lib";
 import { lastLeg, legSpent, preAscension } from "./strategy";
 import {
@@ -31,13 +31,7 @@ import { thanksgarden } from "./tasks/resources/thanksgarden";
 import { trainSetForTheNight } from "./tasks/resources/trainSet";
 import { vampOut } from "./tasks/resources/vampireFangs";
 import { ascend, phccs } from "./tasks/run";
-
-const optional = (task: LoopsieTask): LoopsieTask => ({ ...task, optional: true });
-
-function when(condition: () => boolean, task: LoopsieTask): LoopsieTask {
-  const ready = task.ready;
-  return { ...task, ready: () => condition() && (ready?.() ?? true) };
-}
+import { optional, when } from "./tasks/util";
 
 /**
  * The morning: run at login (see MORNING) and again by every full run, which picks up the

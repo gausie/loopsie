@@ -32,3 +32,12 @@ export function daily(thing: Item | Skill, pref: string, name = `${thing}`): Loo
     do: () => (thing instanceof Item ? use(thing) : useSkill(thing)),
   };
 }
+
+/** A task whose failure is reported but doesn't stop the run */
+export const optional = (task: LoopsieTask): LoopsieTask => ({ ...task, optional: true });
+
+/** A task that also waits on a condition of ours, on top of its own ready */
+export function when(condition: () => boolean, task: LoopsieTask): LoopsieTask {
+  const ready = task.ready;
+  return { ...task, ready: () => condition() && (ready?.() ?? true) };
+}

@@ -1,5 +1,6 @@
 import {
   cliExecute,
+  holiday,
   type Item,
   inebrietyLimit,
   mallPrice,
@@ -29,6 +30,12 @@ export const songboomMeat = (): number =>
 
 /** A turn of +1% Meat Drop, valued as garbo does at Barf Mountain so we agree with what it does */
 export const meatDropValue = (): number => (250 + songboomMeat()) / 100;
+
+/** A command and its arguments, leaving out any that are empty */
+export const commandLine = (...parts: string[]): string =>
+  parts.filter((s) => s.length > 0).join(" ");
+
+export const isHalloween = (): boolean => holiday().split("/").includes("Halloween");
 
 export function cliExecuteThrow(command: string): void {
   if (!cliExecute(command)) throw `Failed to execute: ${command}`;
