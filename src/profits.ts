@@ -2,7 +2,9 @@ import { makeValue } from "garbo-lib";
 import { gametimeToInt, myAscensions, myTurncount, print } from "kolmafia";
 import { Session, set } from "libram";
 
-import { getJson, kingLiberated, numberWithCommas } from "./lib";
+import { numberWithCommas } from "./lib/formatting";
+import { kingLiberated } from "./lib/game";
+import { getJson } from "./lib/prefs";
 
 const PROFIT_PREF = "_loopsieProfits";
 

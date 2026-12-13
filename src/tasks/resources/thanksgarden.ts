@@ -3,7 +3,7 @@ import { $item, have } from "libram";
 
 import { sellValues } from "../../apis";
 import type { LoopsieTask } from "../../engine";
-import { buyPrice } from "../../lib";
+import { buyPrice } from "../../lib/pricing";
 
 const thanksgardenSeeds = $item`packet of thanksgarden seeds`;
 const grassSeeds = $item`packet of tall grass seeds`;

@@ -2,7 +2,8 @@ import { Item, type Skill, use, useSkill } from "kolmafia";
 import { get, have } from "libram";
 
 import type { LoopsieTask } from "../engine";
-import { cliExecuteThrow, isDone, markDone, type Scope } from "../lib";
+import { isDone, markDone, type Scope } from "../lib/flags";
+import { cliExecuteThrow } from "../lib/game";
 
 /**
  * A task for a CLI command whose effects we can't cheaply observe from game state. The command

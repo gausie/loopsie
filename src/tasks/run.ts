@@ -3,7 +3,7 @@ import { $path } from "libram";
 
 import { args } from "../args";
 import type { LoopsieTask } from "../engine";
-import { ascendedToday, cliExecuteThrow, kingLiberated } from "../lib";
+import { ascendedToday, cliExecuteThrow, kingLiberated } from "../lib/game";
 import { turnsSpent } from "../strategy";
 
 import { nightcapped } from "./nightcap";

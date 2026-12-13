@@ -3,7 +3,8 @@ import { $item, set } from "libram";
 
 import type { MuseumEntry } from "./apis";
 import { isMe, nearbyCollectors } from "./leaderboard";
-import { escapeHtml, getJson, numberWithCommas, signedNumber } from "./lib";
+import { escapeHtml, numberWithCommas, signedNumber } from "./lib/formatting";
+import { getJson } from "./lib/prefs";
 import { loadProfits, type ProfitRecord, totalProfits } from "./profits";
 
 const toast = $item`toast`;

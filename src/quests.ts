@@ -2,7 +2,7 @@ import { canInteract } from "kolmafia";
 
 import { ascending } from "./args";
 import type { LoopsieQuest } from "./engine";
-import { isDevster, kingLiberated } from "./lib";
+import { isDevster, kingLiberated } from "./lib/game";
 import { lastLeg, legSpent, preAscension } from "./strategy";
 import {
   homeClan,

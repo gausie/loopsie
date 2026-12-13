@@ -2,7 +2,8 @@ import { itemAmount, retrieveItem, use } from "kolmafia";
 import { $item, have, set } from "libram";
 
 import type { LoopsieTask } from "../engine";
-import { isDone, overdrunk } from "../lib";
+import { isDone } from "../lib/flags";
+import { overdrunk } from "../lib/organs";
 import { turnsSpent } from "../strategy";
 
 import { once } from "./util";

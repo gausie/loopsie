@@ -1,7 +1,7 @@
 import { displayAmount, type Item, myId, print } from "kolmafia";
 
 import { type MuseumEntry, museumLeaderboard } from "./apis";
-import { numberWithCommas, signedNumber } from "./lib";
+import { numberWithCommas, signedNumber } from "./lib/formatting";
 
 export const isMe = (e: MuseumEntry): boolean => e.player.playerid === Number(myId());
 

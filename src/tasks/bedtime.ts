@@ -13,7 +13,9 @@ import {
 import { $item, $items, $skill, ChateauMantegna, Clan, get, haveInCampground, maxBy } from "libram";
 
 import type { LoopsieTask } from "../engine";
-import { buyPrice, cliExecuteThrow, HOME_CLAN, rolloverRoom } from "../lib";
+import { cliExecuteThrow, HOME_CLAN } from "../lib/game";
+import { buyPrice } from "../lib/pricing";
+import { rolloverRoom } from "../lib/rollover";
 
 import { daily, once } from "./util";
 

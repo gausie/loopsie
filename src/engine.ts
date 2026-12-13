@@ -3,7 +3,7 @@ import { myFamiliar, print, useFamiliar, userConfirm } from "kolmafia";
 import { $effects, have, uneffect } from "libram";
 
 import { args, loginBreakfast } from "./args";
-import { stooper, stooperHoldingLiver } from "./lib";
+import { stooper, stooperHoldingLiver } from "./lib/organs";
 import { ProfitTracker } from "./profits";
 
 export type LoopsieTask = Task & {

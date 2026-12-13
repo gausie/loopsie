@@ -3,7 +3,9 @@ import { $item, get, getStep, have } from "libram";
 
 import { args } from "../args";
 import type { LoopsieTask } from "../engine";
-import { buyPrice, cliExecuteThrow, isDone, markDone } from "../lib";
+import { isDone, markDone } from "../lib/flags";
+import { cliExecuteThrow } from "../lib/game";
+import { buyPrice } from "../lib/pricing";
 import {
   garboCommand,
   legSpent,

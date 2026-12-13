@@ -11,7 +11,9 @@ import {
 import { $effect, CupOfThirteens, get, sum } from "libram";
 
 import type { LoopsieTask } from "../../engine";
-import { buyPrice, isDone, markDone, meatDropValue, numberWithCommas } from "../../lib";
+import { isDone, markDone } from "../../lib/flags";
+import { numberWithCommas } from "../../lib/formatting";
+import { buyPrice, meatDropValue } from "../../lib/pricing";
 import { usableTurns } from "../../strategy";
 
 const NAME = "Cup of 13s";

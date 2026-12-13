@@ -2,7 +2,7 @@ import { myInebriety } from "kolmafia";
 import { get, have, StillSuit } from "libram";
 
 import type { LoopsieTask } from "../../engine";
-import { stooper, stooperDrunk, stooperInebrietyLimit } from "../../lib";
+import { stooper, stooperDrunk, stooperInebrietyLimit } from "../../lib/organs";
 import { turnsSpent } from "../../strategy";
 
 export function stooperDistillate(): LoopsieTask {

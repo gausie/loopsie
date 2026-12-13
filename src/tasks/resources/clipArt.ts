@@ -3,7 +3,7 @@ import { $skill, get, have } from "libram";
 
 import { sellValues } from "../../apis";
 import type { LoopsieTask } from "../../engine";
-import { itemRange } from "../../lib";
+import { itemRange } from "../../lib/game";
 
 /** Clip art by recent sale price. GausieLogout took the second priciest rather than the first; kept as is */
 export const clipArt = (): LoopsieTask => ({

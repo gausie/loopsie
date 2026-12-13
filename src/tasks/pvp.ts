@@ -17,7 +17,7 @@ import { $coinmaster, $item, get, set } from "libram";
 import { sellValues } from "../apis";
 import { args } from "../args";
 import type { LoopsieTask } from "../engine";
-import { buyPrice } from "../lib";
+import { buyPrice } from "../lib/pricing";
 
 import { once } from "./util";
 

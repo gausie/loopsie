@@ -5,7 +5,8 @@ import { get, set, sinceKolmafiaRevision } from "libram";
 import { args, loginBreakfast, wantedQuests } from "./args";
 import { LoopsieEngine } from "./engine";
 import { printLeaderboard } from "./leaderboard";
-import { parseItem, rolloverForecast, secondsUntilRollover } from "./lib";
+import { rolloverForecast, secondsUntilRollover } from "./lib/rollover";
+import { parseItem } from "./lib/strings";
 import { quests } from "./quests";
 import { strategy } from "./strategy";
 

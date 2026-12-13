@@ -2,17 +2,10 @@ import { type Effect, haveEffect, myAdventures } from "kolmafia";
 import { get } from "libram";
 
 import { args, ascending } from "./args";
-import {
-  ascendedToday,
-  commandLine,
-  doneAdventuring,
-  isDone,
-  isHalloween,
-  kingLiberated,
-  markDone,
-  overdrunk,
-  stooperDrunk,
-} from "./lib";
+import { isDone, markDone } from "./lib/flags";
+import { ascendedToday, isHalloween, kingLiberated } from "./lib/game";
+import { doneAdventuring, overdrunk, stooperDrunk } from "./lib/organs";
+import { commandLine } from "./lib/strings";
 
 /**
  * How the day's turns get spent. Farm is plain garbo. Otherwise garbo runs nobarf for the free

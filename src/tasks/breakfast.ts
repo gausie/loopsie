@@ -37,7 +37,9 @@ import {
 
 import { randomVerifiedPlayer, reportJickJar } from "../apis";
 import type { LoopsieTask } from "../engine";
-import { isDone, itemRange, kingLiberated, randomCase } from "../lib";
+import { isDone } from "../lib/flags";
+import { itemRange, kingLiberated } from "../lib/game";
+import { randomCase } from "../lib/strings";
 
 import { birds } from "./resources/birdADay";
 import { daycareRecruits } from "./resources/boxingDaycare";
