@@ -26357,12 +26357,18 @@ function printLeaderboard(item) {
  * fights and dailies, and a spender script takes the turns.
  */
 
+var join = function join() {
+  for (var _len = arguments.length, parts = new Array(_len), _key = 0; _key < _len; _key++) {
+    parts[_key] = arguments[_key];
+  }
+  return parts.filter(s => s.length > 0).join(" ");
+};
 var isHalloween = () => require$$0.holiday().split("/").includes("Halloween");
 function pickStrategy() {
   if (args.mode === "crimbo") {
     return {
       name: "crimbo",
-      spender: "crimbo ".concat(args.crimbo).trim(),
+      spender: () => join("crimbo", preAscension() ? "ascend" : "", args.crimbo),
       turnsSpent: doneAdventuring
     };
   }
@@ -26370,7 +26376,7 @@ function pickStrategy() {
     // Trick-or-treating goes in blocks of five
     return {
       name: "halloween",
-      spender: "freecandy",
+      spender: () => "freecandy",
       turnsSpent: () => require$$0.myAdventures() < 5 || overdrunk()
     };
   }
@@ -26391,7 +26397,7 @@ var preAscension = () => ascending() && kingLiberated() && !ascendedToday();
 /** In aftercore with nothing after this but rollover */
 var lastLeg = () => kingLiberated() && !preAscension();
 function garboCommand() {
-  return ["garbo", strategy().spender ? "nobarf" : "", preAscension() ? "ascend" : "", args.garbo].filter(s => s.length > 0).join(" ");
+  return join("garbo", strategy().spender ? "nobarf" : "", preAscension() ? "ascend" : "", args.garbo);
 }
 var FIRST_PASS = "First Pass";
 var markFirstPassDone = () => markDone(FIRST_PASS);
@@ -27043,7 +27049,10 @@ function topUpForPirateRealm() {
     if (!have$1g(pilsner) || !require$$0.drink(pilsner)) return;
   }
 }
-var spenderCommand = () => strategy().spender ?? garboCommand();
+var spenderCommand = () => {
+  var _strategy$spender, _strategy;
+  return ((_strategy$spender = (_strategy = strategy()).spender) === null || _strategy$spender === void 0 ? void 0 : _strategy$spender.call(_strategy)) ?? garboCommand();
+};
 
 /** Garbo for the free fights and dailies, and the turns too unless there's a spender */
 var garbo = () => _objectSpread2(_objectSpread2({}, spendTask("Garbo", garboCommand, !strategy().spender)), {}, {
