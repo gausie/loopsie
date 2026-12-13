@@ -17,6 +17,7 @@ import {
   thanksgarden,
 } from "./tasks/bedtime";
 import { dailies, errands, mafiaBreakfast } from "./tasks/breakfast";
+import { cupOf13s } from "./tasks/cup";
 import {
   adventCalendar,
   clearKmails,
@@ -116,7 +117,13 @@ export function quests(): LoopsieQuest[] {
     {
       name: "Aftercore",
       ready: kingLiberated,
-      tasks: [optional(clearKmails()), when(lastLeg, trainSetForTheNight()), garbo(), spend()],
+      tasks: [
+        optional(clearKmails()),
+        when(lastLeg, trainSetForTheNight()),
+        optional(cupOf13s()),
+        garbo(),
+        spend(),
+      ],
     },
     // phccs is done once the king is freed; not gated on daycount, so a run that spilled past
     // rollover still gets finished
