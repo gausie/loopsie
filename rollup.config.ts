@@ -2,8 +2,25 @@ import babel from "@rollup/plugin-babel";
 import commonjs from "@rollup/plugin-commonjs";
 import resolve from "@rollup/plugin-node-resolve";
 import replace from "@rollup/plugin-replace";
+import { readFileSync } from "node:fs";
+import type { Plugin } from "rollup";
 
 const watch = process.argv.includes("--watch") || process.argv.includes("-w");
+
+// Mafia reads this from the root of the release branch, which is just dist
+const dependencies = (): Plugin => ({
+  name: "dependencies",
+  buildStart() {
+    this.addWatchFile("dependencies.txt");
+  },
+  generateBundle() {
+    this.emitFile({
+      type: "asset",
+      fileName: "dependencies.txt",
+      source: readFileSync("dependencies.txt", "utf8"),
+    });
+  },
+});
 
 const baseSettings = {
   output: {
@@ -50,6 +67,8 @@ const baseSettings = {
         "@babel/preset-typescript",
       ],
     }),
+
+    dependencies(),
   ],
 
   watch: watch
