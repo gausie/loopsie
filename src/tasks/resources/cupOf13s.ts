@@ -1,11 +1,9 @@
 import {
   cupOf13sTier,
   Effect,
-  haveEffect,
   historicalPrice,
   Item,
   inebrietyLimit,
-  myAdventures,
   myInebriety,
   print,
   retrieveItem,
@@ -14,7 +12,7 @@ import { $effect, CupOfThirteens, get, sum } from "libram";
 
 import type { LoopsieTask } from "../../engine";
 import { buyPrice, isDone, markDone, meatDropValue, numberWithCommas } from "../../lib";
-import { preAscension } from "../../strategy";
+import { usableTurns } from "../../strategy";
 
 const NAME = "Cup of 13s";
 
@@ -46,12 +44,6 @@ const effectValues = new Map<Effect, () => number>([
   [$effect`Runneth On Empty`, () => 100 * meatDropValue()],
   [$effect`Runneth Over`, () => 1],
 ]);
-
-/** Effects are lost when we ascend, so before the jump only this leg's turns can use them */
-function usableTurns(effect: Effect, adventures: number): number {
-  if (!preAscension()) return Infinity;
-  return Math.max(0, myAdventures() + adventures - haveEffect(effect));
-}
 
 function evaluate(
   ingredients: [Ingredient, Ingredient, Ingredient],

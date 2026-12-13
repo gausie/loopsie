@@ -1,4 +1,4 @@
-import { holiday, myAdventures } from "kolmafia";
+import { type Effect, haveEffect, holiday, myAdventures } from "kolmafia";
 import { get } from "libram";
 
 import { args, ascending } from "./args";
@@ -57,6 +57,15 @@ export const preAscension = (): boolean => ascending() && kingLiberated() && !as
 
 /** In aftercore with nothing after this but rollover */
 export const lastLeg = (): boolean => kingLiberated() && !preAscension();
+
+/**
+ * Turns of an effect this leg can still use, after gaining some adventures. Effects are lost when
+ * we ascend, so before the jump only this leg's turns count.
+ */
+export function usableTurns(effect: Effect, adventuresGained = 0): number {
+  if (!preAscension()) return Infinity;
+  return Math.max(0, myAdventures() + adventuresGained - haveEffect(effect));
+}
 
 export function garboCommand(): string {
   return join(

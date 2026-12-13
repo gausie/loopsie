@@ -20,13 +20,15 @@ export function buyPrice(item: Item): number {
   return listed > 0 ? listed : Infinity;
 }
 
+/** Meat a fight gets from SongBoom, if it's playing Total Eclipse or can still be switched to it */
+export const songboomMeat = (): number =>
+  SongBoom.have() &&
+  (SongBoom.songChangesLeft() > 0 || SongBoom.song() === "Total Eclipse of Your Meat")
+    ? 25
+    : 0;
+
 /** A turn of +1% Meat Drop, valued as garbo does at Barf Mountain so we agree with what it does */
-export function meatDropValue(): number {
-  const songboom =
-    SongBoom.have() &&
-    (SongBoom.songChangesLeft() > 0 || SongBoom.song() === "Total Eclipse of Your Meat");
-  return (250 + (songboom ? 25 : 0)) / 100;
-}
+export const meatDropValue = (): number => (250 + songboomMeat()) / 100;
 
 export function cliExecuteThrow(command: string): void {
   if (!cliExecute(command)) throw `Failed to execute: ${command}`;
