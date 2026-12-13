@@ -9,7 +9,7 @@ import {
   scrapPockets,
   toItem,
 } from "kolmafia";
-import { $item, get, have } from "libram";
+import { $item, get, have, maxBy } from "libram";
 
 import type { LoopsieTask } from "../../engine";
 
@@ -37,12 +37,10 @@ export const cargoPocket = (): LoopsieTask => ({
       return total;
     };
 
-    let best = 0;
-    let bestValue = 0;
-    for (let pocket = 1; pocket <= 666; pocket++) {
-      const v = value(pocket);
-      if (v > bestValue) [best, bestValue] = [pocket, v];
-    }
-    if (best > 0) pickPocket(best);
+    const best = maxBy(
+      Array.from({ length: 666 }, (_, i) => i + 1),
+      value,
+    );
+    if (value(best) > 0) pickPocket(best);
   },
 });

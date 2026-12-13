@@ -35,7 +35,7 @@ import {
   SourceTerminal,
 } from "libram";
 
-import { reportJickJar, verifiedPlayerIds } from "../apis";
+import { randomVerifiedPlayer, reportJickJar } from "../apis";
 import type { LoopsieTask } from "../engine";
 import { isDone, kingLiberated } from "../lib";
 
@@ -152,14 +152,6 @@ const bangPotions = Array.from({ length: 9 }, (_, i) => Item.get(819 + i));
 
 const mallBotLeftovers = $items`burnt snowpants, Carpathian longsword, fleshy lump, frigid derringer, haunted bindle, Liam's mail, Mr. Screege's spectacles, smoldering bagel punch, Spookyraven signet, standards and practices guide, tie-dyed fannypack, Unfortunato's foolscap`;
 
-let verified: number[] | undefined;
-/** A random real person to throw a freebie at */
-function someone(): number {
-  verified ??= verifiedPlayerIds();
-  if (verified.length === 0) throw "No verified players to pick from";
-  return verified[Math.floor(Math.random() * verified.length)];
-}
-
 /** The dailies that need the mall or Hagnk's, so they wait for aftercore */
 export function errands(): LoopsieTask[] {
   const safari = $skill`Experience Safari`;
@@ -261,14 +253,14 @@ export function errands(): LoopsieTask[] {
       name: "Peridot",
       ready: () => have($item`Peridot of Peril`),
       completed: () => get("_perilsForeseen", 0) >= 3,
-      do: () => cliExecute(`throw peridot of peril at ${someone()}`),
+      do: () => cliExecute(`throw peridot of peril at ${randomVerifiedPlayer()}`),
       limit: { tries: 10 },
     },
     {
       name: "Crimbo Training",
       ready: () => have($item`Crimbo training manual`),
       completed: () => get("_crimboTraining"),
-      do: () => cliExecute(`throw Crimbo training manual at ${someone()}`),
+      do: () => cliExecute(`throw Crimbo training manual at ${randomVerifiedPlayer()}`),
       limit: { tries: 30 },
     },
     {

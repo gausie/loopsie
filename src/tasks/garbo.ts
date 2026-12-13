@@ -1,17 +1,9 @@
-import {
-  drink,
-  type Item,
-  inebrietyLimit,
-  mallPrice,
-  myAdventures,
-  myInebriety,
-  use,
-} from "kolmafia";
+import { drink, type Item, inebrietyLimit, myAdventures, myInebriety, use } from "kolmafia";
 import { $item, get, getStep, have } from "libram";
 
 import { args } from "../args";
 import type { LoopsieTask } from "../engine";
-import { cliExecuteThrow, isDone, markDone } from "../lib";
+import { buyPrice, cliExecuteThrow, isDone, markDone } from "../lib";
 import {
   garboCommand,
   legSpent,
@@ -59,15 +51,15 @@ function garboFreeTurns(): number {
   let turns = 0;
 
   if (have($item`etched hourglass`) && !get("_etchedHourglassUsed")) turns += 5;
-  if (!get("_essentialTofuUsed") && mallPrice($item`essential tofu`) <= 5 * mpa) turns += 5;
-  if (preAscension() && !get("_borrowedTimeUsed") && mallPrice($item`borrowed time`) <= 20 * mpa) {
+  if (!get("_essentialTofuUsed") && buyPrice($item`essential tofu`) <= 5 * mpa) turns += 5;
+  if (preAscension() && !get("_borrowedTimeUsed") && buyPrice($item`borrowed time`) <= 20 * mpa) {
     turns += 20;
   }
 
   // Each use is worth less than the last, and garbo stops at the first one that isn't worth it
   const tiered = (gains: number[], used: number, item: Item) => {
     for (const gain of gains.slice(used)) {
-      if (gain * mpa <= mallPrice(item)) break;
+      if (gain * mpa <= buyPrice(item)) break;
       turns += gain;
     }
   };

@@ -4,7 +4,6 @@ import {
   hippyStoneBroken,
   historicalPrice,
   type Item,
-  mallPrice,
   npcPrice,
   putCloset,
   retrieveItem,
@@ -14,7 +13,7 @@ import {
 import { $item, $items, $skill, ChateauMantegna, Clan, get, haveInCampground, maxBy } from "libram";
 
 import type { LoopsieTask } from "../engine";
-import { cliExecuteThrow, HOME_CLAN, rolloverRoom } from "../lib";
+import { buyPrice, cliExecuteThrow, HOME_CLAN, rolloverRoom } from "../lib";
 
 import { daily, once } from "./util";
 
@@ -63,7 +62,7 @@ type RolloverSlot = { available: () => boolean; filled: () => boolean; boosts: R
 const maid = (item: Item, turns: number): RolloverBoost => ({
   name: `${item}`,
   turns,
-  price: () => mallPrice(item),
+  price: () => buyPrice(item),
   install: () => retrieveItem(item) && use(item) && haveInCampground(item),
 });
 

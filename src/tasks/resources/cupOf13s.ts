@@ -5,16 +5,15 @@ import {
   historicalPrice,
   Item,
   inebrietyLimit,
-  mallPrice,
   myAdventures,
   myInebriety,
   print,
   retrieveItem,
 } from "kolmafia";
-import { $effect, CupOfThirteens, get, SongBoom, sum } from "libram";
+import { $effect, CupOfThirteens, get, sum } from "libram";
 
 import type { LoopsieTask } from "../../engine";
-import { isDone, markDone, numberWithCommas } from "../../lib";
+import { buyPrice, isDone, markDone, meatDropValue, numberWithCommas } from "../../lib";
 import { preAscension } from "../../strategy";
 
 const NAME = "Cup of 13s";
@@ -41,17 +40,10 @@ function ingredient(item: Item): Ingredient {
   return { item, adventures: adventuresFrom(item), effect, turns: effect ? amount : 0 };
 }
 
-// Mirrors garbo's valuation of +meat at Barf Mountain, so this agrees with what garbo will do
-const songboomMeat = (): number =>
-  SongBoom.have() &&
-  (SongBoom.songChangesLeft() > 0 || SongBoom.song() === "Total Eclipse of Your Meat")
-    ? 25
-    : 0;
-
 // Garbo's value for item drop depends on its target, so it only gets a meat a turn: enough to
 // pick it over nothing when the drinks otherwise cost the same
 const effectValues = new Map<Effect, () => number>([
-  [$effect`Runneth On Empty`, () => 250 + songboomMeat()],
+  [$effect`Runneth On Empty`, () => 100 * meatDropValue()],
   [$effect`Runneth Over`, () => 1],
 ]);
 
@@ -115,9 +107,7 @@ function bestDrink(): Drink | undefined {
   const price = (item: Item): number => {
     const known = prices.get(item);
     if (known !== undefined) return known;
-    // Nothing listed comes back as zero or less, which would look free
-    const listed = mallPrice(item);
-    const p = listed > 0 ? listed : Infinity;
+    const p = buyPrice(item);
     prices.set(item, p);
     return p;
   };

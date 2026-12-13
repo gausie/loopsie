@@ -5,7 +5,6 @@ import {
   hippyStoneBroken,
   Item,
   isCoinmasterItem,
-  mallPrice,
   pvpAttacksLeft,
   retrieveItem,
   runChoice,
@@ -15,9 +14,10 @@ import {
 } from "kolmafia";
 import { $coinmaster, $item, get, set } from "libram";
 
-import { pricegunValues } from "../apis";
+import { sellValues } from "../apis";
 import { args } from "../args";
 import type { LoopsieTask } from "../engine";
+import { buyPrice } from "../lib";
 
 import { once } from "./util";
 
@@ -33,10 +33,10 @@ function fightValue(): number {
   const cached = get(FIGHT_VALUE, 0);
   if (cached > 0) return cached;
   const goods = Item.all().filter((item) => item.seller === swaggerShop && isCoinmasterItem(item));
-  const prices = pricegunValues(goods);
+  const price = sellValues(goods);
   const values = goods.map((item) => {
     const cost = sellPrice(swaggerShop, item);
-    return cost > 0 ? (prices.get(item.id) ?? 0) / cost : 0;
+    return cost > 0 ? price(item) / cost : 0;
   });
   const value = Math.max(0, ...values);
   set(FIGHT_VALUE, value);
@@ -52,7 +52,7 @@ function increaseFights(): void {
 
   const ade = $item`Meteorite-Ade`;
   const ades = 3 - get("_meteoriteAdesUsed");
-  if (ades > 0 && mallPrice(ade) < value * 5) {
+  if (ades > 0 && buyPrice(ade) < value * 5) {
     retrieveItem(ade, ades);
     use(ade, ades);
   }

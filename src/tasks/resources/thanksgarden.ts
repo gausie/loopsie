@@ -1,8 +1,9 @@
-import { mallPrice, myGardenType, retrieveItem, use } from "kolmafia";
+import { myGardenType, retrieveItem, use } from "kolmafia";
 import { $item, have } from "libram";
 
-import { pricegunValues } from "../../apis";
+import { sellValues } from "../../apis";
 import type { LoopsieTask } from "../../engine";
+import { buyPrice } from "../../lib";
 
 const thanksgardenSeeds = $item`packet of thanksgarden seeds`;
 const grassSeeds = $item`packet of tall grass seeds`;
@@ -20,8 +21,8 @@ export const thanksgarden = (): LoopsieTask => ({
   completed: () => myGardenType() === "thanksgarden",
   do: () => {
     const primeable = myGardenType() === "grass" || have(grassSeeds);
-    const cornucopiaSells = pricegunValues([cornucopia]).get(cornucopia.id) ?? 0;
-    if (primeable && 2 * cornucopiaSells > mallPrice(fertilizer)) {
+    const cornucopiaSells = sellValues([cornucopia])(cornucopia);
+    if (primeable && 2 * cornucopiaSells > buyPrice(fertilizer)) {
       if (myGardenType() !== "grass") use(grassSeeds);
       if (!retrieveItem(fertilizer) || !use(fertilizer)) throw "Couldn't fertilise the grass";
     }

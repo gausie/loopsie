@@ -1,7 +1,6 @@
-import type { Item } from "kolmafia";
 import { Raffle } from "libram";
 
-import { pricegunValues } from "../../apis";
+import { sellValues } from "../../apis";
 import type { LoopsieTask } from "../../engine";
 import { once } from "../util";
 
@@ -12,8 +11,7 @@ export const raffle = (): LoopsieTask =>
     () => {
       if (!Raffle.accessible()) return;
       const [first, second] = Raffle.getRafflePrizes();
-      const sells = pricegunValues([first, second]);
-      const value = (prize: Item) => sells.get(prize.id) ?? 0;
+      const value = sellValues([first, second]);
       const budget = Math.min((value(first) + value(second) * 3) / 4 / 100, 1_110_000);
       const tickets = Math.ceil(budget / 10_000);
       if (tickets > Raffle.currentTickets()) Raffle.buyTicketsUpTo(tickets);

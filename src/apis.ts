@@ -40,10 +40,24 @@ export function pricegunValues(items: Item[]): Map<number, number> {
   return prices;
 }
 
+/** What each item would sell for, by pricegun, with zero for anything it doesn't know */
+export function sellValues(items: Item[]): (item: Item) => number {
+  const prices = pricegunValues(items);
+  return (item) => prices.get(item.id) ?? 0;
+}
+
 /** Player ids that have verified with OAF, i.e. real people happy to be targeted by freebies */
 export function verifiedPlayerIds(): number[] {
   const json = fetchJson("https://oaf.loathers.net/verified.json");
   return Array.isArray(json) ? json.map(Number) : [];
+}
+
+let verified: number[] | undefined;
+/** A random real person to throw a freebie at */
+export function randomVerifiedPlayer(): number {
+  verified ??= verifiedPlayerIds();
+  if (verified.length === 0) throw "No verified players to pick from";
+  return verified[Math.floor(Math.random() * verified.length)];
 }
 
 /** wooledge.org tracks who has Jick's jar on offer; tell it we've seen it */
