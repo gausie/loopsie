@@ -47,7 +47,7 @@ Anything that can't be read from game state sets a flag in `_loopsieDone` once i
 
 ## Modes
 
-`mode=farm` is the default and spends turns with garbo. On Halloween it switches to `garbo nobarf` then `freecandy`. `mode=crimbo` does the same with `crimbo`, and `crimbo=` passes it arguments:
+`mode=farm` is the default and spends turns with garbo. On Halloween it switches to `garbo nobarf` then `freecandy`. `mode=crimbo` does the same with `crimbo`, and `crimbo=` passes it arguments. Loopsie adds `ascend` before the ascension, as it does for garbo:
 
 ```
 loopsie mode=crimbo crimbo="shrub=true"

@@ -18,21 +18,28 @@ import {
  */
 type Strategy = {
   name: string;
-  spender?: string;
+  /** Built when it runs, since whether an ascension is still to come changes during the day */
+  spender?: () => string;
   turnsSpent: () => boolean;
 };
+
+const join = (...parts: string[]): string => parts.filter((s) => s.length > 0).join(" ");
 
 const isHalloween = (): boolean => holiday().split("/").includes("Halloween");
 
 function pickStrategy(): Strategy {
   if (args.mode === "crimbo") {
-    return { name: "crimbo", spender: `crimbo ${args.crimbo}`.trim(), turnsSpent: doneAdventuring };
+    return {
+      name: "crimbo",
+      spender: () => join("crimbo", preAscension() ? "ascend" : "", args.crimbo),
+      turnsSpent: doneAdventuring,
+    };
   }
   if (isHalloween()) {
     // Trick-or-treating goes in blocks of five
     return {
       name: "halloween",
-      spender: "freecandy",
+      spender: () => "freecandy",
       turnsSpent: () => myAdventures() < 5 || overdrunk(),
     };
   }
@@ -52,9 +59,12 @@ export const preAscension = (): boolean => ascending() && kingLiberated() && !as
 export const lastLeg = (): boolean => kingLiberated() && !preAscension();
 
 export function garboCommand(): string {
-  return ["garbo", strategy().spender ? "nobarf" : "", preAscension() ? "ascend" : "", args.garbo]
-    .filter((s) => s.length > 0)
-    .join(" ");
+  return join(
+    "garbo",
+    strategy().spender ? "nobarf" : "",
+    preAscension() ? "ascend" : "",
+    args.garbo,
+  );
 }
 
 const FIRST_PASS = "First Pass";

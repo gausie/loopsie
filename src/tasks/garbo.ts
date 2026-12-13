@@ -89,7 +89,7 @@ function topUpForPirateRealm(): void {
   }
 }
 
-const spenderCommand = (): string => strategy().spender ?? garboCommand();
+const spenderCommand = (): string => strategy().spender?.() ?? garboCommand();
 
 /** Garbo for the free fights and dailies, and the turns too unless there's a spender */
 export const garbo = (): LoopsieTask => ({
