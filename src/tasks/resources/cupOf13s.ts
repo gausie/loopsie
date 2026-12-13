@@ -48,10 +48,11 @@ const songboomMeat = (): number =>
     ? 25
     : 0;
 
-// Item drop is worth something too, but garbo's value for it depends on its target, so only
-// meat is counted
+// Garbo's value for item drop depends on its target, so it only gets a meat a turn: enough to
+// pick it over nothing when the drinks otherwise cost the same
 const effectValues = new Map<Effect, () => number>([
   [$effect`Runneth On Empty`, () => 250 + songboomMeat()],
+  [$effect`Runneth Over`, () => 1],
 ]);
 
 /** Effects are lost when we ascend, so before the jump only this leg's turns can use them */
