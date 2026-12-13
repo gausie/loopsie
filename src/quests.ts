@@ -116,7 +116,7 @@ export function quests(): LoopsieQuest[] {
     {
       name: "Aftercore",
       ready: kingLiberated,
-      tasks: [clearKmails(), when(lastLeg, trainSetForTheNight()), garbo(), spend()],
+      tasks: [optional(clearKmails()), when(lastLeg, trainSetForTheNight()), garbo(), spend()],
     },
     // phccs is done once the king is freed; not gated on daycount, so a run that spilled past
     // rollover still gets finished

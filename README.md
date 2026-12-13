@@ -41,7 +41,7 @@ loopsie help
 
 loopsie always runs the first available task. If nothing is available it says what it's waiting on.
 
-Dailies, errands and bedtime extras are optional. A failure there gets reported and the day carries on.
+Dailies, errands, clearkmails and bedtime extras are optional. A failure there gets reported and the day carries on.
 
 Anything that can't be read from game state sets a flag in `_loopsieDone` once it succeeds. Most flags are keyed to the ascension so each leg gets its own garbo, PvP and nightcap.
 
