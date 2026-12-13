@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 env:
-  node-version: "22"
+  node-version: "26"
 
 permissions:
   contents: read
