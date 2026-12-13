@@ -15,7 +15,6 @@
     "pretty": true,
     "strict": true,
     "target": "es2018",
-    "types": ["node"],
     "allowImportingTsExtensions": true
   },
   "include": ["src/**/*.ts", "test/**/*.ts"]
