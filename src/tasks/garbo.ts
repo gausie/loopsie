@@ -93,6 +93,14 @@ function topUpForPirateRealm(): void {
 
 const spenderCommand = (): string => strategy().spender?.() ?? garboCommand();
 
+/** The mode's own use of the day's free fights, before garbo can have them */
+export const beforeGarbo = (): LoopsieTask =>
+  once("Before Garbo", () => cliExecuteThrow(strategy().beforeGarbo?.() ?? ""), "day", {
+    ready: () => !!strategy().beforeGarbo,
+    limit: { tries: 2 },
+    tracking: "Spend",
+  });
+
 /** Garbo for the free fights and dailies, and the turns too unless there's a spender */
 export const garbo = (): LoopsieTask => ({
   ...spendTask("Garbo", garboCommand, !strategy().spender),

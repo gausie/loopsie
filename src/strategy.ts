@@ -15,6 +15,11 @@ type Strategy = {
   name: string;
   /** Built when it runs, since whether an ascension is still to come changes during the day */
   spender?: () => string;
+  /**
+   * Runs before garbo, once a day. garbo nobarf still does its free fights, so anything that
+   * wants the free kills has to have them first.
+   */
+  beforeGarbo?: () => string;
   turnsSpent: () => boolean;
 };
 
@@ -23,6 +28,8 @@ function pickStrategy(): Strategy {
     return {
       name: "crimbo",
       spender: () => commandLine("crimbo", preAscension() ? "ascend" : "", args.crimbo),
+      // Free kills in the labyrinth each get a zone drop roll; in garbo's free fights they don't
+      beforeGarbo: () => commandLine("crimbo", "free", args.crimbo),
       turnsSpent: doneAdventuring,
     };
   }

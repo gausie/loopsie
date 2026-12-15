@@ -14,7 +14,7 @@ import {
 } from "./tasks/bedtime";
 import { dailies, errands, mafiaBreakfast } from "./tasks/breakfast";
 import { clearKmails, displayToast, nightwear, pullAll } from "./tasks/day";
-import { garbo, spend, spendAgain } from "./tasks/garbo";
+import { beforeGarbo, garbo, spend, spendAgain } from "./tasks/garbo";
 import { dayShortener, mayday, nightcap, nightcapped } from "./tasks/nightcap";
 import { pvp, shatter } from "./tasks/pvp";
 import { adventCalendar } from "./tasks/resources/adventCalendar";
@@ -105,6 +105,8 @@ export function quests(): LoopsieQuest[] {
         optional(clearKmails()),
         when(lastLeg, trainSetForTheNight()),
         optional(cupOf13s()),
+        // Optional: if it fails, garbo can still use the free kills
+        optional(beforeGarbo()),
         garbo(),
         spend(),
       ],
