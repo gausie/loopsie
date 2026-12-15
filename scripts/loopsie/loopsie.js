@@ -26406,6 +26406,8 @@ function pickStrategy() {
     return {
       name: "crimbo",
       spender: () => commandLine("crimbo", preAscension() ? "ascend" : "", args.crimbo),
+      // Free kills in the labyrinth each get a zone drop roll; in garbo's free fights they don't
+      beforeGarbo: () => commandLine("crimbo", "free", args.crimbo),
       turnsSpent: doneAdventuring
     };
   }
@@ -27020,6 +27022,18 @@ var spenderCommand = () => {
   return ((_strategy$spender = (_strategy = strategy()).spender) === null || _strategy$spender === void 0 ? void 0 : _strategy$spender.call(_strategy)) ?? garboCommand();
 };
 
+/** The mode's own use of the day's free fights, before garbo can have them */
+var beforeGarbo = () => once("Before Garbo", () => {
+  var _strategy$beforeGarbo, _strategy2;
+  return cliExecuteThrow(((_strategy$beforeGarbo = (_strategy2 = strategy()).beforeGarbo) === null || _strategy$beforeGarbo === void 0 ? void 0 : _strategy$beforeGarbo.call(_strategy2)) ?? "");
+}, "day", {
+  ready: () => !!strategy().beforeGarbo,
+  limit: {
+    tries: 2
+  },
+  tracking: "Spend"
+});
+
 /** Garbo for the free fights and dailies, and the turns too unless there's a spender */
 var garbo = () => _objectSpread2(_objectSpread2({}, spendTask("Garbo", garboCommand, !strategy().spender)), {}, {
   prepare: topUpForPirateRealm
@@ -27579,7 +27593,9 @@ function quests() {
   }, {
     name: "Aftercore",
     ready: kingLiberated,
-    tasks: [optional(clearKmails()), when(lastLeg, trainSetForTheNight()), optional(cupOf13s()), garbo(), spend()]
+    tasks: [optional(clearKmails()), when(lastLeg, trainSetForTheNight()), optional(cupOf13s()),
+    // Optional: if it fails, garbo can still use the free kills
+    optional(beforeGarbo()), garbo(), spend()]
   },
   // phccs is done once the king is freed; not gated on daycount, so a run that spilled past
   // rollover still gets finished
