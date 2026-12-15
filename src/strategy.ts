@@ -84,8 +84,9 @@ export const markFirstPassDone = (): void => markDone(FIRST_PASS);
  */
 function firstPassDone(): boolean {
   if (overdrunk() || isDone(FIRST_PASS)) return true;
-  // Garbo run by hand counts too
-  return !strategy().spender && get("_garboCompleted", "") !== "";
+  // Garbo run by hand counts too, unless it was told to leave the turns
+  const garbo = get("_garboCompleted", "");
+  return !strategy().spender && garbo !== "" && !/\bnobarf\b/.test(garbo);
 }
 
 /** This leg's turns have been spent, so it's safe to start winding down */
