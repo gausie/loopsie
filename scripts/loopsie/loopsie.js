@@ -26457,8 +26457,9 @@ var markFirstPassDone = () => markDone(FIRST_PASS);
  */
 function firstPassDone() {
   if (overdrunk() || isDone(FIRST_PASS)) return true;
-  // Garbo run by hand counts too
-  return !strategy().spender && get$2("_garboCompleted", "") !== "";
+  // Garbo run by hand counts too, unless it was told to leave the turns
+  var garbo = get$2("_garboCompleted", "");
+  return !strategy().spender && garbo !== "" && !/\bnobarf\b/.test(garbo);
 }
 
 /** This leg's turns have been spent, so it's safe to start winding down */
